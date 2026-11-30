@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:26:00+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:56:05+00:00",
   "name": "Harbor",
   "report_path": "index.html",
   "first_commit": "2016-02-01 11:59:10",
-  "last_commit": "2026-11-19 03:18:28",
-  "age_days": 3944,
-  "active_days": 2448,
-  "total_commits": 12959,
-  "total_authors": 471,
+  "last_commit": "2026-11-27 07:21:06",
+  "age_days": 3952,
+  "active_days": 2452,
+  "total_commits": 12967,
+  "total_authors": 472,
   "active_authors_12mo": 93,
-  "commits_last_12mo": 439,
-  "total_files": 3315,
-  "total_lines": 443646,
-  "lines_added": 4987798,
-  "lines_removed": 4502320,
+  "commits_last_12mo": 447,
+  "total_files": 3318,
+  "total_lines": 443832,
+  "lines_added": 4988178,
+  "lines_removed": 4502514,
   "total_tags": 41,
   "era": "steady",
   "top_authors": [
@@ -41,11 +41,12 @@
     }
   ],
   "author_commits": {
+    "Prasanth Baskar": 59,
+    "Ethan": 3,
+    "stonezdj(Daojun Zhang)": 564,
     "Adham Kiwan": 1,
     "Faris Basha TM": 1,
-    "stonezdj(Daojun Zhang)": 563,
     "miner": 127,
-    "Prasanth Baskar": 56,
     "Max": 3,
     "Norway-02": 10,
     "Nikita Kodkany": 2,
@@ -524,7 +525,7 @@
     "2023": 434,
     "2024": 323,
     "2025": 269,
-    "2026": 424
+    "2026": 432
   },
   "ai_assisted": {
     "commits": 18,
@@ -584,19 +585,19 @@
       "2026-08": 58,
       "2026-09": 46,
       "2026-10": 81,
-      "2026-11": 18
+      "2026-11": 26
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 12959,
+    "commits": 12967,
     "by_kind": {
       "organization": 9001,
-      "one_person": 305,
-      "personal": 2306,
-      "hidden": 1075,
+      "one_person": 308,
+      "personal": 2307,
+      "hidden": 1078,
       "unknown": 8,
-      "bot": 264
+      "bot": 265
     },
     "organization_count": 10,
     "last_12mo_from": "2025-12",
@@ -741,24 +742,24 @@
       },
       "2026-Q4": {
         "organization": 1,
-        "one_person": 24,
-        "personal": 34,
-        "hidden": 9,
+        "one_person": 27,
+        "personal": 35,
+        "hidden": 12,
         "unknown": 0,
-        "bot": 31
+        "bot": 32
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 356,
-    "authors": 92,
-    "new_authors": 75,
+    "commits": 363,
+    "authors": 93,
+    "new_authors": 76,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 12695,
+    "commits": 12702,
     "commits_by_year": {
       "2016": 2176,
       "2017": 1824,
@@ -770,22 +771,22 @@
       "2023": 407,
       "2024": 237,
       "2025": 204,
-      "2026": 347
+      "2026": 354
     },
-    "active_days": 2398
+    "active_days": 2402
   },
   "timezones": {
     "+0000": 337,
-    "+0100": 188,
+    "+0100": 189,
     "+0200": 237,
     "+0300": 56,
     "+0400": 1,
     "+0500": 3,
-    "+0530": 126,
+    "+0530": 129,
     "+0600": 11,
     "+0700": 4,
-    "+0800": 11299,
-    "+0900": 19,
+    "+0800": 11300,
+    "+0900": 22,
     "+1100": 11,
     "+1200": 1,
     "+1300": 1,
@@ -798,7 +799,7 @@
     "-0800": 72
   },
   "source_lines": {
-    "added": 1502128,
-    "current": 443646
+    "added": 1502508,
+    "current": 443832
   }
 }

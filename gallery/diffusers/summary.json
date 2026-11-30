@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:24:14+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:54:01+00:00",
   "name": "Diffusers",
   "report_path": "index.html",
   "first_commit": "2022-05-30 16:07:33",
-  "last_commit": "2026-11-22 10:31:43",
-  "age_days": 1637,
-  "active_days": 1336,
-  "total_commits": 7088,
-  "total_authors": 1165,
-  "active_authors_12mo": 225,
-  "commits_last_12mo": 1061,
-  "total_files": 3061,
-  "total_lines": 1202880,
-  "lines_added": 1673854,
-  "lines_removed": 470726,
+  "last_commit": "2026-11-29 07:21:23",
+  "age_days": 1644,
+  "active_days": 1342,
+  "total_commits": 7105,
+  "total_authors": 1172,
+  "active_authors_12mo": 227,
+  "commits_last_12mo": 1078,
+  "total_files": 3070,
+  "total_lines": 1205508,
+  "lines_added": 1678644,
+  "lines_removed": 472888,
   "total_tags": 26,
   "era": "steady",
   "top_authors": [
     {
       "name": "Sayak Paul",
-      "commits": 1099
+      "commits": 1103
     },
     {
       "name": "Patrick von Platen",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Dhruv Nair",
-      "commits": 365
+      "commits": 367
     },
     {
       "name": "Suraj Patil",
@@ -37,19 +37,27 @@
     },
     {
       "name": "YiYi Xu",
-      "commits": 297
+      "commits": 298
     }
   ],
   "author_commits": {
-    "Sayak Paul": 1099,
+    "Sayak Paul": 1103,
+    "YiYi Xu": 298,
+    "PufferFish": 1,
+    "Dhruv Nair": 367,
+    "Hong Zhang": 1,
+    "DoronGenzelHass": 1,
+    "Lucain": 31,
+    "Xu-Peisen": 1,
+    "NamdidNC": 2,
+    "klin": 2,
+    "Aditya Gupta": 1,
+    "Sara Han": 1,
     "Jingya HUANG": 13,
     "yzhautouskay": 12,
     "menglcai": 3,
     "Hsu, Chan Fu": 3,
-    "Dhruv Nair": 365,
     "Kieran Didi": 2,
-    "YiYi Xu": 297,
-    "klin": 1,
     "Sylvan Liu": 2,
     "udayraj1238": 1,
     "Steven Liu": 221,
@@ -87,7 +95,6 @@
     "Javier De Jesus": 1,
     "Sergio Graci\u00e1": 1,
     "Junsong Chen": 23,
-    "Lucain": 30,
     "Lucas Ruan": 1,
     "Patrick Ribbsaeter": 1,
     "Subodh": 1,
@@ -1212,13 +1219,13 @@
     "2023": 1890,
     "2024": 1466,
     "2025": 1151,
-    "2026": 1000
+    "2026": 1017
   },
   "ai_assisted": {
-    "commits": 124,
+    "commits": 127,
     "authored": 0,
     "assistants": {
-      "Claude": 118,
+      "Claude": 121,
       "GitHub Copilot": 6
     },
     "by_month": {
@@ -1245,7 +1252,7 @@
       "2026-08": 25,
       "2026-09": 15,
       "2026-10": 19,
-      "2026-11": 16
+      "2026-11": 19
     },
     "commits_by_month": {
       "2024-12": 184,
@@ -1271,30 +1278,30 @@
       "2026-08": 132,
       "2026-09": 64,
       "2026-10": 78,
-      "2026-11": 63
+      "2026-11": 80
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7088,
+    "commits": 7105,
     "by_kind": {
-      "organization": 823,
-      "one_person": 335,
-      "personal": 4310,
-      "hidden": 1599,
+      "organization": 830,
+      "one_person": 333,
+      "personal": 4318,
+      "hidden": 1603,
       "unknown": 1,
       "bot": 20
     },
-    "organization_count": 15,
+    "organization_count": 17,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "huggingface.co",
-        "commits": 607,
-        "commits_last_12mo": 7,
+        "commits": 608,
+        "commits_last_12mo": 8,
         "addresses": 10,
         "first_commit": "2022-06-07",
-        "last_commit": "2026-10-12"
+        "last_commit": "2026-11-25"
       },
       {
         "organization": "intel.com",
@@ -1322,11 +1329,11 @@
       },
       {
         "organization": "amd.com",
-        "commits": 9,
-        "commits_last_12mo": 7,
+        "commits": 10,
+        "commits_last_12mo": 8,
         "addresses": 6,
         "first_commit": "2025-04-05",
-        "last_commit": "2026-11-19"
+        "last_commit": "2026-11-24"
       },
       {
         "organization": "usc.edu",
@@ -1369,6 +1376,14 @@
         "last_commit": "2026-01-27"
       },
       {
+        "organization": "bits-pilani.ac.in",
+        "commits": 3,
+        "commits_last_12mo": 2,
+        "addresses": 2,
+        "first_commit": "2024-12-10",
+        "last_commit": "2026-11-24"
+      },
+      {
         "organization": "gatech.edu",
         "commits": 3,
         "commits_last_12mo": 1,
@@ -1391,6 +1406,14 @@
         "addresses": 2,
         "first_commit": "2024-02-22",
         "last_commit": "2026-10-20"
+      },
+      {
+        "organization": "lightricks.com",
+        "commits": 2,
+        "commits_last_12mo": 2,
+        "addresses": 2,
+        "first_commit": "2026-08-31",
+        "last_commit": "2026-11-25"
       },
       {
         "organization": "tu-darmstadt.de",
@@ -1459,18 +1482,18 @@
         "bot": 4
       },
       "2026-Q3": {
-        "organization": 25,
-        "one_person": 13,
+        "organization": 26,
+        "one_person": 12,
         "personal": 164,
         "hidden": 99,
         "unknown": 0,
         "bot": 6
       },
       "2026-Q4": {
-        "organization": 17,
+        "organization": 22,
         "one_person": 1,
-        "personal": 86,
-        "hidden": 37,
+        "personal": 94,
+        "hidden": 41,
         "unknown": 0,
         "bot": 0
       }
@@ -1479,36 +1502,36 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 1051,
-    "authors": 220,
-    "new_authors": 167,
+    "commits": 1068,
+    "authors": 227,
+    "new_authors": 174,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 7068,
+    "commits": 7085,
     "commits_by_year": {
       "2022": 1581,
       "2023": 1889,
       "2024": 1462,
       "2025": 1146,
-      "2026": 990
+      "2026": 1007
     },
-    "active_days": 1336
+    "active_days": 1342
   },
   "timezones": {
     "+0000": 396,
-    "+0100": 743,
-    "+0200": 1551,
+    "+0100": 745,
+    "+0200": 1552,
     "+0300": 264,
     "+0330": 1,
     "+0400": 24,
     "+0500": 6,
-    "+0530": 1745,
+    "+0530": 1752,
     "+0545": 2,
     "+0600": 1,
     "+0700": 74,
-    "+0800": 633,
-    "+0900": 181,
+    "+0800": 638,
+    "+0900": 182,
     "+1000": 12,
     "+1100": 6,
     "+1200": 4,
@@ -1519,10 +1542,10 @@
     "-0600": 65,
     "-0700": 544,
     "-0800": 247,
-    "-1000": 297
+    "-1000": 298
   },
   "source_lines": {
-    "added": 1678649,
-    "current": 1202880
+    "added": 1683439,
+    "current": 1205508
   }
 }

@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:27:40+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:57:16+00:00",
   "name": "Vue",
   "report_path": "index.html",
   "first_commit": "2018-09-19 15:35:38",
-  "last_commit": "2026-11-23 02:55:03",
-  "age_days": 2987,
-  "active_days": 1246,
-  "total_commits": 7304,
-  "total_authors": 650,
-  "active_authors_12mo": 106,
-  "commits_last_12mo": 456,
+  "last_commit": "2026-11-30 01:13:53",
+  "age_days": 2994,
+  "active_days": 1251,
+  "total_commits": 7311,
+  "total_authors": 653,
+  "active_authors_12mo": 109,
+  "commits_last_12mo": 463,
   "total_files": 704,
-  "total_lines": 186344,
-  "lines_added": 484629,
-  "lines_removed": 279887,
+  "total_lines": 186563,
+  "lines_added": 484864,
+  "lines_removed": 279903,
   "total_tags": 269,
   "era": "steady",
   "top_authors": [
@@ -24,8 +24,8 @@
       "commits": 3576
     },
     {
-      "name": "daiwei",
-      "commits": 407
+      "name": "edison",
+      "commits": 408
     },
     {
       "name": "Kevin Deng \u4e09\u54b2\u667a\u5b50",
@@ -41,8 +41,14 @@
     }
   ],
   "author_commits": {
+    "edison": 408,
+    "Kevin.Liao": 1,
+    "Jackie Xia": 1,
+    "soreavis": 1,
+    "Valentin": 3,
+    "Eduardo San Martin Morote": 26,
+    "danyadev": 2,
     "\u54c8\u57fa\u7c73": 1,
-    "daiwei": 407,
     "Randolf J.": 1,
     "The number one sword cultivator in the south of the sky": 4,
     "\u6c88\u9752\u5ddd": 2,
@@ -57,7 +63,6 @@
     "Alexander Lichter": 1,
     "Junpei Zhang": 1,
     "Robby Russell": 1,
-    "Valentin": 2,
     "btea": 25,
     "Luke Nelson": 2,
     "Parsa Jiravand": 3,
@@ -93,7 +98,6 @@
     "Aubakirov Asker": 1,
     "Rebecca Richards": 1,
     "Haoqun Jiang": 32,
-    "Eduardo San Martin Morote": 25,
     "zongxi1115": 1,
     "Yuanfang": 59,
     "\u767d\u96fe\u4e09\u8bed": 34,
@@ -131,7 +135,6 @@
     "inottn": 5,
     "hudson": 1,
     "lejunyang": 2,
-    "danyadev": 1,
     "David King": 1,
     "Zachary Bear": 1,
     "abeer0": 3,
@@ -701,7 +704,7 @@
     "2023": 867,
     "2024": 1027,
     "2025": 372,
-    "2026": 428
+    "2026": 435
   },
   "ai_assisted": {
     "commits": 0,
@@ -757,17 +760,17 @@
       "2026-08": 42,
       "2026-09": 29,
       "2026-10": 39,
-      "2026-11": 67
+      "2026-11": 74
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7304,
+    "commits": 7311,
     "by_kind": {
-      "organization": 258,
-      "one_person": 298,
-      "personal": 5054,
-      "hidden": 574,
+      "organization": 259,
+      "one_person": 299,
+      "personal": 5055,
+      "hidden": 578,
       "unknown": 0,
       "bot": 1120
     },
@@ -776,11 +779,11 @@
     "top": [
       {
         "organization": "vuejs.org",
-        "commits": 252,
-        "commits_last_12mo": 42,
+        "commits": 253,
+        "commits_last_12mo": 43,
         "addresses": 2,
         "first_commit": "2024-06-22",
-        "last_commit": "2026-11-20"
+        "last_commit": "2026-11-30"
       },
       {
         "organization": "bytedance.com",
@@ -849,10 +852,10 @@
         "bot": 27
       },
       "2026-Q4": {
-        "organization": 35,
-        "one_person": 10,
-        "personal": 30,
-        "hidden": 12,
+        "organization": 36,
+        "one_person": 11,
+        "personal": 31,
+        "hidden": 16,
         "unknown": 0,
         "bot": 19
       }
@@ -861,13 +864,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 320,
-    "authors": 106,
-    "new_authors": 80,
+    "commits": 327,
+    "authors": 109,
+    "new_authors": 83,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 6184,
+    "commits": 6191,
     "commits_by_year": {
       "2018": 223,
       "2019": 961,
@@ -877,15 +880,15 @@
       "2023": 786,
       "2024": 831,
       "2025": 243,
-      "2026": 301
+      "2026": 308
     },
-    "active_days": 1114
+    "active_days": 1119
   },
   "timezones": {
     "+0000": 500,
-    "+0100": 262,
+    "+0100": 264,
     "+0200": 190,
-    "+0300": 92,
+    "+0300": 94,
     "+0330": 3,
     "+0400": 6,
     "+0500": 10,
@@ -893,7 +896,7 @@
     "+0600": 4,
     "+0630": 1,
     "+0700": 11,
-    "+0800": 3491,
+    "+0800": 3494,
     "+0900": 60,
     "+1000": 5,
     "+1100": 8,
@@ -906,7 +909,7 @@
     "-0800": 7
   },
   "source_lines": {
-    "added": 349922,
-    "current": 186344
+    "added": 350157,
+    "current": 186563
   }
 }

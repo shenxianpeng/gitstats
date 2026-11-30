@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:33:27+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T07:02:43+00:00",
   "name": "Bun",
   "report_path": "index.html",
   "first_commit": "2021-04-17 22:21:31",
-  "last_commit": "2026-11-23 05:50:27",
-  "age_days": 2046,
-  "active_days": 1907,
-  "total_commits": 18847,
+  "last_commit": "2026-11-30 06:50:06",
+  "age_days": 2053,
+  "active_days": 1914,
+  "total_commits": 18899,
   "total_authors": 899,
-  "active_authors_12mo": 76,
-  "commits_last_12mo": 4681,
-  "total_files": 100912,
-  "total_lines": 7813840,
-  "lines_added": 17264421,
-  "lines_removed": 8809355,
+  "active_authors_12mo": 73,
+  "commits_last_12mo": 4733,
+  "total_files": 101005,
+  "total_lines": 7830090,
+  "lines_added": 17318878,
+  "lines_removed": 8847009,
   "total_tags": 262,
   "era": "peak",
   "top_authors": [
     {
       "name": "Jarred Sumner",
-      "commits": 8722
+      "commits": 8724
     },
     {
       "name": "robobun",
-      "commits": 3097
+      "commits": 3098
     },
     {
       "name": "Dylan Conway",
-      "commits": 1468
+      "commits": 1488
     },
     {
       "name": "Meghan Denny",
@@ -41,11 +41,11 @@
     }
   ],
   "author_commits": {
-    "Dylan Conway": 1468,
-    "Alistair Smith": 370,
-    "SUZUKI Sosuke": 88,
-    "Jarred Sumner": 8722,
-    "robobun": 3097,
+    "SUZUKI Sosuke": 94,
+    "Dylan Conway": 1488,
+    "Alistair Smith": 393,
+    "Jarred Sumner": 8724,
+    "robobun": 3098,
     "Ankur Datta": 1,
     "ig-ant": 3,
     "Samuel Attard": 4,
@@ -947,13 +947,13 @@
     "2023": 3560,
     "2024": 2944,
     "2025": 2983,
-    "2026": 4557
+    "2026": 4609
   },
   "ai_assisted": {
-    "commits": 910,
+    "commits": 930,
     "authored": 0,
     "assistants": {
-      "Claude": 892,
+      "Claude": 912,
       "CodeRabbit": 15,
       "Cursor": 6,
       "Devin": 1
@@ -982,7 +982,7 @@
       "2026-08": 0,
       "2026-09": 2,
       "2026-10": 47,
-      "2026-11": 147
+      "2026-11": 167
     },
     "commits_by_month": {
       "2024-12": 204,
@@ -1008,16 +1008,16 @@
       "2026-08": 1043,
       "2026-09": 560,
       "2026-10": 296,
-      "2026-11": 234
+      "2026-11": 286
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 18847,
+    "commits": 18899,
     "by_kind": {
-      "organization": 878,
-      "one_person": 10659,
-      "personal": 2820,
+      "organization": 884,
+      "one_person": 10685,
+      "personal": 2840,
       "hidden": 4436,
       "unknown": 4,
       "bot": 50
@@ -1035,11 +1035,11 @@
       },
       {
         "organization": "bun.com",
-        "commits": 190,
-        "commits_last_12mo": 78,
+        "commits": 196,
+        "commits_last_12mo": 84,
         "addresses": 3,
         "first_commit": "2025-09-04",
-        "last_commit": "2026-11-22"
+        "last_commit": "2026-11-30"
       },
       {
         "organization": "anthropic.com",
@@ -1108,9 +1108,9 @@
         "bot": 5
       },
       "2026-Q4": {
-        "organization": 8,
-        "one_person": 220,
-        "personal": 301,
+        "organization": 14,
+        "one_person": 246,
+        "personal": 321,
         "hidden": 1,
         "unknown": 0,
         "bot": 0
@@ -1120,22 +1120,22 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 4667,
+    "commits": 4719,
     "authors": 73,
     "new_authors": 53,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 18797,
+    "commits": 18849,
     "commits_by_year": {
       "2021": 1465,
       "2022": 3338,
       "2023": 3560,
       "2024": 2932,
       "2025": 2957,
-      "2026": 4545
+      "2026": 4597
     },
-    "active_days": 1906
+    "active_days": 1913
   },
   "timezones": {
     "+0000": 180,
@@ -1151,7 +1151,7 @@
     "+0600": 6,
     "+0700": 48,
     "+0800": 223,
-    "+0900": 164,
+    "+0900": 170,
     "+1000": 56,
     "+1030": 1,
     "+1100": 69,
@@ -1162,11 +1162,11 @@
     "-0500": 157,
     "-0600": 91,
     "-0700": 11575,
-    "-0800": 4884,
+    "-0800": 4930,
     "-1000": 1
   },
   "source_lines": {
-    "added": 16320440,
-    "current": 7813840
+    "added": 16373307,
+    "current": 7830090
   }
 }

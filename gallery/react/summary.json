@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:28:45+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:58:04+00:00",
   "name": "React",
   "report_path": "index.html",
   "first_commit": "2013-05-28 17:04:45",
-  "last_commit": "2026-11-21 23:07:56",
-  "age_days": 4926,
-  "active_days": 3829,
-  "total_commits": 21805,
+  "last_commit": "2026-11-25 17:49:58",
+  "age_days": 4930,
+  "active_days": 3832,
+  "total_commits": 21814,
   "total_authors": 1940,
   "active_authors_12mo": 99,
-  "commits_last_12mo": 593,
-  "total_files": 7283,
-  "total_lines": 799157,
-  "lines_added": 3055494,
-  "lines_removed": 1882198,
+  "commits_last_12mo": 602,
+  "total_files": 7280,
+  "total_lines": 792677,
+  "lines_added": 3062421,
+  "lines_removed": 1895605,
   "total_tags": 73,
   "era": "quiet",
   "top_authors": [
@@ -37,12 +37,13 @@
     },
     {
       "name": "Andrew Clark",
-      "commits": 1448
+      "commits": 1453
     }
   ],
   "author_commits": {
-    "Andrew Clark": 1448,
-    "Rick Hanlon": 319,
+    "Andrew Clark": 1453,
+    "Rick Hanlon": 322,
+    "Pieter De Baets": 21,
     "Trevor I. Lasn": 1,
     "Sebastian \"Sebbie\" Silbermann": 482,
     "Tomasz \u017belawski": 1,
@@ -68,7 +69,6 @@
     "Konstantin Adzer": 1,
     "Batri\u0107 Perovi\u0107": 1,
     "Hmache Abdellah": 1,
-    "Pieter De Baets": 20,
     "lauren": 822,
     "Jimmy Miller": 4,
     "Rusty Raven": 1,
@@ -1996,13 +1996,13 @@
     "2023": 1955,
     "2024": 2173,
     "2025": 1434,
-    "2026": 554
+    "2026": 563
   },
   "ai_assisted": {
-    "commits": 47,
+    "commits": 48,
     "authored": 0,
     "assistants": {
-      "Claude": 44,
+      "Claude": 45,
       "Cursor": 3,
       "Amp": 1
     },
@@ -2030,7 +2030,7 @@
       "2026-08": 13,
       "2026-09": 5,
       "2026-10": 5,
-      "2026-11": 8
+      "2026-11": 9
     },
     "commits_by_month": {
       "2024-12": 111,
@@ -2056,16 +2056,16 @@
       "2026-08": 45,
       "2026-09": 48,
       "2026-10": 48,
-      "2026-11": 48
+      "2026-11": 57
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 21805,
+    "commits": 21814,
     "by_kind": {
-      "organization": 4458,
-      "one_person": 7637,
-      "personal": 7362,
+      "organization": 4459,
+      "one_person": 7642,
+      "personal": 7365,
       "hidden": 2243,
       "unknown": 7,
       "bot": 98
@@ -2075,11 +2075,11 @@
     "top": [
       {
         "organization": "meta.com",
-        "commits": 4094,
-        "commits_last_12mo": 13,
+        "commits": 4095,
+        "commits_last_12mo": 14,
         "addresses": 75,
         "first_commit": "2013-06-03",
-        "last_commit": "2026-11-05"
+        "last_commit": "2026-11-23"
       },
       {
         "organization": "vercel.com",
@@ -2236,9 +2236,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 11,
-        "one_person": 52,
-        "personal": 29,
+        "organization": 12,
+        "one_person": 57,
+        "personal": 32,
         "hidden": 4,
         "unknown": 0,
         "bot": 0
@@ -2248,13 +2248,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 589,
+    "commits": 598,
     "authors": 99,
     "new_authors": 66,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 21707,
+    "commits": 21716,
     "commits_by_year": {
       "2013": 1412,
       "2014": 1946,
@@ -2269,12 +2269,12 @@
       "2023": 1938,
       "2024": 2146,
       "2025": 1432,
-      "2026": 550
+      "2026": 559
     },
-    "active_days": 3829
+    "active_days": 3832
   },
   "timezones": {
-    "+0000": 1317,
+    "+0000": 1318,
     "+0100": 2414,
     "+0200": 913,
     "+0300": 233,
@@ -2296,7 +2296,7 @@
     "-0200": 34,
     "-0300": 71,
     "-0400": 3451,
-    "-0500": 1704,
+    "-0500": 1712,
     "-0600": 265,
     "-0700": 6967,
     "-0800": 3329,
@@ -2304,7 +2304,7 @@
     "-1100": 1
   },
   "source_lines": {
-    "added": 2296429,
-    "current": 799157
+    "added": 2303352,
+    "current": 792677
   }
 }

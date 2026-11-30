@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:24:44+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:54:48+00:00",
   "name": "LlamaIndex",
   "report_path": "index.html",
   "first_commit": "2022-11-02 04:25:10",
-  "last_commit": "2026-11-14 02:10:23",
-  "age_days": 1473,
-  "active_days": 1182,
-  "total_commits": 7971,
-  "total_authors": 1920,
-  "active_authors_12mo": 277,
-  "commits_last_12mo": 664,
-  "total_files": 9798,
-  "total_lines": 1806273,
-  "lines_added": 13990478,
-  "lines_removed": 9451048,
+  "last_commit": "2026-11-26 01:31:57",
+  "age_days": 1485,
+  "active_days": 1184,
+  "total_commits": 7985,
+  "total_authors": 1921,
+  "active_authors_12mo": 272,
+  "commits_last_12mo": 678,
+  "total_files": 9800,
+  "total_lines": 1806451,
+  "lines_added": 14173212,
+  "lines_removed": 9599876,
   "total_tags": 277,
   "era": "steady",
   "top_authors": [
@@ -41,7 +41,8 @@
     }
   ],
   "author_commits": {
-    "Kevin Meyer": 4,
+    "CyanPersica": 1,
+    "Kevin Meyer": 10,
     "Logan": 1302,
     "Martim Santos": 10,
     "LuckVd": 1,
@@ -1967,13 +1968,13 @@
     "2023": 2382,
     "2024": 3281,
     "2025": 1564,
-    "2026": 609
+    "2026": 623
   },
   "ai_assisted": {
-    "commits": 16,
+    "commits": 22,
     "authored": 0,
     "assistants": {
-      "Claude": 14,
+      "Claude": 20,
       "Cursor": 2,
       "GitHub Copilot": 2
     },
@@ -2001,7 +2002,7 @@
       "2026-08": 0,
       "2026-09": 1,
       "2026-10": 0,
-      "2026-11": 2
+      "2026-11": 8
     },
     "commits_by_month": {
       "2024-12": 143,
@@ -2027,19 +2028,19 @@
       "2026-08": 46,
       "2026-09": 33,
       "2026-10": 11,
-      "2026-11": 9
+      "2026-11": 23
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7971,
+    "commits": 7985,
     "by_kind": {
       "organization": 211,
       "one_person": 476,
       "personal": 4696,
-      "hidden": 2063,
+      "hidden": 2070,
       "unknown": 0,
-      "bot": 525
+      "bot": 532
     },
     "organization_count": 23,
     "last_12mo_from": "2025-12",
@@ -2290,33 +2291,33 @@
         "organization": 0,
         "one_person": 2,
         "personal": 8,
-        "hidden": 10,
+        "hidden": 17,
         "unknown": 0,
-        "bot": 0
+        "bot": 7
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 562,
-    "authors": 271,
-    "new_authors": 222,
+    "commits": 569,
+    "authors": 272,
+    "new_authors": 223,
     "half_of_commits": 37
   },
   "humans": {
-    "commits": 7446,
+    "commits": 7453,
     "commits_by_year": {
       "2022": 135,
       "2023": 2378,
       "2024": 2890,
       "2025": 1529,
-      "2026": 514
+      "2026": 521
     },
-    "active_days": 1180
+    "active_days": 1181
   },
   "timezones": {
-    "+0000": 99,
+    "+0000": 101,
     "+0100": 505,
     "+0200": 579,
     "+0300": 181,
@@ -2327,7 +2328,7 @@
     "+0545": 12,
     "+0600": 15,
     "+0700": 89,
-    "+0800": 599,
+    "+0800": 600,
     "+0900": 118,
     "+0930": 3,
     "+1000": 30,
@@ -2337,14 +2338,14 @@
     "-0200": 1,
     "-0300": 104,
     "-0400": 588,
-    "-0500": 544,
+    "-0500": 555,
     "-0600": 1874,
     "-0700": 1193,
     "-0800": 814,
     "-1000": 1
   },
   "source_lines": {
-    "added": 3174836,
-    "current": 1806273
+    "added": 3175116,
+    "current": 1806451
   }
 }

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "title": "AI-assisted commits",
   "description": "Commits that name an AI coding assistant: as their author, as a co-author, or in the line it signs with. These are lower bounds: an assistant that leaves no mark in a commit is not counted, and a mark does not say how much of the commit the assistant wrote. A commit counts in the month it was written (its author date).",
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:37:33+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T07:05:55+00:00",
   "quarters": [
     "2025-Q1",
     "2025-Q2",
@@ -17,7 +17,7 @@
     {
       "name": "Aider",
       "report": "aider/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 13138,
         "ai_assisted": 4389,
@@ -162,9 +162,9 @@
     {
       "name": "Angular",
       "report": "angular/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 39456,
+        "commits": 39508,
         "ai_assisted": 3,
         "authored": 0,
         "assistants": {
@@ -203,7 +203,7 @@
           "share": 0.0
         },
         "2026-Q3": {
-          "commits": 841,
+          "commits": 842,
           "ai_assisted": 0,
           "share": 0.0
         }
@@ -290,7 +290,7 @@
           "ai_assisted": 0
         },
         "2026-08": {
-          "commits": 236,
+          "commits": 237,
           "ai_assisted": 0
         },
         "2026-09": {
@@ -298,7 +298,7 @@
           "ai_assisted": 0
         },
         "2026-10": {
-          "commits": 502,
+          "commits": 503,
           "ai_assisted": 3
         }
       }
@@ -306,14 +306,14 @@
     {
       "name": "Ant Design",
       "report": "ant-design/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 33408,
-        "ai_assisted": 343,
+        "commits": 33428,
+        "ai_assisted": 345,
         "authored": 21,
         "assistants": {
           "Gemini": 152,
-          "Claude": 145,
+          "Claude": 147,
           "GitHub Copilot": 64,
           "Cursor": 9,
           "CodeRabbit": 5
@@ -454,13 +454,13 @@
     {
       "name": "Apache Airflow",
       "report": "airflow/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 43371,
-        "ai_assisted": 668,
+        "commits": 43501,
+        "ai_assisted": 679,
         "authored": 0,
         "assistants": {
-          "Claude": 584,
+          "Claude": 595,
           "GitHub Copilot": 58,
           "Cursor": 29,
           "ChatGPT": 4,
@@ -604,9 +604,9 @@
     {
       "name": "Apache APISIX",
       "report": "apisix/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 5316,
+        "commits": 5335,
         "ai_assisted": 1,
         "authored": 0,
         "assistants": {
@@ -748,14 +748,14 @@
     {
       "name": "Apache Arrow",
       "report": "arrow/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 19570,
-        "ai_assisted": 43,
+        "commits": 19600,
+        "ai_assisted": 47,
         "authored": 0,
         "assistants": {
-          "GitHub Copilot": 30,
-          "Claude": 12,
+          "GitHub Copilot": 33,
+          "Claude": 13,
           "Jules": 1
         }
       },
@@ -894,18 +894,19 @@
     {
       "name": "Apache Beam",
       "report": "beam/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 49066,
-        "ai_assisted": 95,
+        "commits": 49209,
+        "ai_assisted": 99,
         "authored": 0,
         "assistants": {
           "Gemini": 51,
-          "Claude": 38,
+          "Claude": 40,
+          "ChatGPT": 3,
+          "Codex": 3,
           "Cursor": 3,
           "GitHub Copilot": 3,
-          "ChatGPT": 2,
-          "Codex": 2
+          "Grok": 1
         }
       },
       "quarters": {
@@ -940,9 +941,9 @@
           "share": 0.032
         },
         "2026-Q3": {
-          "commits": 856,
+          "commits": 859,
           "ai_assisted": 20,
-          "share": 0.0234
+          "share": 0.0233
         }
       },
       "months": {
@@ -1031,11 +1032,11 @@
           "ai_assisted": 2
         },
         "2026-09": {
-          "commits": 297,
+          "commits": 300,
           "ai_assisted": 5
         },
         "2026-10": {
-          "commits": 394,
+          "commits": 401,
           "ai_assisted": 7
         }
       }
@@ -1043,9 +1044,9 @@
     {
       "name": "Apache Cassandra",
       "report": "cassandra/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 32646,
+        "commits": 32680,
         "ai_assisted": 26,
         "authored": 0,
         "assistants": {
@@ -1182,7 +1183,7 @@
           "ai_assisted": 9
         },
         "2026-10": {
-          "commits": 152,
+          "commits": 153,
           "ai_assisted": 2
         }
       }
@@ -1190,9 +1191,9 @@
     {
       "name": "Apache DolphinScheduler",
       "report": "dolphinscheduler/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 9132,
+        "commits": 9140,
         "ai_assisted": 1,
         "authored": 0,
         "assistants": {
@@ -1334,14 +1335,15 @@
     {
       "name": "Apache Doris",
       "report": "doris/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 33242,
-        "ai_assisted": 248,
+        "commits": 33340,
+        "ai_assisted": 254,
         "authored": 1,
         "assistants": {
-          "Claude": 183,
+          "Claude": 188,
           "GitHub Copilot": 65,
+          "Codex": 1,
           "Cursor": 1
         }
       },
@@ -1480,9 +1482,9 @@
     {
       "name": "Apache Dubbo",
       "report": "dubbo/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 8937,
+        "commits": 8960,
         "ai_assisted": 9,
         "authored": 0,
         "assistants": {
@@ -1625,7 +1627,7 @@
     {
       "name": "Apache ECharts",
       "report": "echarts/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 10403,
         "ai_assisted": 0,
@@ -1767,15 +1769,15 @@
     {
       "name": "Apache Flink",
       "report": "flink/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 38917,
-        "ai_assisted": 278,
+        "commits": 38995,
+        "ai_assisted": 323,
         "authored": 0,
         "assistants": {
-          "Claude": 257,
-          "ChatGPT": 19,
-          "Codex": 16,
+          "Claude": 301,
+          "ChatGPT": 20,
+          "Codex": 17,
           "GitHub Copilot": 3,
           "Cursor": 2,
           "Gemini": 1,
@@ -1909,24 +1911,24 @@
           "ai_assisted": 47
         },
         "2026-10": {
-          "commits": 195,
-          "ai_assisted": 73
+          "commits": 197,
+          "ai_assisted": 75
         }
       }
     },
     {
       "name": "Apache Iceberg",
       "report": "iceberg/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 9723,
-        "ai_assisted": 141,
+        "commits": 9755,
+        "ai_assisted": 144,
         "authored": 0,
         "assistants": {
-          "Claude": 76,
+          "Claude": 79,
           "Codex": 37,
           "GitHub Copilot": 18,
-          "Cursor": 16,
+          "Cursor": 17,
           "ChatGPT": 7,
           "Grok": 3,
           "OpenCode": 2,
@@ -2068,16 +2070,16 @@
     {
       "name": "Apache Kafka",
       "report": "kafka/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 18757,
-        "ai_assisted": 126,
+        "commits": 18817,
+        "ai_assisted": 140,
         "authored": 0,
         "assistants": {
-          "Claude": 110,
+          "Claude": 122,
           "GitHub Copilot": 16,
-          "ChatGPT": 1,
-          "Codex": 1,
+          "ChatGPT": 3,
+          "Codex": 3,
           "Cursor": 1
         }
       },
@@ -2216,13 +2218,13 @@
     {
       "name": "Apache Pulsar",
       "report": "pulsar/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 15710,
-        "ai_assisted": 42,
+        "commits": 15785,
+        "ai_assisted": 45,
         "authored": 0,
         "assistants": {
-          "Claude": 33,
+          "Claude": 36,
           "GitHub Copilot": 8,
           "Cursor": 1
         }
@@ -2362,14 +2364,15 @@
     {
       "name": "Apache RocketMQ",
       "report": "rocketmq/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 9265,
-        "ai_assisted": 8,
+        "commits": 9318,
+        "ai_assisted": 11,
         "authored": 0,
         "assistants": {
-          "Claude": 5,
-          "Cursor": 3
+          "Claude": 6,
+          "Cursor": 4,
+          "Codex": 1
         }
       },
       "quarters": {
@@ -2507,9 +2510,9 @@
     {
       "name": "Apache ShardingSphere",
       "report": "shardingsphere/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 50177,
+        "commits": 50205,
         "ai_assisted": 63,
         "authored": 0,
         "assistants": {
@@ -2654,9 +2657,9 @@
     {
       "name": "Apache SkyWalking",
       "report": "skywalking/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 8696,
+        "commits": 8708,
         "ai_assisted": 5,
         "authored": 0,
         "assistants": {
@@ -2799,19 +2802,19 @@
     {
       "name": "Apache Spark",
       "report": "spark/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 51308,
-        "ai_assisted": 2820,
+        "commits": 51401,
+        "ai_assisted": 2897,
         "authored": 0,
         "assistants": {
-          "Claude": 2143,
-          "ChatGPT": 455,
-          "Codex": 454,
-          "Cursor": 226,
-          "GitHub Copilot": 52,
-          "Gemini": 51,
-          "Grok": 36,
+          "Claude": 2207,
+          "ChatGPT": 467,
+          "Codex": 466,
+          "Cursor": 229,
+          "GitHub Copilot": 53,
+          "Gemini": 52,
+          "Grok": 37,
           "Kiro": 22,
           "OpenCode": 6,
           "Unnamed assistant": 4,
@@ -2953,15 +2956,15 @@
     {
       "name": "Apache Superset",
       "report": "superset/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 24560,
-        "ai_assisted": 2300,
+        "commits": 24697,
+        "ai_assisted": 2347,
         "authored": 0,
         "assistants": {
-          "Claude": 2266,
+          "Claude": 2312,
           "GitHub Copilot": 35,
-          "Cursor": 14,
+          "Cursor": 15,
           "Devin": 7,
           "Codex": 2
         }
@@ -3101,15 +3104,15 @@
     {
       "name": "Argo CD",
       "report": "argo-cd/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 12024,
-        "ai_assisted": 125,
+        "commits": 12111,
+        "ai_assisted": 153,
         "authored": 0,
         "assistants": {
-          "Claude": 79,
+          "Claude": 105,
           "Cursor": 29,
-          "GitHub Copilot": 18
+          "GitHub Copilot": 20
         }
       },
       "quarters": {
@@ -3239,7 +3242,7 @@
           "ai_assisted": 17
         },
         "2026-10": {
-          "commits": 266,
+          "commits": 267,
           "ai_assisted": 36
         }
       }
@@ -3247,13 +3250,13 @@
     {
       "name": "Astro",
       "report": "astro/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 15467,
-        "ai_assisted": 34,
+        "commits": 15482,
+        "ai_assisted": 35,
         "authored": 1,
         "assistants": {
-          "Claude": 27,
+          "Claude": 28,
           "GitHub Copilot": 8,
           "Cursor": 1
         }
@@ -3393,13 +3396,13 @@
     {
       "name": "Bun",
       "report": "bun/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 18847,
-        "ai_assisted": 910,
+        "commits": 18899,
+        "ai_assisted": 930,
         "authored": 0,
         "assistants": {
-          "Claude": 892,
+          "Claude": 912,
           "CodeRabbit": 15,
           "Cursor": 6,
           "Devin": 1
@@ -3540,9 +3543,9 @@
     {
       "name": "Cilium",
       "report": "cilium/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 45858,
+        "commits": 45995,
         "ai_assisted": 2,
         "authored": 0,
         "assistants": {
@@ -3582,7 +3585,7 @@
           "share": 0.0
         },
         "2026-Q3": {
-          "commits": 1678,
+          "commits": 1680,
           "ai_assisted": 1,
           "share": 0.0006
         }
@@ -3665,7 +3668,7 @@
           "ai_assisted": 0
         },
         "2026-07": {
-          "commits": 554,
+          "commits": 556,
           "ai_assisted": 0
         },
         "2026-08": {
@@ -3677,7 +3680,7 @@
           "ai_assisted": 0
         },
         "2026-10": {
-          "commits": 522,
+          "commits": 529,
           "ai_assisted": 0
         }
       }
@@ -3685,9 +3688,9 @@
     {
       "name": "Claude Code",
       "report": "claude-code/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 1106,
+        "commits": 1186,
         "ai_assisted": 86,
         "authored": 17,
         "assistants": {
@@ -3829,9 +3832,9 @@
     {
       "name": "Cline",
       "report": "cline/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 7786,
+        "commits": 7797,
         "ai_assisted": 169,
         "authored": 0,
         "assistants": {
@@ -3975,9 +3978,9 @@
     {
       "name": "Codex CLI",
       "report": "codex/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 14047,
+        "commits": 14361,
         "ai_assisted": 102,
         "authored": 0,
         "assistants": {
@@ -4121,17 +4124,17 @@
     {
       "name": "containerd",
       "report": "containerd/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 17680,
-        "ai_assisted": 44,
+        "commits": 17715,
+        "ai_assisted": 47,
         "authored": 0,
         "assistants": {
-          "Claude": 35,
+          "Claude": 36,
+          "Codex": 5,
           "Gemini": 5,
+          "ChatGPT": 4,
           "OpenCode": 4,
-          "Codex": 3,
-          "ChatGPT": 2,
           "GitHub Copilot": 2,
           "Cursor": 1
         }
@@ -4168,9 +4171,9 @@
           "share": 0.0196
         },
         "2026-Q3": {
-          "commits": 506,
+          "commits": 514,
           "ai_assisted": 14,
-          "share": 0.0277
+          "share": 0.0272
         }
       },
       "months": {
@@ -4259,11 +4262,11 @@
           "ai_assisted": 4
         },
         "2026-09": {
-          "commits": 177,
+          "commits": 185,
           "ai_assisted": 3
         },
         "2026-10": {
-          "commits": 135,
+          "commits": 136,
           "ai_assisted": 8
         }
       }
@@ -4271,7 +4274,7 @@
     {
       "name": "Continue",
       "report": "continue/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 21569,
         "ai_assisted": 245,
@@ -4420,14 +4423,15 @@
     {
       "name": "CoreDNS",
       "report": "coredns/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 5262,
-        "ai_assisted": 10,
+        "commits": 5272,
+        "ai_assisted": 12,
         "authored": 0,
         "assistants": {
-          "Claude": 8,
-          "GitHub Copilot": 2
+          "Claude": 9,
+          "GitHub Copilot": 2,
+          "OpenCode": 1
         }
       },
       "quarters": {
@@ -4565,13 +4569,13 @@
     {
       "name": "CPython",
       "report": "cpython/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 134472,
-        "ai_assisted": 439,
+        "commits": 134575,
+        "ai_assisted": 461,
         "authored": 0,
         "assistants": {
-          "Claude": 436,
+          "Claude": 458,
           "GitHub Copilot": 2,
           "Codex": 1
         }
@@ -4711,13 +4715,13 @@
     {
       "name": "Crush",
       "report": "crush/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 4625,
-        "ai_assisted": 65,
+        "commits": 4898,
+        "ai_assisted": 66,
         "authored": 3,
         "assistants": {
-          "Claude": 52,
+          "Claude": 53,
           "GitHub Copilot": 10,
           "ChatGPT": 2,
           "OpenCode": 1
@@ -4858,9 +4862,9 @@
     {
       "name": "curl",
       "report": "curl/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 40574,
+        "commits": 40623,
         "ai_assisted": 3,
         "authored": 1,
         "assistants": {
@@ -5004,9 +5008,9 @@
     {
       "name": "Deno",
       "report": "deno/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 17403,
+        "commits": 17409,
         "ai_assisted": 431,
         "authored": 17,
         "assistants": {
@@ -5151,13 +5155,13 @@
     {
       "name": "Diffusers",
       "report": "diffusers/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 7088,
-        "ai_assisted": 124,
+        "commits": 7105,
+        "ai_assisted": 127,
         "authored": 0,
         "assistants": {
-          "Claude": 118,
+          "Claude": 121,
           "GitHub Copilot": 6
         }
       },
@@ -5296,9 +5300,9 @@
     {
       "name": "Django",
       "report": "django/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 35131,
+        "commits": 35146,
         "ai_assisted": 0,
         "authored": 0,
         "assistants": {}
@@ -5438,13 +5442,13 @@
     {
       "name": "Envoy",
       "report": "envoy/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 29887,
-        "ai_assisted": 164,
+        "commits": 29960,
+        "ai_assisted": 166,
         "authored": 23,
         "assistants": {
-          "Claude": 85,
+          "Claude": 87,
           "GitHub Copilot": 70,
           "Gemini": 10,
           "Jules": 1
@@ -5585,9 +5589,9 @@
     {
       "name": "etcd",
       "report": "etcd/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 25443,
+        "commits": 25463,
         "ai_assisted": 3,
         "authored": 0,
         "assistants": {
@@ -5627,7 +5631,7 @@
           "share": 0.0
         },
         "2026-Q3": {
-          "commits": 274,
+          "commits": 275,
           "ai_assisted": 1,
           "share": 0.0036
         }
@@ -5710,7 +5714,7 @@
           "ai_assisted": 0
         },
         "2026-07": {
-          "commits": 137,
+          "commits": 138,
           "ai_assisted": 0
         },
         "2026-08": {
@@ -5722,7 +5726,7 @@
           "ai_assisted": 1
         },
         "2026-10": {
-          "commits": 87,
+          "commits": 89,
           "ai_assisted": 2
         }
       }
@@ -5730,7 +5734,7 @@
     {
       "name": "FastAPI",
       "report": "fastapi/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 8134,
         "ai_assisted": 3,
@@ -5876,7 +5880,7 @@
     {
       "name": "Flask",
       "report": "flask/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 5566,
         "ai_assisted": 0,
@@ -6018,16 +6022,17 @@
     {
       "name": "Flux",
       "report": "flux/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 4161,
-        "ai_assisted": 32,
+        "commits": 4166,
+        "ai_assisted": 33,
         "authored": 0,
         "assistants": {
           "Claude": 28,
           "ChatGPT": 2,
           "Codex": 2,
           "GitHub Copilot": 1,
+          "Grok": 1,
           "OpenCode": 1,
           "Unnamed assistant": 1
         }
@@ -6159,17 +6164,17 @@
           "ai_assisted": 7
         },
         "2026-10": {
-          "commits": 113,
-          "ai_assisted": 5
+          "commits": 114,
+          "ai_assisted": 6
         }
       }
     },
     {
       "name": "Gemini CLI",
       "report": "gemini-cli/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 6640,
+        "commits": 6648,
         "ai_assisted": 275,
         "authored": 0,
         "assistants": {
@@ -6313,13 +6318,13 @@
     {
       "name": "Git",
       "report": "git/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 83079,
-        "ai_assisted": 113,
+        "commits": 83186,
+        "ai_assisted": 128,
         "authored": 0,
         "assistants": {
-          "Claude": 93,
+          "Claude": 108,
           "ChatGPT": 18,
           "Unnamed assistant": 4,
           "Gemini": 2
@@ -6452,7 +6457,7 @@
           "ai_assisted": 22
         },
         "2026-10": {
-          "commits": 373,
+          "commits": 377,
           "ai_assisted": 11
         }
       }
@@ -6460,9 +6465,9 @@
     {
       "name": "Go",
       "report": "go/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 68999,
+        "commits": 69251,
         "ai_assisted": 21,
         "authored": 0,
         "assistants": {
@@ -6498,14 +6503,14 @@
           "share": 0.0043
         },
         "2026-Q2": {
-          "commits": 954,
+          "commits": 958,
           "ai_assisted": 0,
           "share": 0.0
         },
         "2026-Q3": {
-          "commits": 1093,
+          "commits": 1130,
           "ai_assisted": 11,
-          "share": 0.0101
+          "share": 0.0097
         }
       },
       "months": {
@@ -6574,7 +6579,7 @@
           "ai_assisted": 0
         },
         "2026-04": {
-          "commits": 325,
+          "commits": 329,
           "ai_assisted": 0
         },
         "2026-05": {
@@ -6586,19 +6591,19 @@
           "ai_assisted": 0
         },
         "2026-07": {
-          "commits": 275,
+          "commits": 284,
           "ai_assisted": 0
         },
         "2026-08": {
-          "commits": 335,
+          "commits": 343,
           "ai_assisted": 5
         },
         "2026-09": {
-          "commits": 483,
+          "commits": 503,
           "ai_assisted": 6
         },
         "2026-10": {
-          "commits": 437,
+          "commits": 457,
           "ai_assisted": 1
         }
       }
@@ -6606,9 +6611,9 @@
     {
       "name": "goose",
       "report": "goose/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 6096,
+        "commits": 6152,
         "ai_assisted": 308,
         "authored": 0,
         "assistants": {
@@ -6755,9 +6760,9 @@
     {
       "name": "Harbor",
       "report": "harbor/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 12959,
+        "commits": 12967,
         "ai_assisted": 18,
         "authored": 0,
         "assistants": {
@@ -6901,9 +6906,9 @@
     {
       "name": "Helm",
       "report": "helm/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 10049,
+        "commits": 10056,
         "ai_assisted": 30,
         "authored": 2,
         "assistants": {
@@ -7048,15 +7053,16 @@
     {
       "name": "Home Assistant",
       "report": "home-assistant/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 125179,
-        "ai_assisted": 4927,
+        "commits": 126670,
+        "ai_assisted": 5455,
         "authored": 13,
         "assistants": {
-          "Claude": 3636,
-          "GitHub Copilot": 1389,
-          "Cursor": 36,
+          "Claude": 4133,
+          "GitHub Copilot": 1428,
+          "Cursor": 38,
+          "Amp": 1,
           "Jules": 1
         }
       },
@@ -7187,22 +7193,22 @@
           "ai_assisted": 410
         },
         "2026-10": {
-          "commits": 4554,
-          "ai_assisted": 1500
+          "commits": 4614,
+          "ai_assisted": 1517
         }
       }
     },
     {
       "name": "Homebrew",
       "report": "homebrew/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 54119,
-        "ai_assisted": 221,
+        "commits": 54314,
+        "ai_assisted": 224,
         "authored": 39,
         "assistants": {
-          "GitHub Copilot": 132,
-          "Claude": 85,
+          "GitHub Copilot": 133,
+          "Claude": 87,
           "CodeRabbit": 2,
           "Codex": 1,
           "Cursor": 1
@@ -7343,14 +7349,14 @@
     {
       "name": "Istio",
       "report": "istio/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 26924,
-        "ai_assisted": 26,
+        "commits": 26967,
+        "ai_assisted": 29,
         "authored": 0,
         "assistants": {
-          "Claude": 19,
-          "GitHub Copilot": 6,
+          "Claude": 21,
+          "GitHub Copilot": 7,
           "Cursor": 1
         }
       },
@@ -7489,13 +7495,13 @@
     {
       "name": "Jaeger",
       "report": "jaeger/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 5082,
-        "ai_assisted": 448,
+        "commits": 5099,
+        "ai_assisted": 458,
         "authored": 66,
         "assistants": {
-          "Claude": 349,
+          "Claude": 359,
           "GitHub Copilot": 98,
           "Cursor": 14,
           "Codex": 1
@@ -7636,9 +7642,9 @@
     {
       "name": "JAX",
       "report": "jax/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 40052,
+        "commits": 40151,
         "ai_assisted": 8,
         "authored": 0,
         "assistants": {
@@ -7772,7 +7778,7 @@
           "ai_assisted": 0
         },
         "2026-10": {
-          "commits": 849,
+          "commits": 852,
           "ai_assisted": 0
         }
       }
@@ -7780,9 +7786,9 @@
     {
       "name": "Kilo Code",
       "report": "kilocode/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 34461,
+        "commits": 34632,
         "ai_assisted": 175,
         "authored": 2,
         "assistants": {
@@ -7930,14 +7936,14 @@
     {
       "name": "KubeEdge",
       "report": "kubeedge/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 6522,
-        "ai_assisted": 8,
+        "commits": 6540,
+        "ai_assisted": 9,
         "authored": 0,
         "assistants": {
           "GitHub Copilot": 7,
-          "Claude": 1
+          "Claude": 2
         }
       },
       "quarters": {
@@ -7967,14 +7973,14 @@
           "share": 0.0
         },
         "2026-Q2": {
-          "commits": 89,
+          "commits": 90,
           "ai_assisted": 0,
           "share": 0.0
         },
         "2026-Q3": {
-          "commits": 87,
+          "commits": 89,
           "ai_assisted": 5,
-          "share": 0.0575
+          "share": 0.0562
         }
       },
       "months": {
@@ -8047,7 +8053,7 @@
           "ai_assisted": 0
         },
         "2026-05": {
-          "commits": 21,
+          "commits": 22,
           "ai_assisted": 0
         },
         "2026-06": {
@@ -8063,7 +8069,7 @@
           "ai_assisted": 0
         },
         "2026-09": {
-          "commits": 31,
+          "commits": 33,
           "ai_assisted": 5
         },
         "2026-10": {
@@ -8075,9 +8081,9 @@
     {
       "name": "Kubernetes",
       "report": "kubernetes/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 144080,
+        "commits": 144109,
         "ai_assisted": 10,
         "authored": 1,
         "assistants": {
@@ -8222,9 +8228,9 @@
     {
       "name": "LangChain",
       "report": "langchain/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 17258,
+        "commits": 17296,
         "ai_assisted": 57,
         "authored": 9,
         "assistants": {
@@ -8367,13 +8373,13 @@
     {
       "name": "Linkerd",
       "report": "linkerd/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 9218,
-        "ai_assisted": 3,
+        "commits": 9226,
+        "ai_assisted": 5,
         "authored": 0,
         "assistants": {
-          "Claude": 3
+          "Claude": 5
         }
       },
       "quarters": {
@@ -8511,18 +8517,18 @@
     {
       "name": "llama.cpp",
       "report": "llama-cpp/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 12648,
-        "ai_assisted": 474,
+        "commits": 12858,
+        "ai_assisted": 539,
         "authored": 2,
         "assistants": {
-          "Claude": 236,
+          "Claude": 289,
           "Pi": 119,
-          "Codex": 89,
+          "Codex": 101,
           "OpenCode": 20,
+          "ChatGPT": 15,
           "GitHub Copilot": 14,
-          "ChatGPT": 12,
           "Grok": 3,
           "Unnamed assistant": 3,
           "Gemini": 2,
@@ -8665,13 +8671,13 @@
     {
       "name": "LlamaIndex",
       "report": "llama-index/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 7971,
-        "ai_assisted": 16,
+        "commits": 7985,
+        "ai_assisted": 22,
         "authored": 0,
         "assistants": {
-          "Claude": 14,
+          "Claude": 20,
           "Cursor": 2,
           "GitHub Copilot": 2
         }
@@ -8811,13 +8817,13 @@
     {
       "name": "Matplotlib",
       "report": "matplotlib/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 55686,
-        "ai_assisted": 10,
+        "commits": 55722,
+        "ai_assisted": 11,
         "authored": 0,
         "assistants": {
-          "Claude": 5,
+          "Claude": 6,
           "Cursor": 2,
           "GitHub Copilot": 2,
           "OpenCode": 1
@@ -8958,13 +8964,13 @@
     {
       "name": "Milvus",
       "report": "milvus/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 26217,
-        "ai_assisted": 784,
+        "commits": 26312,
+        "ai_assisted": 802,
         "authored": 0,
         "assistants": {
-          "Claude": 779,
+          "Claude": 797,
           "Cursor": 6,
           "Devin": 1,
           "Factory Droid": 1,
@@ -9107,14 +9113,14 @@
     {
       "name": "Nacos",
       "report": "nacos/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 6393,
-        "ai_assisted": 324,
+        "commits": 6406,
+        "ai_assisted": 332,
         "authored": 0,
         "assistants": {
-          "Claude": 258,
-          "Codex": 70,
+          "Claude": 262,
+          "Codex": 74,
           "ChatGPT": 8,
           "Kiro": 5,
           "Cursor": 3,
@@ -9257,9 +9263,9 @@
     {
       "name": "Neovim",
       "report": "neovim/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 38852,
+        "commits": 38917,
         "ai_assisted": 57,
         "authored": 0,
         "assistants": {
@@ -9394,7 +9400,7 @@
           "ai_assisted": 0
         },
         "2026-10": {
-          "commits": 274,
+          "commits": 276,
           "ai_assisted": 1
         }
       }
@@ -9402,13 +9408,13 @@
     {
       "name": "Next.js",
       "report": "nextjs/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 36973,
-        "ai_assisted": 310,
+        "commits": 37089,
+        "ai_assisted": 321,
         "authored": 5,
         "assistants": {
-          "Claude": 248,
+          "Claude": 259,
           "Cursor": 53,
           "GitHub Copilot": 7,
           "Devin": 3
@@ -9549,9 +9555,9 @@
     {
       "name": "nginx",
       "report": "nginx/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 8807,
+        "commits": 8827,
         "ai_assisted": 6,
         "authored": 0,
         "assistants": {
@@ -9590,9 +9596,9 @@
           "share": 0.0
         },
         "2026-Q3": {
-          "commits": 102,
+          "commits": 104,
           "ai_assisted": 6,
-          "share": 0.0588
+          "share": 0.0577
         }
       },
       "months": {
@@ -9677,7 +9683,7 @@
           "ai_assisted": 0
         },
         "2026-08": {
-          "commits": 28,
+          "commits": 30,
           "ai_assisted": 0
         },
         "2026-09": {
@@ -9685,7 +9691,7 @@
           "ai_assisted": 6
         },
         "2026-10": {
-          "commits": 25,
+          "commits": 32,
           "ai_assisted": 0
         }
       }
@@ -9693,20 +9699,20 @@
     {
       "name": "Node.js",
       "report": "nodejs/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 49724,
-        "ai_assisted": 827,
+        "commits": 49886,
+        "ai_assisted": 875,
         "authored": 0,
         "assistants": {
-          "Codex": 284,
+          "Codex": 286,
           "OpenCode": 235,
-          "Claude": 160,
-          "ChatGPT": 85,
-          "Unnamed assistant": 25,
-          "Pi": 20,
-          "Grok": 15,
-          "Cursor": 10,
+          "Claude": 193,
+          "ChatGPT": 86,
+          "Unnamed assistant": 32,
+          "Pi": 21,
+          "Grok": 17,
+          "Cursor": 14,
           "GitHub Copilot": 10,
           "Amp": 1,
           "Gemini": 1,
@@ -9840,7 +9846,7 @@
           "ai_assisted": 217
         },
         "2026-10": {
-          "commits": 490,
+          "commits": 495,
           "ai_assisted": 218
         }
       }
@@ -9848,9 +9854,9 @@
     {
       "name": "NumPy",
       "report": "numpy/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 42592,
+        "commits": 42639,
         "ai_assisted": 40,
         "authored": 2,
         "assistants": {
@@ -9994,13 +10000,13 @@
     {
       "name": "Nuxt",
       "report": "nuxt/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 16261,
-        "ai_assisted": 30,
+        "commits": 16335,
+        "ai_assisted": 31,
         "authored": 0,
         "assistants": {
-          "Claude": 24,
+          "Claude": 25,
           "CodeRabbit": 3,
           "GitHub Copilot": 3
         }
@@ -10140,9 +10146,9 @@
     {
       "name": "Ollama",
       "report": "ollama/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 6016,
+        "commits": 6024,
         "ai_assisted": 4,
         "authored": 0,
         "assistants": {
@@ -10285,14 +10291,14 @@
     {
       "name": "OpenCode",
       "report": "opencode/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 23187,
-        "ai_assisted": 139,
+        "commits": 23637,
+        "ai_assisted": 141,
         "authored": 1,
         "assistants": {
           "OpenCode": 81,
-          "Claude": 42,
+          "Claude": 44,
           "GitHub Copilot": 13,
           "Cursor": 3,
           "Jules": 1
@@ -10433,14 +10439,14 @@
     {
       "name": "OpenHands",
       "report": "openhands/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 9190,
-        "ai_assisted": 2670,
+        "commits": 9276,
+        "ai_assisted": 2701,
         "authored": 17,
         "assistants": {
-          "OpenHands": 2424,
-          "Claude": 233,
+          "OpenHands": 2442,
+          "Claude": 246,
           "Cursor": 38,
           "GitHub Copilot": 5,
           "Codex": 4,
@@ -10584,7 +10590,7 @@
     {
       "name": "OpenHarmony ArkUI",
       "report": "openharmony-arkui/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 111193,
         "ai_assisted": 26,
@@ -10729,7 +10735,7 @@
     {
       "name": "OpenHarmony LiteOS-A",
       "report": "openharmony-liteos-a/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 1516,
         "ai_assisted": 0,
@@ -10871,13 +10877,13 @@
     {
       "name": "PaddlePaddle",
       "report": "paddle/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 58241,
-        "ai_assisted": 148,
+        "commits": 58252,
+        "ai_assisted": 153,
         "authored": 0,
         "assistants": {
-          "Claude": 68,
+          "Claude": 73,
           "GitHub Copilot": 67,
           "Codex": 17,
           "Cursor": 1
@@ -11018,14 +11024,14 @@
     {
       "name": "pandas",
       "report": "pandas/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 39930,
-        "ai_assisted": 1671,
+        "commits": 39966,
+        "ai_assisted": 1698,
         "authored": 1,
         "assistants": {
-          "Claude": 1667,
-          "Cursor": 2,
+          "Claude": 1693,
+          "Cursor": 3,
           "Devin": 1,
           "GitHub Copilot": 1
         }
@@ -11165,9 +11171,9 @@
     {
       "name": "pip",
       "report": "pip/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 16501,
+        "commits": 16505,
         "ai_assisted": 4,
         "authored": 0,
         "assistants": {
@@ -11311,9 +11317,9 @@
     {
       "name": "PostgreSQL",
       "report": "postgres/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 66101,
+        "commits": 66167,
         "ai_assisted": 0,
         "authored": 0,
         "assistants": {}
@@ -11453,9 +11459,9 @@
     {
       "name": "Prometheus",
       "report": "prometheus/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 19331,
+        "commits": 19364,
         "ai_assisted": 78,
         "authored": 3,
         "assistants": {
@@ -11601,9 +11607,9 @@
     {
       "name": "Pydantic",
       "report": "pydantic/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 5963,
+        "commits": 5990,
         "ai_assisted": 4,
         "authored": 0,
         "assistants": {
@@ -11746,16 +11752,18 @@
     {
       "name": "pytest",
       "report": "pytest/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 17929,
-        "ai_assisted": 139,
-        "authored": 22,
+        "commits": 17971,
+        "ai_assisted": 159,
+        "authored": 24,
         "assistants": {
-          "Claude": 128,
-          "Codex": 7,
+          "Claude": 145,
+          "Codex": 9,
           "Cursor": 3,
-          "Factory Droid": 1
+          "ChatGPT": 2,
+          "Factory Droid": 1,
+          "Gemini": 1
         }
       },
       "quarters": {
@@ -11885,7 +11893,7 @@
           "ai_assisted": 17
         },
         "2026-10": {
-          "commits": 92,
+          "commits": 94,
           "ai_assisted": 27
         }
       }
@@ -11893,15 +11901,15 @@
     {
       "name": "PyTorch",
       "report": "pytorch/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 114768,
-        "ai_assisted": 1047,
+        "commits": 115094,
+        "ai_assisted": 1104,
         "authored": 5,
         "assistants": {
-          "Claude": 876,
-          "Cursor": 79,
-          "GitHub Copilot": 67,
+          "Claude": 927,
+          "Cursor": 84,
+          "GitHub Copilot": 68,
           "Codex": 19,
           "ChatGPT": 16
         }
@@ -12041,9 +12049,9 @@
     {
       "name": "Qwen Code",
       "report": "qwen-code/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 12874,
+        "commits": 13141,
         "ai_assisted": 669,
         "authored": 6,
         "assistants": {
@@ -12192,15 +12200,15 @@
     {
       "name": "Ray",
       "report": "ray/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 32711,
-        "ai_assisted": 1317,
+        "commits": 32764,
+        "ai_assisted": 1346,
         "authored": 0,
         "assistants": {
-          "Claude": 1000,
-          "Gemini": 276,
-          "GitHub Copilot": 55,
+          "Claude": 1024,
+          "Gemini": 278,
+          "GitHub Copilot": 59,
           "Cursor": 31
         }
       },
@@ -12339,13 +12347,13 @@
     {
       "name": "React",
       "report": "react/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 21805,
-        "ai_assisted": 47,
+        "commits": 21814,
+        "ai_assisted": 48,
         "authored": 0,
         "assistants": {
-          "Claude": 44,
+          "Claude": 45,
           "Cursor": 3,
           "Amp": 1
         }
@@ -12485,13 +12493,13 @@
     {
       "name": "Redis",
       "report": "redis/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 13463,
-        "ai_assisted": 68,
+        "commits": 13479,
+        "ai_assisted": 70,
         "authored": 0,
         "assistants": {
-          "Claude": 59,
+          "Claude": 61,
           "GitHub Copilot": 10,
           "Cursor": 1
         }
@@ -12631,7 +12639,7 @@
     {
       "name": "Requests",
       "report": "requests/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
         "commits": 6496,
         "ai_assisted": 1,
@@ -12775,9 +12783,9 @@
     {
       "name": "Ruff",
       "report": "ruff/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 18365,
+        "commits": 18561,
         "ai_assisted": 72,
         "authored": 0,
         "assistants": {
@@ -12921,13 +12929,13 @@
     {
       "name": "Rust",
       "report": "rust/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 349567,
-        "ai_assisted": 17,
+        "commits": 350272,
+        "ai_assisted": 18,
         "authored": 0,
         "assistants": {
-          "Claude": 11,
+          "Claude": 12,
           "GitHub Copilot": 3,
           "ChatGPT": 1,
           "Codex": 1,
@@ -12946,7 +12954,7 @@
           "share": 0.0
         },
         "2025-Q3": {
-          "commits": 8603,
+          "commits": 8606,
           "ai_assisted": 0,
           "share": 0.0
         },
@@ -12956,17 +12964,17 @@
           "share": 0.0
         },
         "2026-Q1": {
-          "commits": 8022,
+          "commits": 8023,
           "ai_assisted": 2,
           "share": 0.0002
         },
         "2026-Q2": {
-          "commits": 8687,
+          "commits": 8688,
           "ai_assisted": 7,
           "share": 0.0008
         },
         "2026-Q3": {
-          "commits": 10566,
+          "commits": 10580,
           "ai_assisted": 6,
           "share": 0.0006
         }
@@ -13009,7 +13017,7 @@
           "ai_assisted": 0
         },
         "2025-09": {
-          "commits": 2387,
+          "commits": 2390,
           "ai_assisted": 0
         },
         "2025-10": {
@@ -13029,7 +13037,7 @@
           "ai_assisted": 0
         },
         "2026-02": {
-          "commits": 2704,
+          "commits": 2705,
           "ai_assisted": 0
         },
         "2026-03": {
@@ -13045,7 +13053,7 @@
           "ai_assisted": 3
         },
         "2026-06": {
-          "commits": 2853,
+          "commits": 2854,
           "ai_assisted": 3
         },
         "2026-07": {
@@ -13053,15 +13061,15 @@
           "ai_assisted": 3
         },
         "2026-08": {
-          "commits": 3798,
+          "commits": 3802,
           "ai_assisted": 2
         },
         "2026-09": {
-          "commits": 3114,
+          "commits": 3124,
           "ai_assisted": 1
         },
         "2026-10": {
-          "commits": 3340,
+          "commits": 3363,
           "ai_assisted": 2
         }
       }
@@ -13069,14 +13077,14 @@
     {
       "name": "scikit-learn",
       "report": "scikit-learn/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 34185,
-        "ai_assisted": 25,
+        "commits": 34217,
+        "ai_assisted": 31,
         "authored": 3,
         "assistants": {
-          "Claude": 14,
-          "Cursor": 6,
+          "Claude": 19,
+          "Cursor": 8,
           "GitHub Copilot": 6
         }
       },
@@ -13215,13 +13223,13 @@
     {
       "name": "SciPy",
       "report": "scipy/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 38644,
-        "ai_assisted": 63,
+        "commits": 38690,
+        "ai_assisted": 66,
         "authored": 1,
         "assistants": {
-          "Claude": 53,
+          "Claude": 56,
           "Warp": 5,
           "GitHub Copilot": 4,
           "Devin": 1
@@ -13259,9 +13267,9 @@
           "share": 0.0236
         },
         "2026-Q3": {
-          "commits": 572,
-          "ai_assisted": 10,
-          "share": 0.0175
+          "commits": 575,
+          "ai_assisted": 11,
+          "share": 0.0191
         }
       },
       "months": {
@@ -13342,15 +13350,15 @@
           "ai_assisted": 3
         },
         "2026-07": {
-          "commits": 171,
+          "commits": 172,
           "ai_assisted": 5
         },
         "2026-08": {
-          "commits": 228,
-          "ai_assisted": 2
+          "commits": 229,
+          "ai_assisted": 3
         },
         "2026-09": {
-          "commits": 173,
+          "commits": 174,
           "ai_assisted": 3
         },
         "2026-10": {
@@ -13362,18 +13370,18 @@
     {
       "name": "SGLang",
       "report": "sglang/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 23166,
-        "ai_assisted": 2295,
+        "commits": 23672,
+        "ai_assisted": 2452,
         "authored": 0,
         "assistants": {
-          "Claude": 1957,
+          "Claude": 2104,
           "Gemini": 177,
-          "Cursor": 159,
-          "GitHub Copilot": 30,
+          "Cursor": 167,
+          "GitHub Copilot": 32,
+          "Codex": 6,
           "Devin": 6,
-          "Codex": 5,
           "CodeRabbit": 1,
           "OpenHands": 1
         }
@@ -13513,9 +13521,9 @@
     {
       "name": "SQLAlchemy",
       "report": "sqlalchemy/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 18531,
+        "commits": 18533,
         "ai_assisted": 1,
         "authored": 0,
         "assistants": {
@@ -13657,13 +13665,13 @@
     {
       "name": "Svelte",
       "report": "svelte/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 11497,
-        "ai_assisted": 24,
+        "commits": 11553,
+        "ai_assisted": 26,
         "authored": 1,
         "assistants": {
-          "Claude": 18,
+          "Claude": 20,
           "GitHub Copilot": 4,
           "Codex": 2
         }
@@ -13803,13 +13811,13 @@
     {
       "name": "Tailwind CSS",
       "report": "tailwindcss/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 6959,
-        "ai_assisted": 19,
+        "commits": 6987,
+        "ai_assisted": 22,
         "authored": 0,
         "assistants": {
-          "Claude": 18,
+          "Claude": 21,
           "CodeRabbit": 2,
           "Codex": 1
         }
@@ -13949,9 +13957,9 @@
     {
       "name": "TensorFlow",
       "report": "tensorflow/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 204129,
+        "commits": 204443,
         "ai_assisted": 55,
         "authored": 0,
         "assistants": {
@@ -14095,9 +14103,9 @@
     {
       "name": "TiDB",
       "report": "tidb/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 29017,
+        "commits": 29092,
         "ai_assisted": 6,
         "authored": 6,
         "assistants": {
@@ -14239,9 +14247,9 @@
     {
       "name": "TiKV",
       "report": "tikv/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 8558,
+        "commits": 8560,
         "ai_assisted": 4,
         "authored": 0,
         "assistants": {
@@ -14384,15 +14392,15 @@
     {
       "name": "Transformers",
       "report": "transformers/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 24963,
-        "ai_assisted": 389,
+        "commits": 25101,
+        "ai_assisted": 428,
         "authored": 0,
         "assistants": {
-          "Claude": 371,
+          "Claude": 408,
+          "Cursor": 9,
           "GitHub Copilot": 9,
-          "Cursor": 7,
           "OpenHands": 3,
           "Codex": 1,
           "Jules": 1
@@ -14533,13 +14541,13 @@
     {
       "name": "TypeScript",
       "report": "typescript/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 39786,
-        "ai_assisted": 485,
+        "commits": 39805,
+        "ai_assisted": 490,
         "authored": 359,
         "assistants": {
-          "GitHub Copilot": 475,
+          "GitHub Copilot": 480,
           "Claude": 9,
           "Codex": 1,
           "Cursor": 1
@@ -14680,9 +14688,9 @@
     {
       "name": "uv",
       "report": "uv/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 11423,
+        "commits": 11462,
         "ai_assisted": 155,
         "authored": 2,
         "assistants": {
@@ -14827,9 +14835,9 @@
     {
       "name": "Vite",
       "report": "vite/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 9951,
+        "commits": 9979,
         "ai_assisted": 68,
         "authored": 37,
         "assistants": {
@@ -14975,17 +14983,17 @@
     {
       "name": "vLLM",
       "report": "vllm/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 26057,
-        "ai_assisted": 3644,
+        "commits": 26486,
+        "ai_assisted": 3859,
         "authored": 6,
         "assistants": {
-          "Claude": 2725,
-          "Codex": 400,
+          "Claude": 2914,
+          "Codex": 409,
           "Gemini": 309,
-          "Cursor": 220,
-          "GitHub Copilot": 66,
+          "Cursor": 235,
+          "GitHub Copilot": 72,
           "OpenCode": 10,
           "Devin": 7,
           "CodeRabbit": 2,
@@ -15127,14 +15135,14 @@
     {
       "name": "VS Code",
       "report": "vscode/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 172319,
-        "ai_assisted": 11619,
-        "authored": 1166,
+        "commits": 172912,
+        "ai_assisted": 12178,
+        "authored": 1167,
         "assistants": {
-          "GitHub Copilot": 11542,
-          "Claude": 77,
+          "GitHub Copilot": 12099,
+          "Claude": 79,
           "Cursor": 8,
           "ChatGPT": 1,
           "Codex": 1
@@ -15275,9 +15283,9 @@
     {
       "name": "Vue",
       "report": "vue/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 7304,
+        "commits": 7311,
         "ai_assisted": 0,
         "authored": 0,
         "assistants": {}
@@ -15417,15 +15425,15 @@
     {
       "name": "webpack",
       "report": "webpack/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 20700,
-        "ai_assisted": 466,
+        "commits": 20799,
+        "ai_assisted": 508,
         "authored": 2,
         "assistants": {
-          "Claude": 453,
-          "CodeRabbit": 8,
-          "GitHub Copilot": 6
+          "Claude": 478,
+          "GitHub Copilot": 24,
+          "CodeRabbit": 8
         }
       },
       "quarters": {
@@ -15563,13 +15571,13 @@
     {
       "name": "Zed",
       "report": "zed/index.html",
-      "counted_by": "gitstats 2.12.4.post1.dev11",
+      "counted_by": "gitstats 2.13.0.post1.dev1",
       "all_time": {
-        "commits": 40957,
-        "ai_assisted": 197,
+        "commits": 41067,
+        "ai_assisted": 200,
         "authored": 1,
         "assistants": {
-          "Claude": 148,
+          "Claude": 151,
           "Amp": 26,
           "Factory Droid": 11,
           "GitHub Copilot": 9,

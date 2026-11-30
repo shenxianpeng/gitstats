@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:25:38+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:55:54+00:00",
   "name": "Linkerd",
   "report_path": "index.html",
   "first_commit": "2017-12-05 00:17:02",
-  "last_commit": "2026-11-20 16:11:34",
-  "age_days": 3273,
-  "active_days": 2009,
-  "total_commits": 9218,
-  "total_authors": 404,
+  "last_commit": "2026-11-27 16:44:24",
+  "age_days": 3280,
+  "active_days": 2014,
+  "total_commits": 9226,
+  "total_authors": 405,
   "active_authors_12mo": 33,
-  "commits_last_12mo": 734,
-  "total_files": 1469,
-  "total_lines": 266487,
-  "lines_added": 1209634,
-  "lines_removed": 767083,
-  "total_tags": 425,
+  "commits_last_12mo": 742,
+  "total_files": 1474,
+  "total_lines": 267394,
+  "lines_added": 1211591,
+  "lines_removed": 768005,
+  "total_tags": 426,
   "era": "steady",
   "top_authors": [
     {
@@ -41,15 +41,16 @@
     }
   ],
   "author_commits": {
+    "Donald Anyamba": 1,
+    "Raymond Kroeker": 12,
+    "Matt Bailey": 3,
+    "Allison Richardet": 9,
+    "Anthony Turcios": 5,
     "Ehsan Shirazi": 1,
     "l5d-bot": 144,
-    "Raymond Kroeker": 11,
     "toidiu": 5,
     "Alejandro Pedraza": 626,
     "Spicy Shark": 1,
-    "Anthony Turcios": 4,
-    "Allison Richardet": 7,
-    "Matt Bailey": 1,
     "Pujitha Paladugu": 2,
     "Flynn": 6,
     "Zain Qureshi": 1,
@@ -456,13 +457,13 @@
     "2023": 1054,
     "2024": 1235,
     "2025": 1042,
-    "2026": 685
+    "2026": 693
   },
   "ai_assisted": {
-    "commits": 3,
+    "commits": 5,
     "authored": 0,
     "assistants": {
-      "Claude": 3
+      "Claude": 5
     },
     "by_month": {
       "2024-12": 0,
@@ -488,7 +489,7 @@
       "2026-08": 0,
       "2026-09": 1,
       "2026-10": 1,
-      "2026-11": 1
+      "2026-11": 3
     },
     "commits_by_month": {
       "2024-12": 94,
@@ -514,30 +515,30 @@
       "2026-08": 42,
       "2026-09": 59,
       "2026-10": 22,
-      "2026-11": 16
+      "2026-11": 24
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9218,
+    "commits": 9226,
     "by_kind": {
-      "organization": 2928,
+      "organization": 2931,
       "one_person": 705,
-      "personal": 818,
-      "hidden": 350,
+      "personal": 819,
+      "hidden": 353,
       "unknown": 0,
-      "bot": 4417
+      "bot": 4418
     },
     "organization_count": 4,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "buoyant.io",
-        "commits": 2910,
-        "commits_last_12mo": 89,
+        "commits": 2913,
+        "commits_last_12mo": 92,
         "addresses": 22,
         "first_commit": "2017-12-05",
-        "last_commit": "2026-11-06"
+        "last_commit": "2026-11-26"
       },
       {
         "organization": "fujitsu.com",
@@ -622,25 +623,25 @@
         "bot": 177
       },
       "2026-Q4": {
-        "organization": 11,
+        "organization": 14,
         "one_person": 2,
-        "personal": 2,
-        "hidden": 5,
+        "personal": 3,
+        "hidden": 8,
         "unknown": 0,
-        "bot": 18
+        "bot": 19
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 162,
-    "authors": 32,
-    "new_authors": 24,
+    "commits": 169,
+    "authors": 33,
+    "new_authors": 25,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 4801,
+    "commits": 4808,
     "commits_by_year": {
       "2017": 65,
       "2018": 948,
@@ -651,13 +652,13 @@
       "2023": 387,
       "2024": 322,
       "2025": 231,
-      "2026": 113
+      "2026": 120
     },
-    "active_days": 1701
+    "active_days": 1705
   },
   "timezones": {
     "+0000": 339,
-    "+0100": 343,
+    "+0100": 344,
     "+0200": 252,
     "+0300": 116,
     "+0330": 1,
@@ -670,14 +671,14 @@
     "+1100": 7,
     "-0300": 12,
     "-0400": 372,
-    "-0500": 2137,
-    "-0600": 274,
-    "-0700": 3334,
-    "-0800": 1459,
+    "-0500": 2138,
+    "-0600": 276,
+    "-0700": 3336,
+    "-0800": 1461,
     "-1000": 114
   },
   "source_lines": {
-    "added": 567394,
-    "current": 266487
+    "added": 569211,
+    "current": 267394
   }
 }

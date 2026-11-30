@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:23:05+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:52:54+00:00",
   "name": "goose",
   "report_path": "index.html",
   "first_commit": "2024-08-23 23:39:04",
-  "last_commit": "2026-11-23 01:28:00",
-  "age_days": 822,
-  "active_days": 671,
-  "total_commits": 6096,
-  "total_authors": 682,
-  "active_authors_12mo": 434,
-  "commits_last_12mo": 3217,
-  "total_files": 2617,
-  "total_lines": 1094106,
-  "lines_added": 2520635,
-  "lines_removed": 1375642,
-  "total_tags": 95,
+  "last_commit": "2026-11-26 23:01:24",
+  "age_days": 825,
+  "active_days": 674,
+  "total_commits": 6152,
+  "total_authors": 684,
+  "active_authors_12mo": 435,
+  "commits_last_12mo": 3273,
+  "total_files": 2626,
+  "total_lines": 1105534,
+  "lines_added": 2543584,
+  "lines_removed": 1387610,
+  "total_tags": 96,
   "era": "peak",
   "top_authors": [
     {
-      "name": "Douwe Osinga",
-      "commits": 341
+      "name": "Lifei Zhou",
+      "commits": 354
     },
     {
-      "name": "Lifei Zhou",
-      "commits": 336
+      "name": "Douwe Osinga",
+      "commits": 341
     },
     {
       "name": "Alex Hancock",
@@ -41,7 +41,11 @@
     }
   ],
   "author_commits": {
-    "Lifei Zhou": 336,
+    "nako-ruru": 1,
+    "Abhijay Jain": 102,
+    "Lifei Zhou": 354,
+    "Alhibb": 1,
+    "Raunak Burrows": 2,
     "Willem Ave": 1,
     "Ramit Mitra": 1,
     "Lee-Si-Yoon": 3,
@@ -57,7 +61,6 @@
     "ogormans-deptstack": 1,
     "Anshu Saurabh": 2,
     "jaias92": 2,
-    "Abhijay Jain": 101,
     "GokayAI": 3,
     "nosmile99": 3,
     "AL\u0130 EREN ONYIL": 2,
@@ -70,7 +73,6 @@
     "Alexis Rohou": 3,
     "Terje Husby": 1,
     "Cross2pro": 1,
-    "Raunak Burrows": 1,
     "LeonChristoefl": 1,
     "Adam Dalloul": 3,
     "Smiral Rashinkar": 2,
@@ -727,7 +729,7 @@
   "commits_by_year": {
     "2024": 187,
     "2025": 2859,
-    "2026": 3050
+    "2026": 3106
   },
   "ai_assisted": {
     "commits": 308,
@@ -790,30 +792,30 @@
       "2026-08": 348,
       "2026-09": 199,
       "2026-10": 152,
-      "2026-11": 183
+      "2026-11": 239
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6096,
+    "commits": 6152,
     "by_kind": {
-      "organization": 2255,
+      "organization": 2273,
       "one_person": 423,
-      "personal": 1325,
-      "hidden": 1682,
+      "personal": 1328,
+      "hidden": 1683,
       "unknown": 0,
-      "bot": 411
+      "bot": 445
     },
     "organization_count": 5,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "squareup.com",
-        "commits": 1115,
-        "commits_last_12mo": 473,
+        "commits": 1133,
+        "commits_last_12mo": 491,
         "addresses": 37,
         "first_commit": "2024-08-24",
-        "last_commit": "2026-11-22"
+        "last_commit": "2026-11-26"
       },
       {
         "organization": "block.xyz",
@@ -906,34 +908,34 @@
         "bot": 138
       },
       "2026-Q4": {
-        "organization": 144,
+        "organization": 162,
         "one_person": 18,
-        "personal": 71,
-        "hidden": 44,
+        "personal": 74,
+        "hidden": 45,
         "unknown": 0,
-        "bot": 58
+        "bot": 92
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 2838,
-    "authors": 433,
-    "new_authors": 380,
-    "half_of_commits": 10
+    "commits": 2860,
+    "authors": 435,
+    "new_authors": 382,
+    "half_of_commits": 9
   },
   "humans": {
-    "commits": 5685,
+    "commits": 5707,
     "commits_by_year": {
       "2024": 187,
       "2025": 2821,
-      "2026": 2677
+      "2026": 2699
     },
-    "active_days": 668
+    "active_days": 672
   },
   "timezones": {
-    "+0000": 890,
+    "+0000": 942,
     "+0100": 202,
     "+0200": 241,
     "+0300": 35,
@@ -945,7 +947,7 @@
     "+0800": 116,
     "+0900": 36,
     "+1000": 394,
-    "+1100": 217,
+    "+1100": 221,
     "+1200": 14,
     "+1300": 4,
     "-0300": 38,
@@ -958,7 +960,7 @@
     "-1000": 8
   },
   "source_lines": {
-    "added": 2299095,
-    "current": 1094106
+    "added": 2319960,
+    "current": 1105534
   }
 }

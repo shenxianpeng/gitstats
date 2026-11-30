@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:21:55+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:51:50+00:00",
   "name": "pandas",
   "report_path": "index.html",
   "first_commit": "2009-07-31 15:07:16",
-  "last_commit": "2026-11-22 18:11:55",
-  "age_days": 6324,
-  "active_days": 5336,
-  "total_commits": 39930,
-  "total_authors": 4080,
+  "last_commit": "2026-11-30 02:53:58",
+  "age_days": 6331,
+  "active_days": 5342,
+  "total_commits": 39966,
+  "total_authors": 4084,
   "active_authors_12mo": 401,
-  "commits_last_12mo": 3143,
+  "commits_last_12mo": 3179,
   "total_files": 2701,
-  "total_lines": 961552,
-  "lines_added": 3376056,
-  "lines_removed": 2281872,
+  "total_lines": 964303,
+  "lines_added": 3396320,
+  "lines_removed": 2295783,
   "total_tags": 102,
   "era": "steady",
   "top_authors": [
     {
       "name": "jbrockmendel",
-      "commits": 6667
+      "commits": 6691
     },
     {
       "name": "Jeff Reback",
@@ -37,18 +37,26 @@
     },
     {
       "name": "Matthew Roeschke",
-      "commits": 1557
+      "commits": 1558
     }
   ],
   "author_commits": {
-    "jbrockmendel": 6667,
-    "Fangchen Li": 192,
+    "jbrockmendel": 6691,
+    "Aidan Feldman": 23,
+    "minjun-tilda": 1,
+    "Charles": 1,
+    "AMAN KUMAR": 1,
+    "ramchaser": 4,
+    "Matthew Roeschke": 1558,
+    "Richard Shadrach": 575,
+    "Fangchen Li": 193,
+    "ASWANTH R": 2,
+    "a12san": 1,
     "Joris Van den Bossche": 1704,
     "Zeyad Rabie": 2,
     "Prem gosavi": 1,
     "Fabio Vincenzi": 1,
     "dilksh-sharma": 1,
-    "Richard Shadrach": 574,
     "Krish Koria": 1,
     "hatemadi15": 2,
     "Mutasim ur Rehman": 2,
@@ -58,7 +66,6 @@
     "layeh": 1,
     "Iason Krommydas": 1,
     "Vividh Yadav": 1,
-    "Aidan Feldman": 22,
     "Anirudh": 2,
     "Laraib Butt": 1,
     "Koussay-mehdouani": 1,
@@ -83,13 +90,11 @@
     "Junpei Zhang": 2,
     "Filipe Rangel": 1,
     "Krishn": 1,
-    "Matthew Roeschke": 1557,
     "Likhitha J": 4,
     "Pranav Choudhary": 5,
     "Abhishek kr. Chauhan": 1,
     "Shriraj Jadhav": 1,
     "Tharoboiz": 1,
-    "ramchaser": 3,
     "Mohd Maaz Khan": 3,
     "Noah": 4,
     "matiaslindgren": 10,
@@ -124,7 +129,6 @@
     "Itssubhraneelbruv": 1,
     "furqankhan": 1,
     "Aahan G": 1,
-    "ASWANTH R": 1,
     "Aniruktha": 2,
     "Ishaan": 2,
     "Johnny Kao": 1,
@@ -4140,14 +4144,14 @@
     "2023": 3017,
     "2024": 1769,
     "2025": 1097,
-    "2026": 3008
+    "2026": 3044
   },
   "ai_assisted": {
-    "commits": 1671,
+    "commits": 1698,
     "authored": 1,
     "assistants": {
-      "Claude": 1667,
-      "Cursor": 2,
+      "Claude": 1693,
+      "Cursor": 3,
       "Devin": 1,
       "GitHub Copilot": 1
     },
@@ -4175,7 +4179,7 @@
       "2026-08": 167,
       "2026-09": 289,
       "2026-10": 349,
-      "2026-11": 178
+      "2026-11": 205
     },
     "commits_by_month": {
       "2024-12": 62,
@@ -4201,19 +4205,19 @@
       "2026-08": 275,
       "2026-09": 422,
       "2026-10": 477,
-      "2026-11": 253
+      "2026-11": 289
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 39930,
+    "commits": 39966,
     "by_kind": {
       "organization": 968,
       "one_person": 6646,
-      "personal": 23897,
-      "hidden": 8157,
+      "personal": 23926,
+      "hidden": 8162,
       "unknown": 25,
-      "bot": 237
+      "bot": 239
     },
     "organization_count": 56,
     "last_12mo_from": "2025-12",
@@ -4727,23 +4731,23 @@
       "2026-Q4": {
         "organization": 1,
         "one_person": 4,
-        "personal": 615,
-        "hidden": 80,
+        "personal": 644,
+        "hidden": 85,
         "unknown": 0,
-        "bot": 30
+        "bot": 32
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 3010,
-    "authors": 396,
-    "new_authors": 331,
+    "commits": 3044,
+    "authors": 400,
+    "new_authors": 335,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 39693,
+    "commits": 39727,
     "commits_by_year": {
       "2009": 100,
       "2010": 147,
@@ -4762,12 +4766,12 @@
       "2023": 2991,
       "2024": 1747,
       "2025": 1064,
-      "2026": 2878
+      "2026": 2912
     },
-    "active_days": 5328
+    "active_days": 5333
   },
   "timezones": {
-    "+0000": 1633,
+    "+0000": 1634,
     "+0100": 4044,
     "+0200": 3784,
     "+0300": 701,
@@ -4775,11 +4779,11 @@
     "+0400": 61,
     "+0430": 3,
     "+0500": 16,
-    "+0530": 1276,
+    "+0530": 1279,
     "+0545": 7,
     "+0600": 11,
     "+0700": 209,
-    "+0800": 612,
+    "+0800": 613,
     "+0900": 523,
     "+0930": 2,
     "+1000": 94,
@@ -4790,15 +4794,15 @@
     "-0200": 11,
     "-0300": 222,
     "-0400": 8232,
-    "-0500": 5883,
+    "-0500": 5886,
     "-0600": 712,
     "-0700": 7315,
-    "-0800": 4128,
+    "-0800": 4156,
     "-0900": 1,
     "-1000": 361
   },
   "source_lines": {
-    "added": 3079594,
-    "current": 961552
+    "added": 3083524,
+    "current": 964303
   }
 }

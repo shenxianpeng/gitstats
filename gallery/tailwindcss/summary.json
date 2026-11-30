@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:29:02+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:58:45+00:00",
   "name": "Tailwind CSS",
   "report_path": "index.html",
   "first_commit": "2017-07-20 12:38:55",
-  "last_commit": "2026-11-20 16:04:57",
-  "age_days": 3411,
-  "active_days": 1573,
-  "total_commits": 6959,
-  "total_authors": 393,
-  "active_authors_12mo": 79,
-  "commits_last_12mo": 430,
-  "total_files": 565,
-  "total_lines": 181845,
-  "lines_added": 5238774,
-  "lines_removed": 5032355,
+  "last_commit": "2026-11-25 13:35:00",
+  "age_days": 3416,
+  "active_days": 1576,
+  "total_commits": 6987,
+  "total_authors": 398,
+  "active_authors_12mo": 84,
+  "commits_last_12mo": 458,
+  "total_files": 569,
+  "total_lines": 183346,
+  "lines_added": 5240696,
+  "lines_removed": 5032776,
   "total_tags": 265,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Robin Malfait",
-      "commits": 1036
+      "commits": 1044
     },
     {
       "name": "Jordan Pittman",
@@ -41,17 +41,22 @@
     }
   ],
   "author_commits": {
+    "Robin Malfait": 1044,
+    "solquin": 1,
+    "Sudeep Gowda": 2,
+    "Anders S\u00f8gaard": 1,
+    "Michael Glass": 1,
+    "Lazizbek Ergashev": 9,
+    "Thejesh": 2,
+    "Minho Yoo": 1,
     "Alexandre Kohler": 3,
     "Rudransh Shekhar": 1,
     "mwerneck": 1,
-    "Robin Malfait": 1036,
     "Huzaifa Iftikhar": 1,
     "Beno\u00eet Rouleau": 20,
     "Sudhakar J": 1,
     "Tanmay Nilesh Shinde": 1,
-    "Sudeep Gowda": 1,
     "Aaron Queen": 1,
-    "Lazizbek Ergashev": 7,
     "Andrew K. Fader": 1,
     "Ragib MRB": 1,
     "Gautam Kumar": 1,
@@ -445,13 +450,13 @@
     "2023": 258,
     "2024": 643,
     "2025": 712,
-    "2026": 385
+    "2026": 413
   },
   "ai_assisted": {
-    "commits": 19,
+    "commits": 22,
     "authored": 0,
     "assistants": {
-      "Claude": 18,
+      "Claude": 21,
       "CodeRabbit": 2,
       "Codex": 1
     },
@@ -479,7 +484,7 @@
       "2026-08": 0,
       "2026-09": 1,
       "2026-10": 0,
-      "2026-11": 6
+      "2026-11": 9
     },
     "commits_by_month": {
       "2024-12": 36,
@@ -505,19 +510,19 @@
       "2026-08": 24,
       "2026-09": 5,
       "2026-10": 25,
-      "2026-11": 82
+      "2026-11": 110
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6959,
+    "commits": 6987,
     "by_kind": {
       "organization": 13,
-      "one_person": 1373,
-      "personal": 4340,
-      "hidden": 174,
+      "one_person": 1374,
+      "personal": 4355,
+      "hidden": 175,
       "unknown": 5,
-      "bot": 1054
+      "bot": 1065
     },
     "organization_count": 2,
     "last_12mo_from": "2025-12",
@@ -598,24 +603,24 @@
       },
       "2026-Q4": {
         "organization": 2,
-        "one_person": 2,
-        "personal": 56,
-        "hidden": 11,
+        "one_person": 3,
+        "personal": 71,
+        "hidden": 12,
         "unknown": 0,
-        "bot": 36
+        "bot": 47
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 349,
-    "authors": 79,
-    "new_authors": 72,
+    "commits": 366,
+    "authors": 84,
+    "new_authors": 77,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 5905,
+    "commits": 5922,
     "commits_by_year": {
       "2017": 1392,
       "2018": 263,
@@ -626,21 +631,21 @@
       "2023": 213,
       "2024": 609,
       "2025": 504,
-      "2026": 326
+      "2026": 343
     },
-    "active_days": 1335
+    "active_days": 1338
   },
   "timezones": {
-    "+0000": 859,
-    "+0100": 914,
+    "+0000": 870,
+    "+0100": 924,
     "+0200": 889,
     "+0300": 30,
-    "+0500": 10,
-    "+0530": 31,
+    "+0500": 12,
+    "+0530": 32,
     "+0600": 2,
-    "+0700": 6,
+    "+0700": 7,
     "+0800": 38,
-    "+0900": 22,
+    "+0900": 23,
     "+0930": 27,
     "+1000": 18,
     "+1030": 1,
@@ -652,10 +657,10 @@
     "-0500": 1409,
     "-0600": 37,
     "-0700": 49,
-    "-0800": 9
+    "-0800": 11
   },
   "source_lines": {
-    "added": 596674,
-    "current": 181845
+    "added": 598567,
+    "current": 183346
   }
 }

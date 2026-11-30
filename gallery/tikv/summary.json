@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:26:20+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:56:15+00:00",
   "name": "TiKV",
   "report_path": "index.html",
   "first_commit": "2016-01-07 05:02:04",
-  "last_commit": "2026-11-18 12:49:21",
-  "age_days": 3969,
-  "active_days": 2613,
-  "total_commits": 8558,
+  "last_commit": "2026-11-24 07:39:46",
+  "age_days": 3975,
+  "active_days": 2614,
+  "total_commits": 8560,
   "total_authors": 477,
-  "active_authors_12mo": 69,
-  "commits_last_12mo": 227,
+  "active_authors_12mo": 68,
+  "commits_last_12mo": 229,
   "total_files": 1557,
-  "total_lines": 847374,
-  "lines_added": 1611141,
-  "lines_removed": 753530,
+  "total_lines": 847422,
+  "lines_added": 1611199,
+  "lines_removed": 753539,
   "total_tags": 47,
   "era": "quiet",
   "top_authors": [
@@ -41,11 +41,12 @@
     }
   ],
   "author_commits": {
+    "ris": 8,
+    "lucasliang": 125,
     "hujiatao": 8,
     "Ti Chi Robot": 22,
     "mittalrishabh": 15,
     "Asish": 1,
-    "lucasliang": 124,
     "Juncen Yu": 5,
     "lhy1024": 45,
     "Madhav Ramesh": 3,
@@ -56,7 +57,6 @@
     "YangKeao": 28,
     "Vlad Dmitriev": 5,
     "Sanket Kedia": 2,
-    "ris": 7,
     "Dongpo Liu": 10,
     "expxiaoli": 1,
     "Wenxuan": 236,
@@ -530,7 +530,7 @@
     "2023": 642,
     "2024": 509,
     "2025": 253,
-    "2026": 207
+    "2026": 209
   },
   "ai_assisted": {
     "commits": 4,
@@ -589,17 +589,17 @@
       "2026-08": 35,
       "2026-09": 12,
       "2026-10": 19,
-      "2026-11": 13
+      "2026-11": 15
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8558,
+    "commits": 8560,
     "by_kind": {
       "organization": 1004,
       "one_person": 743,
-      "personal": 5349,
-      "hidden": 1409,
+      "personal": 5350,
+      "hidden": 1410,
       "unknown": 4,
       "bot": 49
     },
@@ -699,8 +699,8 @@
       "2026-Q4": {
         "organization": 1,
         "one_person": 1,
-        "personal": 27,
-        "hidden": 2,
+        "personal": 28,
+        "hidden": 3,
         "unknown": 0,
         "bot": 1
       }
@@ -709,13 +709,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 227,
+    "commits": 229,
     "authors": 68,
     "new_authors": 31,
     "half_of_commits": 11
   },
   "humans": {
-    "commits": 8509,
+    "commits": 8511,
     "commits_by_year": {
       "2016": 1887,
       "2017": 703,
@@ -727,9 +727,9 @@
       "2023": 642,
       "2024": 501,
       "2025": 247,
-      "2026": 199
+      "2026": 201
     },
-    "active_days": 2604
+    "active_days": 2605
   },
   "timezones": {
     "+0000": 9,
@@ -738,7 +738,7 @@
     "+0300": 5,
     "+0530": 27,
     "+0700": 4,
-    "+0800": 7691,
+    "+0800": 7693,
     "+0900": 26,
     "+1000": 1,
     "+1200": 27,
@@ -751,7 +751,7 @@
     "-0800": 105
   },
   "source_lines": {
-    "added": 1594633,
-    "current": 847374
+    "added": 1594681,
+    "current": 847422
   }
 }

@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:24:29+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:54:07+00:00",
   "name": "Qwen Code",
   "report_path": "index.html",
   "first_commit": "2025-04-16 04:41:08",
-  "last_commit": "2026-11-23 03:35:44",
-  "age_days": 586,
-  "active_days": 545,
-  "total_commits": 12874,
-  "total_authors": 641,
-  "active_authors_12mo": 341,
-  "commits_last_12mo": 10199,
-  "total_files": 15696,
-  "total_lines": 7316117,
-  "lines_added": 9486453,
-  "lines_removed": 2103935,
+  "last_commit": "2026-11-30 06:51:11",
+  "age_days": 594,
+  "active_days": 552,
+  "total_commits": 13141,
+  "total_authors": 643,
+  "active_authors_12mo": 343,
+  "commits_last_12mo": 10466,
+  "total_files": 20763,
+  "total_lines": 8822546,
+  "lines_added": 11127363,
+  "lines_removed": 2226251,
   "total_tags": 99,
   "era": "steady",
   "top_authors": [
     {
       "name": "Shaojin Wen",
-      "commits": 1926
+      "commits": 2018
     },
     {
       "name": "\u6613\u826f",
-      "commits": 1856
+      "commits": 1894
     },
     {
       "name": "tanzhenxin",
@@ -33,23 +33,29 @@
     },
     {
       "name": "jinye",
-      "commits": 776
+      "commits": 843
     },
     {
       "name": "qqqys",
-      "commits": 635
+      "commits": 660
     }
   ],
   "author_commits": {
-    "Shaojin Wen": 1926,
-    "callmeYe": 158,
-    "qqqys": 635,
-    "jinye": 776,
+    "Shaojin Wen": 2018,
+    "jinye": 843,
+    "callmeYe": 187,
+    "Bob.qwencode": 57,
+    "\u6613\u826f": 1894,
+    "qqqys": 660,
+    "Hu Hongwei": 1,
+    "Lyle": 1,
+    "Kun De": 16,
+    "ChiGao": 156,
+    "chencheng (\u4e91\u8c26)": 7,
+    "Jiankai Xiao": 14,
     "qwen-code-dev-bot": 297,
-    "\u6613\u826f": 1856,
     "Jae Birdsall": 1,
     "Andrey": 5,
-    "Bob.qwencode": 50,
     "now-ing": 9,
     "Heyang Wang": 22,
     "yanyukang2003-ux": 3,
@@ -57,11 +63,9 @@
     "2SinceJuly": 16,
     "XIQI": 9,
     "\u66f9\u6f47\u7f24": 15,
-    "ChiGao": 153,
     "Matt Van Horn": 12,
     "Afloat": 29,
     "LeiZhang": 4,
-    "Jiankai Xiao": 13,
     "Lucien": 5,
     "Mohammed Alkindi": 3,
     "Anton Dziatkovskii": 4,
@@ -69,7 +73,6 @@
     "Dragon": 136,
     "Lubaba Khalid": 1,
     "Lanre Shittu": 11,
-    "Kun De": 15,
     "Lilian0122": 7,
     "0xvincent": 1,
     "521Peter": 2,
@@ -77,7 +80,6 @@
     "liuxuely0626": 6,
     "Sergei P": 12,
     "zhangxy-zju": 20,
-    "chencheng (\u4e91\u8c26)": 5,
     "Tianyuan": 14,
     "samuelhsin": 19,
     "ytahdn": 260,
@@ -685,7 +687,7 @@
   },
   "commits_by_year": {
     "2025": 3155,
-    "2026": 9719
+    "2026": 9986
   },
   "ai_assisted": {
     "commits": 669,
@@ -750,17 +752,17 @@
       "2026-08": 1068,
       "2026-09": 1181,
       "2026-10": 1449,
-      "2026-11": 1083
+      "2026-11": 1350
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 12874,
+    "commits": 13141,
     "by_kind": {
-      "organization": 3252,
-      "one_person": 554,
-      "personal": 7747,
-      "hidden": 1199,
+      "organization": 3346,
+      "one_person": 555,
+      "personal": 7917,
+      "hidden": 1201,
       "unknown": 31,
       "bot": 91
     },
@@ -769,11 +771,11 @@
     "top": [
       {
         "organization": "alibaba-inc.com",
-        "commits": 2391,
-        "commits_last_12mo": 2346,
+        "commits": 2485,
+        "commits_last_12mo": 2440,
         "addresses": 21,
         "first_commit": "2025-06-26",
-        "last_commit": "2026-11-23"
+        "last_commit": "2026-11-30"
       },
       {
         "organization": "google.com",
@@ -842,10 +844,10 @@
         "bot": 33
       },
       "2026-Q4": {
-        "organization": 855,
-        "one_person": 157,
-        "personal": 1418,
-        "hidden": 101,
+        "organization": 949,
+        "one_person": 158,
+        "personal": 1588,
+        "hidden": 103,
         "unknown": 0,
         "bot": 1
       }
@@ -854,18 +856,18 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 10195,
-    "authors": 341,
-    "new_authors": 331,
+    "commits": 10462,
+    "authors": 343,
+    "new_authors": 333,
     "half_of_commits": 4
   },
   "humans": {
-    "commits": 12783,
+    "commits": 13050,
     "commits_by_year": {
       "2025": 3140,
-      "2026": 9643
+      "2026": 9910
     },
-    "active_days": 545
+    "active_days": 552
   },
   "timezones": {
     "+0000": 2671,
@@ -878,7 +880,7 @@
     "+0545": 1,
     "+0600": 1,
     "+0700": 8,
-    "+0800": 7710,
+    "+0800": 7940,
     "+0900": 86,
     "+1000": 17,
     "+1100": 4,
@@ -887,10 +889,10 @@
     "-0500": 55,
     "-0600": 18,
     "-0700": 1347,
-    "-0800": 173
+    "-0800": 210
   },
   "source_lines": {
-    "added": 9657217,
-    "current": 7316117
+    "added": 11285556,
+    "current": 8822546
   }
 }

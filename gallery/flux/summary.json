@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:26:02+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:55:52+00:00",
   "name": "Flux",
   "report_path": "index.html",
   "first_commit": "2020-04-24 09:38:22",
-  "last_commit": "2026-11-20 11:49:30",
-  "age_days": 2402,
-  "active_days": 1062,
-  "total_commits": 4161,
-  "total_authors": 229,
-  "active_authors_12mo": 52,
-  "commits_last_12mo": 415,
+  "last_commit": "2026-11-25 11:17:24",
+  "age_days": 2407,
+  "active_days": 1065,
+  "total_commits": 4166,
+  "total_authors": 231,
+  "active_authors_12mo": 54,
+  "commits_last_12mo": 420,
   "total_files": 836,
   "total_lines": 64842,
-  "lines_added": 156519,
-  "lines_removed": 83440,
+  "lines_added": 156524,
+  "lines_removed": 83445,
   "total_tags": 185,
   "era": "steady",
   "top_authors": [
     {
       "name": "Stefan Prodan",
-      "commits": 1897
+      "commits": 1899
     },
     {
       "name": "Hidde Beydals",
@@ -41,7 +41,9 @@
     }
   ],
   "author_commits": {
-    "Stefan Prodan": 1897,
+    "Stefan Prodan": 1899,
+    "Chareonwit Kunna": 2,
+    "Saran Kumar": 1,
     "Bahaa Mattar": 4,
     "Amal Saidhanov": 1,
     "Matheus Pimenta": 264,
@@ -278,16 +280,17 @@
     "2023": 652,
     "2024": 242,
     "2025": 325,
-    "2026": 408
+    "2026": 413
   },
   "ai_assisted": {
-    "commits": 32,
+    "commits": 33,
     "authored": 0,
     "assistants": {
       "Claude": 28,
       "ChatGPT": 2,
       "Codex": 2,
       "GitHub Copilot": 1,
+      "Grok": 1,
       "OpenCode": 1,
       "Unnamed assistant": 1
     },
@@ -314,7 +317,7 @@
       "2026-07": 0,
       "2026-08": 1,
       "2026-09": 7,
-      "2026-10": 5,
+      "2026-10": 6,
       "2026-11": 7
     },
     "commits_by_month": {
@@ -340,18 +343,18 @@
       "2026-07": 36,
       "2026-08": 11,
       "2026-09": 17,
-      "2026-10": 113,
-      "2026-11": 36
+      "2026-10": 114,
+      "2026-11": 40
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 4161,
+    "commits": 4166,
     "by_kind": {
       "organization": 243,
       "one_person": 518,
-      "personal": 2590,
-      "hidden": 667,
+      "personal": 2594,
+      "hidden": 668,
       "unknown": 0,
       "bot": 143
     },
@@ -467,8 +470,8 @@
       "2026-Q4": {
         "organization": 0,
         "one_person": 5,
-        "personal": 129,
-        "hidden": 14,
+        "personal": 133,
+        "hidden": 15,
         "unknown": 0,
         "bot": 1
       }
@@ -477,13 +480,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 408,
-    "authors": 52,
-    "new_authors": 44,
+    "commits": 413,
+    "authors": 54,
+    "new_authors": 46,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 4018,
+    "commits": 4023,
     "commits_by_year": {
       "2020": 891,
       "2021": 1016,
@@ -491,21 +494,21 @@
       "2023": 560,
       "2024": 222,
       "2025": 317,
-      "2026": 401
+      "2026": 406
     },
-    "active_days": 1056
+    "active_days": 1059
   },
   "timezones": {
     "+0000": 593,
     "+0100": 790,
-    "+0200": 1242,
+    "+0200": 1244,
     "+0300": 1235,
     "+0330": 1,
     "+0400": 2,
     "+0500": 2,
-    "+0530": 93,
+    "+0530": 94,
     "+0600": 1,
-    "+0700": 14,
+    "+0700": 16,
     "+0800": 9,
     "+0900": 13,
     "+1000": 3,
@@ -518,7 +521,7 @@
     "-0800": 22
   },
   "source_lines": {
-    "added": 138807,
+    "added": 138812,
     "current": 64842
   }
 }

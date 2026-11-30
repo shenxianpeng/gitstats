@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:28:47+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:58:33+00:00",
   "name": "Apache Dubbo",
   "report_path": "index.html",
   "first_commit": "2011-10-20 15:04:29",
-  "last_commit": "2026-11-20 02:30:52",
-  "age_days": 5510,
-  "active_days": 2083,
-  "total_commits": 8937,
-  "total_authors": 689,
-  "active_authors_12mo": 52,
-  "commits_last_12mo": 326,
-  "total_files": 4863,
-  "total_lines": 523914,
-  "lines_added": 1336429,
-  "lines_removed": 812146,
+  "last_commit": "2026-11-29 09:14:10",
+  "age_days": 5519,
+  "active_days": 2087,
+  "total_commits": 8960,
+  "total_authors": 692,
+  "active_authors_12mo": 54,
+  "commits_last_12mo": 349,
+  "total_files": 5123,
+  "total_lines": 578721,
+  "lines_added": 1391810,
+  "lines_removed": 812720,
   "total_tags": 74,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Ken Liu",
-      "commits": 1135
+      "commits": 1151
     },
     {
       "name": "william.liangf",
@@ -41,13 +41,18 @@
     }
   ],
   "author_commits": {
+    "Ken Liu": 1151,
+    "lanqing431": 1,
+    "earthchen": 73,
+    "CCCLL": 6,
+    "Biheto": 1,
+    "flush921": 1,
     "Kayokoi": 2,
     "zrlw": 99,
     "ChaoYoung": 6,
     "Utkarsh Patil": 1,
     "Yukina": 21,
     "Junpei Zhang": 2,
-    "CCCLL": 3,
     "xiaobaicai66695": 2,
     "binbin.zhang": 1,
     "SiriusTL666": 1,
@@ -56,7 +61,6 @@
     "Sharang Gupta": 1,
     "zzk": 2,
     "hickey-ai": 1,
-    "Ken Liu": 1135,
     "ZhijieZheng": 1,
     "spud": 2,
     "Anon2Tokyo": 1,
@@ -78,7 +82,6 @@
     "SavitarC": 1,
     "DocJlm": 1,
     "codez": 1,
-    "earthchen": 72,
     "funkye": 15,
     "Manas Agarwal": 1,
     "Surya Srinivasan": 1,
@@ -747,7 +750,7 @@
     "2023": 1468,
     "2024": 720,
     "2025": 456,
-    "2026": 245
+    "2026": 268
   },
   "ai_assisted": {
     "commits": 9,
@@ -806,17 +809,17 @@
       "2026-08": 6,
       "2026-09": 10,
       "2026-10": 17,
-      "2026-11": 11
+      "2026-11": 34
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8937,
+    "commits": 8960,
     "by_kind": {
-      "organization": 238,
+      "organization": 239,
       "one_person": 160,
-      "personal": 5264,
-      "hidden": 747,
+      "personal": 5285,
+      "hidden": 748,
       "unknown": 1424,
       "bot": 1104
     },
@@ -833,11 +836,11 @@
       },
       {
         "organization": "apache.org",
-        "commits": 93,
-        "commits_last_12mo": 14,
-        "addresses": 13,
+        "commits": 94,
+        "commits_last_12mo": 15,
+        "addresses": 14,
         "first_commit": "2018-06-29",
-        "last_commit": "2026-11-09"
+        "last_commit": "2026-11-28"
       },
       {
         "organization": "xiaomi.com",
@@ -914,10 +917,10 @@
         "bot": 12
       },
       "2026-Q4": {
-        "organization": 3,
+        "organization": 4,
         "one_person": 1,
-        "personal": 15,
-        "hidden": 9,
+        "personal": 36,
+        "hidden": 10,
         "unknown": 0,
         "bot": 0
       }
@@ -926,13 +929,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 110,
-    "authors": 51,
-    "new_authors": 42,
-    "half_of_commits": 8
+    "commits": 133,
+    "authors": 54,
+    "new_authors": 45,
+    "half_of_commits": 6
   },
   "humans": {
-    "commits": 7833,
+    "commits": 7856,
     "commits_by_year": {
       "2011": 565,
       "2012": 1200,
@@ -949,9 +952,9 @@
       "2023": 1047,
       "2024": 415,
       "2025": 233,
-      "2026": 97
+      "2026": 120
     },
-    "active_days": 2019
+    "active_days": 2023
   },
   "timezones": {
     "+0000": 1423,
@@ -961,17 +964,17 @@
     "+0400": 1,
     "+0530": 23,
     "+0600": 1,
-    "+0800": 7296,
+    "+0800": 7318,
     "+0900": 5,
     "-0300": 11,
     "-0400": 6,
-    "-0500": 70,
+    "-0500": 71,
     "-0600": 54,
     "-0700": 1,
     "-0800": 8
   },
   "source_lines": {
-    "added": 1528478,
-    "current": 523914
+    "added": 1583859,
+    "current": 578721
   }
 }

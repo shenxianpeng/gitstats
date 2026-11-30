@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:32:20+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T07:01:23+00:00",
   "name": "Deno",
   "report_path": "index.html",
   "first_commit": "2018-05-14 03:32:01",
-  "last_commit": "2026-11-17 15:44:23",
-  "age_days": 3110,
-  "active_days": 2801,
-  "total_commits": 17403,
-  "total_authors": 1220,
-  "active_authors_12mo": 186,
-  "commits_last_12mo": 2823,
-  "total_files": 14949,
-  "total_lines": 1699974,
-  "lines_added": 4430554,
-  "lines_removed": 2664306,
+  "last_commit": "2026-11-29 12:40:59",
+  "age_days": 3122,
+  "active_days": 2804,
+  "total_commits": 17409,
+  "total_authors": 1221,
+  "active_authors_12mo": 187,
+  "commits_last_12mo": 2829,
+  "total_files": 14945,
+  "total_lines": 1700139,
+  "lines_added": 4433370,
+  "lines_removed": 2667068,
   "total_tags": 284,
   "era": "peak",
   "top_authors": [
     {
       "name": "Bartek Iwa\u0144czuk",
-      "commits": 3277
+      "commits": 3281
     },
     {
       "name": "David Sherret",
@@ -41,7 +41,8 @@
     }
   ],
   "author_commits": {
-    "Bartek Iwa\u0144czuk": 3277,
+    "Bartek Iwa\u0144czuk": 3281,
+    "Ikki Nishihara": 2,
     "ismail ramzi": 1,
     "Ian Hickson": 8,
     "Divy": 853,
@@ -1271,7 +1272,7 @@
     "2023": 2066,
     "2024": 2462,
     "2025": 1758,
-    "2026": 2703
+    "2026": 2709
   },
   "ai_assisted": {
     "commits": 431,
@@ -1332,17 +1333,17 @@
       "2026-08": 150,
       "2026-09": 35,
       "2026-10": 24,
-      "2026-11": 5
+      "2026-11": 11
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17403,
+    "commits": 17409,
     "by_kind": {
       "organization": 898,
       "one_person": 3838,
-      "personal": 9164,
-      "hidden": 3473,
+      "personal": 9168,
+      "hidden": 3475,
       "unknown": 0,
       "bot": 30
     },
@@ -1442,8 +1443,8 @@
       "2026-Q4": {
         "organization": 1,
         "one_person": 5,
-        "personal": 18,
-        "hidden": 4,
+        "personal": 22,
+        "hidden": 6,
         "unknown": 0,
         "bot": 1
       }
@@ -1452,13 +1453,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 2809,
-    "authors": 186,
-    "new_authors": 144,
+    "commits": 2815,
+    "authors": 187,
+    "new_authors": 145,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 17373,
+    "commits": 17379,
     "commits_by_year": {
       "2018": 1128,
       "2019": 1463,
@@ -1468,13 +1469,13 @@
       "2023": 2061,
       "2024": 2458,
       "2025": 1751,
-      "2026": 2689
+      "2026": 2695
     },
-    "active_days": 2801
+    "active_days": 2804
   },
   "timezones": {
     "+0000": 533,
-    "+0100": 2914,
+    "+0100": 2918,
     "+0200": 3741,
     "+0300": 238,
     "+0330": 9,
@@ -1486,7 +1487,7 @@
     "+0600": 3,
     "+0700": 147,
     "+0800": 886,
-    "+0900": 1046,
+    "+0900": 1048,
     "+1000": 317,
     "+1100": 382,
     "+1300": 4,
@@ -1501,7 +1502,7 @@
     "-1000": 1
   },
   "source_lines": {
-    "added": 4226849,
-    "current": 1699974
+    "added": 4227863,
+    "current": 1700139
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:21:46+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:51:19+00:00",
   "name": "scikit-learn",
   "report_path": "index.html",
   "first_commit": "2010-01-05 13:26:32",
-  "last_commit": "2026-11-21 14:45:12",
-  "age_days": 6165,
-  "active_days": 5150,
-  "total_commits": 34185,
-  "total_authors": 3378,
+  "last_commit": "2026-11-28 17:22:44",
+  "age_days": 6172,
+  "active_days": 5156,
+  "total_commits": 34217,
+  "total_authors": 3383,
   "active_authors_12mo": 191,
-  "commits_last_12mo": 989,
-  "total_files": 1886,
-  "total_lines": 575075,
-  "lines_added": 2940895,
-  "lines_removed": 2362217,
+  "commits_last_12mo": 1021,
+  "total_files": 1897,
+  "total_lines": 575898,
+  "lines_added": 2942648,
+  "lines_removed": 2363146,
   "total_tags": 25,
   "era": "steady",
   "top_authors": [
     {
       "name": "Olivier Grisel",
-      "commits": 2584
+      "commits": 2586
     },
     {
       "name": "Andreas Mueller",
@@ -41,20 +41,27 @@
     }
   ],
   "author_commits": {
-    "Fran\u00e7ois Paugam": 48,
-    "Arthur Lacote": 75,
-    "J\u00e9r\u00e9mie du Boisberranger": 528,
+    "Christian Lorentzen": 310,
+    "Olivier Grisel": 2586,
+    "Romain Clement": 1,
+    "Lucy Liu": 267,
+    "Lau": 1,
+    "Tim Head": 128,
+    "Gleb Popov": 1,
+    "Anne Beyer": 67,
+    "Direk Kakkar": 1,
+    "Dea Mar\u00eda L\u00e9on": 73,
+    "Arthur Lacote": 76,
+    "JAYANT DUBEY": 1,
+    "david-cortes-intel": 5,
+    "Fran\u00e7ois Paugam": 49,
+    "J\u00e9r\u00e9mie du Boisberranger": 529,
     "Loic Esteve": 659,
-    "Christian Lorentzen": 302,
-    "Anne Beyer": 66,
-    "Tim Head": 126,
     "Virgil Chan": 28,
     "Itamar Turner-Trauring": 15,
     "Dongjin Choi": 1,
-    "Dea Mar\u00eda L\u00e9on": 72,
     "Josef Affourtit": 4,
     "scikit-learn-bot": 540,
-    "Lucy Liu": 258,
     "Eric Hare": 1,
     "yi111": 1,
     "Hayden Barolette": 2,
@@ -80,7 +87,6 @@
     "Punyak": 2,
     "Arya Topale": 1,
     "Tony Bagnall": 1,
-    "Olivier Grisel": 2584,
     "Pranav Negi": 1,
     "Mohammad Hamza": 1,
     "Adrin Jalali": 305,
@@ -135,7 +141,6 @@
     "Roman Yurchak": 138,
     "Xiao Yuan": 36,
     "wgu9": 1,
-    "david-cortes-intel": 4,
     "Simon-Martin Schr\u00f6der": 2,
     "ZeyuSun": 2,
     "Thomas J. Fan": 920,
@@ -3437,14 +3442,14 @@
     "2023": 1349,
     "2024": 1268,
     "2025": 1237,
-    "2026": 920
+    "2026": 952
   },
   "ai_assisted": {
-    "commits": 25,
+    "commits": 31,
     "authored": 3,
     "assistants": {
-      "Claude": 14,
-      "Cursor": 6,
+      "Claude": 19,
+      "Cursor": 8,
       "GitHub Copilot": 6
     },
     "by_month": {
@@ -3471,7 +3476,7 @@
       "2026-08": 1,
       "2026-09": 1,
       "2026-10": 5,
-      "2026-11": 14
+      "2026-11": 20
     },
     "commits_by_month": {
       "2024-12": 72,
@@ -3497,17 +3502,17 @@
       "2026-08": 77,
       "2026-09": 62,
       "2026-10": 70,
-      "2026-11": 83
+      "2026-11": 115
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 34185,
+    "commits": 34217,
     "by_kind": {
-      "organization": 8788,
-      "one_person": 8376,
-      "personal": 13559,
-      "hidden": 3403,
+      "organization": 8790,
+      "one_person": 8379,
+      "personal": 13585,
+      "hidden": 3404,
       "unknown": 38,
       "bot": 21
     },
@@ -3540,11 +3545,11 @@
       },
       {
         "organization": "probabl.ai",
-        "commits": 288,
-        "commits_last_12mo": 60,
+        "commits": 289,
+        "commits_last_12mo": 61,
         "addresses": 8,
         "first_commit": "2024-02-10",
-        "last_commit": "2026-11-20"
+        "last_commit": "2026-11-23"
       },
       {
         "organization": "uni-bremen.de",
@@ -3715,20 +3720,20 @@
         "last_commit": "2017-05-08"
       },
       {
+        "organization": "intel.com",
+        "commits": 8,
+        "commits_last_12mo": 5,
+        "addresses": 4,
+        "first_commit": "2016-10-20",
+        "last_commit": "2026-11-23"
+      },
+      {
         "organization": "centraliens.net",
         "commits": 7,
         "commits_last_12mo": 0,
         "addresses": 2,
         "first_commit": "2013-12-22",
         "last_commit": "2021-03-23"
-      },
-      {
-        "organization": "intel.com",
-        "commits": 7,
-        "commits_last_12mo": 4,
-        "addresses": 4,
-        "first_commit": "2016-10-20",
-        "last_commit": "2026-06-22"
       },
       {
         "organization": "uci.edu",
@@ -4013,10 +4018,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 3,
-        "one_person": 7,
-        "personal": 118,
-        "hidden": 23,
+        "organization": 5,
+        "one_person": 10,
+        "personal": 144,
+        "hidden": 24,
         "unknown": 0,
         "bot": 2
       }
@@ -4025,13 +4030,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 983,
-    "authors": 185,
-    "new_authors": 131,
+    "commits": 1015,
+    "authors": 190,
+    "new_authors": 136,
     "half_of_commits": 7
   },
   "humans": {
-    "commits": 34164,
+    "commits": 34196,
     "commits_by_year": {
       "2010": 2604,
       "2011": 4913,
@@ -4049,28 +4054,28 @@
       "2023": 1349,
       "2024": 1262,
       "2025": 1230,
-      "2026": 914
+      "2026": 946
     },
-    "active_days": 5150
+    "active_days": 5156
   },
   "timezones": {
     "+0000": 1119,
-    "+0100": 8475,
+    "+0100": 8494,
     "+0200": 11673,
-    "+0300": 940,
+    "+0300": 941,
     "+0330": 24,
     "+0400": 28,
     "+0430": 13,
     "+0500": 139,
-    "+0530": 1178,
+    "+0530": 1180,
     "+0545": 2,
     "+0600": 35,
     "+0700": 16,
-    "+0800": 803,
+    "+0800": 804,
     "+0900": 945,
     "+1000": 756,
     "+1030": 1,
-    "+1100": 528,
+    "+1100": 537,
     "+1200": 5,
     "+1300": 27,
     "-0200": 20,
@@ -4083,7 +4088,7 @@
     "-1000": 21
   },
   "source_lines": {
-    "added": 3707356,
-    "current": 575075
+    "added": 3709109,
+    "current": 575898
   }
 }

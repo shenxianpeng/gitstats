@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:28:04+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:57:37+00:00",
   "name": "Svelte",
   "report_path": "index.html",
   "first_commit": "2016-11-16 00:33:17",
-  "last_commit": "2026-11-21 07:09:37",
-  "age_days": 3658,
-  "active_days": 2134,
-  "total_commits": 11497,
-  "total_authors": 964,
-  "active_authors_12mo": 151,
-  "commits_last_12mo": 744,
-  "total_files": 10120,
-  "total_lines": 311811,
-  "lines_added": 1063744,
-  "lines_removed": 747145,
-  "total_tags": 1020,
+  "last_commit": "2026-11-29 15:21:22",
+  "age_days": 3666,
+  "active_days": 2141,
+  "total_commits": 11553,
+  "total_authors": 974,
+  "active_authors_12mo": 158,
+  "commits_last_12mo": 800,
+  "total_files": 10251,
+  "total_lines": 316660,
+  "lines_added": 1069784,
+  "lines_removed": 748205,
+  "total_tags": 1021,
   "era": "steady",
   "top_authors": [
     {
       "name": "Rich Harris",
-      "commits": 5274
+      "commits": 5286
     },
     {
       "name": "Conduitry",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Simon H",
-      "commits": 766
+      "commits": 768
     },
     {
       "name": "Dominic Gannaway",
@@ -41,20 +41,32 @@
     }
   ],
   "author_commits": {
-    "Tee Ming": 13,
-    "Paolo Ricciuti": 257,
-    "Simon H": 766,
+    "Firat Ciftci": 1,
+    "Paolo Ricciuti": 260,
+    "Toyeshh Medikonda": 1,
+    "\ud669\uc9c0\ud6c8(Jihoon Hwang)": 1,
+    "Simon H": 768,
+    "Andreas Hald": 1,
+    "Awss": 1,
+    "Stanislav Khromov": 1,
+    "Tee Ming": 15,
+    "Rich Harris": 5286,
+    "Elliott Johnson": 43,
+    "vdassios": 1,
+    "Scott Wu": 10,
+    "Nic Polumeyv": 34,
+    "Benjamin Kincses": 2,
+    "Ragib MRB": 1,
+    "Florent Gallaire": 3,
+    "Yuichiro Yamashita": 85,
+    "\u54c8\u57fa\u7c73": 1,
+    "Muh Ezha Syafaat": 1,
     "Junpei Zhang": 2,
-    "Florent Gallaire": 2,
-    "Yuichiro Yamashita": 79,
-    "Rich Harris": 5274,
     "Abderrahmane Messaadi": 1,
     "NingLin Liu": 1,
     "Puru Vijay": 120,
     "G": 2,
     "Panda Xiong": 2,
-    "Nic Polumeyv": 29,
-    "Elliott Johnson": 40,
     "Huang-404-Q": 1,
     "Filip Gornitzka Abelson": 1,
     "Muspi Merol": 1,
@@ -71,7 +83,6 @@
     "cui fliter": 1,
     "Minh Vu": 1,
     "waltu": 1,
-    "Dex": 1,
     "Mariana Castro": 1,
     "Kunpeng Xie": 1,
     "Xia Chao": 2,
@@ -100,7 +111,6 @@
     "Liam O'Dea": 1,
     "Siddhesh Kabra": 2,
     "Ben McCann": 247,
-    "Scott Wu": 9,
     "Joe Schafer": 2,
     "Mukund Sarma": 1,
     "randalmurphal": 1,
@@ -1017,13 +1027,13 @@
     "2023": 860,
     "2024": 2054,
     "2025": 955,
-    "2026": 702
+    "2026": 758
   },
   "ai_assisted": {
-    "commits": 24,
+    "commits": 26,
     "authored": 1,
     "assistants": {
-      "Claude": 18,
+      "Claude": 20,
       "GitHub Copilot": 4,
       "Codex": 2
     },
@@ -1051,7 +1061,7 @@
       "2026-08": 4,
       "2026-09": 1,
       "2026-10": 0,
-      "2026-11": 1
+      "2026-11": 3
     },
     "commits_by_month": {
       "2024-12": 141,
@@ -1077,30 +1087,30 @@
       "2026-08": 102,
       "2026-09": 32,
       "2026-10": 40,
-      "2026-11": 38
+      "2026-11": 94
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 11497,
+    "commits": 11553,
     "by_kind": {
-      "organization": 967,
-      "one_person": 1328,
-      "personal": 5992,
-      "hidden": 2487,
+      "organization": 979,
+      "one_person": 1335,
+      "personal": 6013,
+      "hidden": 2493,
       "unknown": 16,
-      "bot": 707
+      "bot": 717
     },
     "organization_count": 1,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "vercel.com",
-        "commits": 967,
-        "commits_last_12mo": 182,
+        "commits": 979,
+        "commits_last_12mo": 194,
         "addresses": 2,
         "first_commit": "2023-03-28",
-        "last_commit": "2026-11-15"
+        "last_commit": "2026-11-25"
       }
     ],
     "quarters": {
@@ -1161,25 +1171,25 @@
         "bot": 22
       },
       "2026-Q4": {
-        "organization": 17,
-        "one_person": 7,
-        "personal": 26,
-        "hidden": 18,
+        "organization": 29,
+        "one_person": 14,
+        "personal": 47,
+        "hidden": 24,
         "unknown": 0,
-        "bot": 10
+        "bot": 20
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 639,
-    "authors": 148,
-    "new_authors": 122,
+    "commits": 685,
+    "authors": 158,
+    "new_authors": 132,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 10790,
+    "commits": 10836,
     "commits_by_year": {
       "2016": 408,
       "2017": 1558,
@@ -1191,25 +1201,25 @@
       "2023": 814,
       "2024": 1732,
       "2025": 736,
-      "2026": 607
+      "2026": 653
     },
-    "active_days": 2105
+    "active_days": 2112
   },
   "timezones": {
-    "+0000": 385,
-    "+0100": 1181,
-    "+0200": 1191,
-    "+0300": 166,
+    "+0000": 386,
+    "+0100": 1195,
+    "+0200": 1192,
+    "+0300": 167,
     "+0330": 8,
     "+0400": 5,
     "+0430": 2,
     "+0500": 9,
-    "+0530": 206,
+    "+0530": 207,
     "+0545": 63,
     "+0600": 5,
-    "+0700": 53,
-    "+0800": 459,
-    "+0900": 158,
+    "+0700": 54,
+    "+0800": 464,
+    "+0900": 164,
     "+1000": 26,
     "+1030": 1,
     "+1100": 13,
@@ -1219,14 +1229,14 @@
     "-0230": 1,
     "-0300": 82,
     "-0400": 4344,
-    "-0500": 2316,
-    "-0600": 107,
+    "-0500": 2341,
+    "-0600": 108,
     "-0700": 546,
     "-0800": 144,
     "-1000": 14
   },
   "source_lines": {
-    "added": 854327,
-    "current": 311811
+    "added": 860094,
+    "current": 316660
   }
 }

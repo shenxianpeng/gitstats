@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:21:44+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:51:26+00:00",
   "name": "NumPy",
   "report_path": "index.html",
   "first_commit": "2001-12-18 15:45:10",
-  "last_commit": "2026-11-23 00:20:36",
-  "age_days": 9106,
-  "active_days": 6857,
-  "total_commits": 42592,
-  "total_authors": 2135,
-  "active_authors_12mo": 253,
-  "commits_last_12mo": 2434,
-  "total_files": 2452,
-  "total_lines": 954074,
-  "lines_added": 2798871,
-  "lines_removed": 1787005,
+  "last_commit": "2026-11-30 03:12:09",
+  "age_days": 9113,
+  "active_days": 6864,
+  "total_commits": 42639,
+  "total_authors": 2142,
+  "active_authors_12mo": 258,
+  "commits_last_12mo": 2481,
+  "total_files": 2466,
+  "total_lines": 956568,
+  "lines_added": 2802440,
+  "lines_removed": 1788080,
   "total_tags": 16,
   "era": "steady",
   "top_authors": [
     {
       "name": "Charles Harris",
-      "commits": 7301
+      "commits": 7302
     },
     {
       "name": "Matti Picus",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Sebastian Berg",
-      "commits": 2984
+      "commits": 2985
     },
     {
       "name": "Travis Oliphant",
@@ -41,19 +41,32 @@
     }
   ],
   "author_commits": {
-    "Joren Hammudoglu": 1459,
+    "Iason Krommydas": 50,
+    "Andrew Nelson": 98,
+    "Charles Harris": 7302,
+    "Sebastian Berg": 2985,
+    "Malcolm Smith": 4,
+    "Nathan Goldbaum": 908,
+    "Tongde Sun": 1,
+    "Joren Hammudoglu": 1469,
+    "Nikhil Tamvada": 1,
+    "Vineet Kumar": 7,
+    "Aniket Singh Yadav": 30,
+    "Agriya Khetarpal": 39,
+    "ndthr": 2,
+    "Prashik Humane": 3,
+    "Philipp A.": 1,
+    "MyUserNameWasTakenLinux": 1,
+    "Adrian": 1,
+    "Sahil Faizal": 1,
+    "layeh": 4,
     "Shiv": 1,
     "David King": 4,
     "Russell Keith-Magee": 5,
-    "layeh": 3,
     "Lance Li": 1,
     "Mohd Maaz Khan": 15,
-    "Nathan Goldbaum": 899,
-    "Iason Krommydas": 41,
-    "ndthr": 1,
     "farisbasha": 2,
     "mika": 1,
-    "Charles Harris": 7301,
     "Markus Gro\u00dfer": 1,
     "Faris Basha TM": 1,
     "Eugenio \"Jay\" Zuccarelli": 2,
@@ -68,8 +81,6 @@
     "Anirudh": 1,
     "Matti Picus": 3039,
     "Riku Sakamoto": 18,
-    "Malcolm Smith": 3,
-    "Andrew Nelson": 97,
     "Bharath Pranav": 1,
     "Sharat Krishnan": 1,
     "Rudransh Shekhar": 1,
@@ -105,7 +116,6 @@
     "Anush Vishwakarma": 4,
     "Gopu Yeshwanth Reddy": 2,
     "gregwb": 3,
-    "Sebastian Berg": 2984,
     "Abhinay Reddy Keesara": 3,
     "Adri\u00e1n Mu\u00f1oz Perera": 1,
     "pereradrian": 1,
@@ -146,7 +156,6 @@
     "Altamash": 7,
     "James Davies": 1,
     "Shoumik Chakravarty": 8,
-    "Aniket Singh Yadav": 29,
     "Christof Kaufmann": 1,
     "Jules Vanaret": 1,
     "Shikhar Goel": 1,
@@ -155,7 +164,6 @@
     "Ria Khatoniar": 1,
     "Grzegorz Bokota": 2,
     "ernie": 2,
-    "Agriya Khetarpal": 38,
     "Harsh Kumar Singh": 5,
     "artem dmitriev": 1,
     "Lucas Colley": 19,
@@ -164,7 +172,6 @@
     "Wanja Schulze": 1,
     "Chris Ninham": 1,
     "Warren Weckesser": 282,
-    "Vineet Kumar": 6,
     "Kevin Turcios": 2,
     "DV-AG": 1,
     "Jost Migenda": 2,
@@ -2203,7 +2210,7 @@
     "2023": 3422,
     "2024": 3054,
     "2025": 2543,
-    "2026": 2228
+    "2026": 2275
   },
   "ai_assisted": {
     "commits": 40,
@@ -2263,19 +2270,19 @@
       "2026-08": 229,
       "2026-09": 333,
       "2026-10": 236,
-      "2026-11": 119
+      "2026-11": 166
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 42592,
+    "commits": 42639,
     "by_kind": {
       "organization": 2867,
-      "one_person": 5984,
-      "personal": 31350,
-      "hidden": 1287,
+      "one_person": 5988,
+      "personal": 31383,
+      "hidden": 1296,
       "unknown": 486,
-      "bot": 618
+      "bot": 619
     },
     "organization_count": 69,
     "last_12mo_from": "2025-12",
@@ -2892,24 +2899,24 @@
       },
       "2026-Q4": {
         "organization": 9,
-        "one_person": 10,
-        "personal": 284,
-        "hidden": 38,
+        "one_person": 14,
+        "personal": 317,
+        "hidden": 47,
         "unknown": 0,
-        "bot": 14
+        "bot": 15
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 2260,
-    "authors": 249,
-    "new_authors": 183,
+    "commits": 2306,
+    "authors": 256,
+    "new_authors": 190,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 41974,
+    "commits": 42020,
     "commits_by_year": {
       "2001": 8,
       "2002": 408,
@@ -2936,28 +2943,28 @@
       "2023": 3343,
       "2024": 2947,
       "2025": 2423,
-      "2026": 2068
+      "2026": 2114
     },
-    "active_days": 6854
+    "active_days": 6861
   },
   "timezones": {
-    "+0000": 9566,
-    "+0100": 4348,
+    "+0000": 9567,
+    "+0100": 4372,
     "+0200": 6950,
     "+0300": 1943,
     "+0330": 7,
     "+0400": 45,
     "+0430": 2,
     "+0500": 51,
-    "+0530": 1120,
+    "+0530": 1126,
     "+0545": 1,
     "+0600": 15,
     "+0700": 15,
-    "+0800": 540,
+    "+0800": 541,
     "+0900": 291,
     "+1000": 104,
     "+1030": 2,
-    "+1100": 147,
+    "+1100": 148,
     "+1200": 45,
     "+1300": 58,
     "-0100": 1,
@@ -2966,13 +2973,13 @@
     "-0400": 1901,
     "-0430": 1,
     "-0500": 2759,
-    "-0600": 4913,
-    "-0700": 5699,
-    "-0800": 1767,
+    "-0600": 4914,
+    "-0700": 5709,
+    "-0800": 1770,
     "-1000": 14
   },
   "source_lines": {
-    "added": 3037920,
-    "current": 954074
+    "added": 3041504,
+    "current": 956568
   }
 }

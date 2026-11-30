@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:29:12+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:58:49+00:00",
   "name": "webpack",
   "report_path": "index.html",
   "first_commit": "2012-03-10 12:11:23",
-  "last_commit": "2026-11-23 06:14:16",
-  "age_days": 5371,
-  "active_days": 3286,
-  "total_commits": 20700,
-  "total_authors": 939,
-  "active_authors_12mo": 51,
-  "commits_last_12mo": 2474,
-  "total_files": 55078,
-  "total_lines": 973121,
-  "lines_added": 2927247,
-  "lines_removed": 1303667,
+  "last_commit": "2026-11-30 05:33:25",
+  "age_days": 5378,
+  "active_days": 3293,
+  "total_commits": 20799,
+  "total_authors": 944,
+  "active_authors_12mo": 56,
+  "commits_last_12mo": 2573,
+  "total_files": 69745,
+  "total_lines": 1024600,
+  "lines_added": 3313586,
+  "lines_removed": 1484045,
   "total_tags": 655,
   "era": "surge",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Alexander Akait",
-      "commits": 3494
+      "commits": 3569
     },
     {
       "name": "Sean Larkin",
@@ -41,15 +41,20 @@
     }
   ],
   "author_commits": {
-    "Alexander Akait": 3494,
+    "Alexander Akait": 3569,
+    "Raj Aryan": 130,
+    "Shuvagata": 5,
+    "Xiao": 177,
+    "Sparsh Tyagi": 1,
+    "Gal Be": 1,
+    "CPunisher": 1,
+    "Divyansh Patel": 1,
     "hai-x": 228,
-    "Raj Aryan": 122,
     "Richard Crovern": 1,
     "Prakash Meena": 2,
     "Lucas Pereira": 1,
     "Dinesh H Suthar": 1,
     "faizan": 2,
-    "Xiao": 174,
     "Aviv Keller": 31,
     "bob": 2,
     "Eshiv": 8,
@@ -996,15 +1001,15 @@
     "2023": 1153,
     "2024": 1152,
     "2025": 681,
-    "2026": 2421
+    "2026": 2520
   },
   "ai_assisted": {
-    "commits": 466,
+    "commits": 508,
     "authored": 2,
     "assistants": {
-      "Claude": 453,
-      "CodeRabbit": 8,
-      "GitHub Copilot": 6
+      "Claude": 478,
+      "GitHub Copilot": 24,
+      "CodeRabbit": 8
     },
     "by_month": {
       "2024-12": 0,
@@ -1030,7 +1035,7 @@
       "2026-08": 2,
       "2026-09": 30,
       "2026-10": 219,
-      "2026-11": 182
+      "2026-11": 224
     },
     "commits_by_month": {
       "2024-12": 25,
@@ -1056,19 +1061,19 @@
       "2026-08": 238,
       "2026-09": 383,
       "2026-10": 554,
-      "2026-11": 421
+      "2026-11": 520
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 20700,
+    "commits": 20799,
     "by_kind": {
       "organization": 331,
       "one_person": 1493,
-      "personal": 14282,
-      "hidden": 2941,
+      "personal": 14295,
+      "hidden": 3023,
       "unknown": 6,
-      "bot": 1647
+      "bot": 1651
     },
     "organization_count": 15,
     "last_12mo_from": "2025-12",
@@ -1254,23 +1259,23 @@
       "2026-Q4": {
         "organization": 0,
         "one_person": 6,
-        "personal": 92,
-        "hidden": 813,
+        "personal": 105,
+        "hidden": 895,
         "unknown": 0,
-        "bot": 64
+        "bot": 68
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 2216,
-    "authors": 51,
-    "new_authors": 40,
+    "commits": 2311,
+    "authors": 56,
+    "new_authors": 45,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 19053,
+    "commits": 19148,
     "commits_by_year": {
       "2012": 274,
       "2013": 306,
@@ -1286,22 +1291,22 @@
       "2023": 1088,
       "2024": 1053,
       "2025": 587,
-      "2026": 2176
+      "2026": 2271
     },
-    "active_days": 3154
+    "active_days": 3161
   },
   "timezones": {
-    "+0000": 1416,
+    "+0000": 1417,
     "+0100": 4713,
-    "+0200": 6308,
-    "+0300": 4270,
+    "+0200": 6309,
+    "+0300": 4342,
     "+0330": 1,
     "+0400": 38,
     "+0500": 7,
-    "+0530": 719,
+    "+0530": 734,
     "+0600": 1,
     "+0700": 56,
-    "+0800": 924,
+    "+0800": 928,
     "+0900": 100,
     "+1000": 81,
     "+1100": 334,
@@ -1309,13 +1314,13 @@
     "-0200": 5,
     "-0300": 22,
     "-0400": 224,
-    "-0500": 424,
+    "-0500": 430,
     "-0600": 221,
     "-0700": 628,
     "-0800": 206
   },
   "source_lines": {
-    "added": 2064403,
-    "current": 973121
+    "added": 2153720,
+    "current": 1024600
   }
 }

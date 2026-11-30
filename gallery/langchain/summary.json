@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:23:59+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:53:42+00:00",
   "name": "LangChain",
   "report_path": "index.html",
   "first_commit": "2022-10-24 21:51:15",
-  "last_commit": "2026-11-23 03:25:07",
-  "age_days": 1491,
-  "active_days": 1337,
-  "total_commits": 17258,
+  "last_commit": "2026-11-30 04:43:02",
+  "age_days": 1498,
+  "active_days": 1342,
+  "total_commits": 17296,
   "total_authors": 3600,
-  "active_authors_12mo": 221,
-  "commits_last_12mo": 2437,
-  "total_files": 3308,
-  "total_lines": 512479,
-  "lines_added": 3909099,
-  "lines_removed": 3313543,
-  "total_tags": 1354,
+  "active_authors_12mo": 218,
+  "commits_last_12mo": 2475,
+  "total_files": 3309,
+  "total_lines": 513293,
+  "lines_added": 3912596,
+  "lines_removed": 3316226,
+  "total_tags": 1367,
   "era": "steady",
   "top_authors": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "Mason Daugherty",
-      "commits": 997
+      "commits": 1020
     },
     {
       "name": "Erick Friis",
@@ -41,15 +41,15 @@
     }
   ],
   "author_commits": {
+    "Mason Daugherty": 1020,
+    "Sera": 5,
+    "Hunter Lovell": 36,
     "ccurme": 1217,
     "Thushanth Bengre": 5,
-    "Mason Daugherty": 997,
     "Baihao Wang": 3,
-    "Hunter Lovell": 34,
     "Sydney Runkle": 191,
     "John Kennedy": 25,
     "Sai Annam": 20,
-    "Sera": 3,
     "Christophe Bornet": 425,
     "Elior Nataf Lackritz": 2,
     "nm-fireworks": 2,
@@ -3647,7 +3647,7 @@
     "2023": 6342,
     "2024": 5701,
     "2025": 2693,
-    "2026": 2238
+    "2026": 2276
   },
   "ai_assisted": {
     "commits": 57,
@@ -3706,30 +3706,30 @@
       "2026-08": 193,
       "2026-09": 187,
       "2026-10": 229,
-      "2026-11": 155
+      "2026-11": 193
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17258,
+    "commits": 17296,
     "by_kind": {
-      "organization": 2550,
+      "organization": 2573,
       "one_person": 824,
-      "personal": 7506,
-      "hidden": 5445,
+      "personal": 7508,
+      "hidden": 5447,
       "unknown": 0,
-      "bot": 933
+      "bot": 944
     },
     "organization_count": 34,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "langchain.dev",
-        "commits": 2248,
-        "commits_last_12mo": 604,
+        "commits": 2271,
+        "commits_last_12mo": 627,
         "addresses": 22,
         "first_commit": "2023-07-25",
-        "last_commit": "2026-11-19"
+        "last_commit": "2026-11-28"
       },
       {
         "organization": "unstructuredai.io",
@@ -4054,36 +4054,36 @@
         "bot": 214
       },
       "2026-Q4": {
-        "organization": 70,
+        "organization": 93,
         "one_person": 2,
-        "personal": 89,
-        "hidden": 18,
+        "personal": 91,
+        "hidden": 20,
         "unknown": 0,
-        "bot": 205
+        "bot": 216
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 1526,
+    "commits": 1553,
     "authors": 218,
     "new_authors": 181,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 16325,
+    "commits": 16352,
     "commits_by_year": {
       "2022": 284,
       "2023": 6340,
       "2024": 5700,
       "2025": 2672,
-      "2026": 1329
+      "2026": 1356
     },
-    "active_days": 1299
+    "active_days": 1302
   },
   "timezones": {
-    "+0000": 263,
+    "+0000": 268,
     "+0100": 1156,
     "+0200": 1206,
     "+0300": 258,
@@ -4105,14 +4105,14 @@
     "-0100": 1,
     "-0300": 147,
     "-0400": 3623,
-    "-0500": 1535,
+    "-0500": 1568,
     "-0600": 209,
     "-0700": 4143,
     "-0800": 2045,
     "-1000": 3
   },
   "source_lines": {
-    "added": 2776142,
-    "current": 512479
+    "added": 2779604,
+    "current": 513293
   }
 }

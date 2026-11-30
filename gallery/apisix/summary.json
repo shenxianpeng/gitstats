@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:29:37+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:59:17+00:00",
   "name": "Apache APISIX",
   "report_path": "index.html",
   "first_commit": "2019-04-10 02:02:06",
-  "last_commit": "2026-11-23 03:45:14",
-  "age_days": 2785,
-  "active_days": 1728,
-  "total_commits": 5316,
+  "last_commit": "2026-11-30 00:57:56",
+  "age_days": 2791,
+  "active_days": 1733,
+  "total_commits": 5335,
   "total_authors": 524,
-  "active_authors_12mo": 63,
-  "commits_last_12mo": 692,
-  "total_files": 2347,
-  "total_lines": 667592,
-  "lines_added": 879615,
-  "lines_removed": 204261,
+  "active_authors_12mo": 62,
+  "commits_last_12mo": 711,
+  "total_files": 2358,
+  "total_lines": 672594,
+  "lines_added": 885262,
+  "lines_removed": 204906,
   "total_tags": 15,
   "era": "steady",
   "top_authors": [
@@ -33,18 +33,18 @@
     },
     {
       "name": "Ming Wen",
-      "commits": 245
+      "commits": 246
     },
     {
       "name": "Nic",
-      "commits": 176
+      "commits": 180
     }
   ],
   "author_commits": {
-    "Ming Wen": 245,
-    "Nic": 176,
-    "Traky Deng": 119,
-    "AlinsRan": 134,
+    "AlinsRan": 141,
+    "Traky Deng": 123,
+    "Nic": 180,
+    "Ming Wen": 246,
     "Abhinav": 1,
     "Bhuvan Somisetty": 6,
     "ruanweihong-aaa": 6,
@@ -574,7 +574,7 @@
     "2023": 495,
     "2024": 231,
     "2025": 288,
-    "2026": 674
+    "2026": 693
   },
   "ai_assisted": {
     "commits": 1,
@@ -632,38 +632,38 @@
       "2026-08": 69,
       "2026-09": 44,
       "2026-10": 45,
-      "2026-11": 63
+      "2026-11": 82
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5316,
+    "commits": 5335,
     "by_kind": {
-      "organization": 506,
+      "organization": 517,
       "one_person": 78,
-      "personal": 3865,
+      "personal": 3870,
       "hidden": 752,
       "unknown": 0,
-      "bot": 115
+      "bot": 118
     },
     "organization_count": 3,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 326,
-        "commits_last_12mo": 118,
+        "commits": 333,
+        "commits_last_12mo": 125,
         "addresses": 13,
         "first_commit": "2019-10-31",
-        "last_commit": "2026-11-18"
+        "last_commit": "2026-11-30"
       },
       {
         "organization": "api7.ai",
-        "commits": 176,
-        "commits_last_12mo": 152,
+        "commits": 180,
+        "commits_last_12mo": 156,
         "addresses": 3,
         "first_commit": "2021-05-06",
-        "last_commit": "2026-11-20"
+        "last_commit": "2026-11-26"
       },
       {
         "organization": "tencent.com",
@@ -732,25 +732,25 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 38,
+        "organization": 49,
         "one_person": 0,
-        "personal": 57,
+        "personal": 62,
         "hidden": 6,
         "unknown": 0,
-        "bot": 7
+        "bot": 10
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 670,
+    "commits": 686,
     "authors": 62,
     "new_authors": 43,
-    "half_of_commits": 2
+    "half_of_commits": 3
   },
   "humans": {
-    "commits": 5201,
+    "commits": 5217,
     "commits_by_year": {
       "2019": 753,
       "2020": 858,
@@ -759,9 +759,9 @@
       "2023": 466,
       "2024": 223,
       "2025": 279,
-      "2026": 654
+      "2026": 670
     },
-    "active_days": 1708
+    "active_days": 1713
   },
   "timezones": {
     "+0000": 3,
@@ -772,7 +772,7 @@
     "+0530": 302,
     "+0545": 142,
     "+0700": 1,
-    "+0800": 4499,
+    "+0800": 4518,
     "+0900": 26,
     "+1000": 62,
     "+1100": 1,
@@ -783,7 +783,7 @@
     "-0800": 14
   },
   "source_lines": {
-    "added": 853935,
-    "current": 667592
+    "added": 859582,
+    "current": 672594
   }
 }

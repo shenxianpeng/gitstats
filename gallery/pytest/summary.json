@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:21:27+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:51:06+00:00",
   "name": "pytest",
   "report_path": "index.html",
   "first_commit": "2007-01-24 14:24:01",
-  "last_commit": "2026-11-22 08:04:23",
-  "age_days": 7242,
-  "active_days": 4084,
-  "total_commits": 17929,
-  "total_authors": 1121,
-  "active_authors_12mo": 125,
-  "commits_last_12mo": 850,
-  "total_files": 652,
-  "total_lines": 183593,
-  "lines_added": 618172,
-  "lines_removed": 432387,
+  "last_commit": "2026-11-30 05:59:55",
+  "age_days": 7250,
+  "active_days": 4091,
+  "total_commits": 17971,
+  "total_authors": 1131,
+  "active_authors_12mo": 133,
+  "commits_last_12mo": 892,
+  "total_files": 665,
+  "total_lines": 184450,
+  "lines_added": 619220,
+  "lines_removed": 432578,
   "total_tags": 154,
   "era": "steady",
   "top_authors": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "Ronny Pfannschmidt",
-      "commits": 1317
+      "commits": 1330
     },
     {
       "name": "Daniel Hahler",
@@ -41,13 +41,21 @@
     }
   ],
   "author_commits": {
-    "Ronny Pfannschmidt": 1317,
-    "Claude": 21,
+    "Ronny Pfannschmidt": 1330,
+    "Suresh Babu Santhakumar": 2,
+    "Mohit-Gaur75": 1,
+    "Harp404": 4,
+    "James V": 1,
+    "Javier Martinez": 3,
+    "wiski-i": 2,
+    "David Zaslavsky": 2,
+    "John Merrill": 3,
+    "Claude": 23,
     "Aathithya Arasu S": 1,
+    "Pierre Sassoulas": 193,
     "Cl\u00e9ment Robert": 4,
     "Luana Bueno": 3,
     "\ud83c\uddfa\ud83c\udde6 Sviatoslav Sydorenko (\u0421\u0432\u044f\u0442\u043e\u0441\u043b\u0430\u0432 \u0421\u0438\u0434\u043e\u0440\u0435\u043d\u043a\u043e)": 96,
-    "Pierre Sassoulas": 189,
     "Michael Seifert": 4,
     "Ran Benita": 1912,
     "Gabriel Gerlero": 5,
@@ -55,11 +63,13 @@
     "Zhang Xiaomin": 1,
     "Toluwalase Akinyemi": 1,
     "simukappu": 1,
+    "Dmitry Spikhalsky": 1,
     "Paneendra Kumar": 5,
     "Rafael Gama": 1,
     "Dane Parin": 6,
     "Lothnic": 1,
     "Scott Huberty": 1,
+    "Yury V. Zaytsev": 1,
     "Minh Dau": 1,
     "Dheeraj": 1,
     "marcelomarkus": 1,
@@ -1183,16 +1193,18 @@
     "2023": 640,
     "2024": 935,
     "2025": 680,
-    "2026": 811
+    "2026": 853
   },
   "ai_assisted": {
-    "commits": 139,
-    "authored": 22,
+    "commits": 159,
+    "authored": 24,
     "assistants": {
-      "Claude": 128,
-      "Codex": 7,
+      "Claude": 145,
+      "Codex": 9,
       "Cursor": 3,
-      "Factory Droid": 1
+      "ChatGPT": 2,
+      "Factory Droid": 1,
+      "Gemini": 1
     },
     "by_month": {
       "2024-12": 0,
@@ -1218,7 +1230,7 @@
       "2026-08": 36,
       "2026-09": 17,
       "2026-10": 27,
-      "2026-11": 6
+      "2026-11": 26
     },
     "commits_by_month": {
       "2024-12": 49,
@@ -1243,20 +1255,20 @@
       "2026-07": 111,
       "2026-08": 104,
       "2026-09": 71,
-      "2026-10": 92,
-      "2026-11": 30
+      "2026-10": 94,
+      "2026-11": 70
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17929,
+    "commits": 17971,
     "by_kind": {
       "organization": 1028,
-      "one_person": 8337,
-      "personal": 6049,
-      "hidden": 642,
+      "one_person": 8354,
+      "personal": 6059,
+      "hidden": 654,
       "unknown": 1084,
-      "bot": 789
+      "bot": 792
     },
     "organization_count": 21,
     "last_12mo_from": "2025-12",
@@ -1489,24 +1501,24 @@
       },
       "2026-Q4": {
         "organization": 3,
-        "one_person": 42,
-        "personal": 23,
-        "hidden": 32,
+        "one_person": 59,
+        "personal": 33,
+        "hidden": 44,
         "unknown": 0,
-        "bot": 22
+        "bot": 25
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 688,
-    "authors": 123,
-    "new_authors": 101,
+    "commits": 727,
+    "authors": 133,
+    "new_authors": 111,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 17140,
+    "commits": 17179,
     "commits_by_year": {
       "2007": 580,
       "2008": 175,
@@ -1527,20 +1539,20 @@
       "2023": 522,
       "2024": 770,
       "2025": 523,
-      "2026": 668
+      "2026": 707
     },
-    "active_days": 3911
+    "active_days": 3918
   },
   "timezones": {
-    "+0000": 966,
-    "+0100": 3876,
-    "+0200": 5352,
-    "+0300": 1362,
+    "+0000": 974,
+    "+0100": 3884,
+    "+0200": 5353,
+    "+0300": 1364,
     "+0330": 19,
     "+0400": 3,
     "+0430": 1,
     "+0500": 6,
-    "+0530": 140,
+    "+0530": 141,
     "+0600": 8,
     "+0700": 23,
     "+0800": 78,
@@ -1552,15 +1564,15 @@
     "+1300": 2,
     "-0200": 748,
     "-0300": 3264,
-    "-0400": 436,
-    "-0500": 440,
-    "-0600": 87,
+    "-0400": 437,
+    "-0500": 455,
+    "-0600": 88,
     "-0700": 736,
-    "-0800": 231,
+    "-0800": 236,
     "-1000": 7
   },
   "source_lines": {
-    "added": 650505,
-    "current": 183593
+    "added": 652220,
+    "current": 184450
   }
 }

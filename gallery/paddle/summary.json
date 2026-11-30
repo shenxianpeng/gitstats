@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:30:28+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T07:00:21+00:00",
   "name": "PaddlePaddle",
   "report_path": "index.html",
   "first_commit": "2016-08-29 14:32:53",
-  "last_commit": "2026-11-20 13:29:25",
-  "age_days": 3735,
-  "active_days": 3324,
-  "total_commits": 58241,
-  "total_authors": 1236,
-  "active_authors_12mo": 171,
-  "commits_last_12mo": 1771,
-  "total_files": 15616,
-  "total_lines": 3610131,
-  "lines_added": 7846594,
-  "lines_removed": 4235838,
+  "last_commit": "2026-11-27 11:27:33",
+  "age_days": 3742,
+  "active_days": 3328,
+  "total_commits": 58252,
+  "total_authors": 1237,
+  "active_authors_12mo": 164,
+  "commits_last_12mo": 1782,
+  "total_files": 15644,
+  "total_lines": 3623996,
+  "lines_added": 7861579,
+  "lines_removed": 4236956,
   "total_tags": 12,
   "era": "quiet",
   "top_authors": [
@@ -41,13 +41,16 @@
     }
   ],
   "author_commits": {
-    "zhengshengning": 110,
+    "ZhenxingLi": 84,
+    "zhengshengning": 111,
+    "Wang Shigure": 8,
+    "AlAuAu": 13,
+    "Liumengyuan": 5,
+    "sneaxiy": 861,
+    "omoYang": 36,
+    "Kafka-Hatsune": 1,
     "liym27": 210,
-    "sneaxiy": 860,
-    "omoYang": 35,
-    "ZhenxingLi": 83,
     "Xiangrui Yu": 18,
-    "Wang Shigure": 7,
     "Difer": 55,
     "Ray961123": 8,
     "Chen Zhiyang": 133,
@@ -67,9 +70,7 @@
     "Zhan Rongrui": 134,
     "liuhao2638": 17,
     "adam-xiaoyao": 8,
-    "AlAuAu": 9,
     "Paddle-Bot": 1,
-    "Liumengyuan": 4,
     "gouzil": 415,
     "Nyakku Shigure": 881,
     "Haze188 \u704f\u5586": 9,
@@ -1289,13 +1290,13 @@
     "2023": 6440,
     "2024": 6646,
     "2025": 4381,
-    "2026": 1440
+    "2026": 1451
   },
   "ai_assisted": {
-    "commits": 148,
+    "commits": 153,
     "authored": 0,
     "assistants": {
-      "Claude": 68,
+      "Claude": 73,
       "GitHub Copilot": 67,
       "Codex": 17,
       "Cursor": 1
@@ -1324,7 +1325,7 @@
       "2026-08": 2,
       "2026-09": 2,
       "2026-10": 4,
-      "2026-11": 2
+      "2026-11": 7
     },
     "commits_by_month": {
       "2024-12": 518,
@@ -1350,17 +1351,17 @@
       "2026-08": 54,
       "2026-09": 47,
       "2026-10": 47,
-      "2026-11": 30
+      "2026-11": 41
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 58241,
+    "commits": 58252,
     "by_kind": {
-      "organization": 23085,
+      "organization": 23087,
       "one_person": 532,
       "personal": 18168,
-      "hidden": 16319,
+      "hidden": 16328,
       "unknown": 135,
       "bot": 2
     },
@@ -1369,11 +1370,11 @@
     "top": [
       {
         "organization": "baidu.com",
-        "commits": 21186,
-        "commits_last_12mo": 253,
+        "commits": 21188,
+        "commits_last_12mo": 255,
         "addresses": 186,
         "first_commit": "2016-08-31",
-        "last_commit": "2026-11-20"
+        "last_commit": "2026-11-27"
       },
       {
         "organization": "intel.com",
@@ -1514,10 +1515,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 26,
+        "organization": 28,
         "one_person": 0,
         "personal": 9,
-        "hidden": 41,
+        "hidden": 50,
         "unknown": 0,
         "bot": 1
       }
@@ -1526,13 +1527,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 1771,
-    "authors": 163,
-    "new_authors": 65,
+    "commits": 1782,
+    "authors": 164,
+    "new_authors": 66,
     "half_of_commits": 9
   },
   "humans": {
-    "commits": 58239,
+    "commits": 58250,
     "commits_by_year": {
       "2016": 1423,
       "2017": 9090,
@@ -1544,9 +1545,9 @@
       "2023": 6440,
       "2024": 6646,
       "2025": 4381,
-      "2026": 1439
+      "2026": 1450
     },
-    "active_days": 3324
+    "active_days": 3328
   },
   "timezones": {
     "+0000": 2308,
@@ -1558,7 +1559,7 @@
     "+0530": 21,
     "+0600": 1,
     "+0700": 1,
-    "+0800": 50423,
+    "+0800": 50434,
     "+0900": 6,
     "+1400": 9,
     "-0400": 100,
@@ -1568,7 +1569,7 @@
     "-0800": 937
   },
   "source_lines": {
-    "added": 8059675,
-    "current": 3610131
+    "added": 8074658,
+    "current": 3623996
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:28:12+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:58:11+00:00",
   "name": "Vite",
   "report_path": "index.html",
   "first_commit": "2020-04-20 08:00:10",
-  "last_commit": "2026-11-20 11:05:06",
-  "age_days": 2406,
-  "active_days": 1779,
-  "total_commits": 9951,
-  "total_authors": 1345,
-  "active_authors_12mo": 229,
-  "commits_last_12mo": 1241,
-  "total_files": 3016,
-  "total_lines": 156516,
-  "lines_added": 602986,
-  "lines_removed": 428733,
-  "total_tags": 912,
+  "last_commit": "2026-11-30 06:50:17",
+  "age_days": 2415,
+  "active_days": 1784,
+  "total_commits": 9979,
+  "total_authors": 1346,
+  "active_authors_12mo": 230,
+  "commits_last_12mo": 1269,
+  "total_files": 3023,
+  "total_lines": 157057,
+  "lines_added": 605816,
+  "lines_removed": 430958,
+  "total_tags": 915,
   "era": "steady",
   "top_authors": [
     {
-      "name": "andrew",
-      "commits": 2009
+      "name": "\u7fe0",
+      "commits": 2016
     },
     {
       "name": "Evan You",
@@ -37,24 +37,28 @@
     },
     {
       "name": "btea",
-      "commits": 235
+      "commits": 239
     }
   ],
   "author_commits": {
-    "btea": 235,
+    "\u7fe0": 2016,
+    "Jerry Zhao": 105,
+    "Yunfei He": 15,
+    "btea": 239,
+    "Jun Shindo": 12,
+    "MK (fengmk2)": 4,
+    "Dhruv": 4,
+    "Max": 2,
+    "abeer0": 29,
+    "Abraham Guo": 1,
     "Cameron": 3,
-    "Dhruv": 2,
-    "andrew": 2009,
     "Ryan The Dev": 1,
     "Brenley Dueck": 1,
     "Max Schwenk": 2,
     "Matt Lewis": 2,
-    "Jerry Zhao": 104,
     "James Opstad": 9,
-    "MK (fengmk2)": 3,
     "Vladimir": 41,
     "Arlo": 6,
-    "Yunfei He": 13,
     "Jan Olaf Martin": 2,
     "Guy Bedford": 2,
     "Steve Matney": 1,
@@ -67,7 +71,6 @@
     "\uc774\uc7ac\uc724": 1,
     "bpuns": 1,
     "L-zeus": 1,
-    "Max": 1,
     "Alperen": 1,
     "smeng9": 11,
     "Simon Knott": 1,
@@ -161,7 +164,6 @@
     "Ren yiwei": 1,
     "Shaurya Singh": 1,
     "Menci": 4,
-    "abeer0": 28,
     "Mon": 1,
     "Minh L\u00ea": 2,
     "Kushagra Singh Gaur": 1,
@@ -337,7 +339,6 @@
     "Harang": 1,
     "wChenonly": 2,
     "Cl\u00e9ment P": 1,
-    "Jun Shindo": 11,
     "Mostafa": 2,
     "REL1CX": 1,
     "MopperMop": 1,
@@ -1394,7 +1395,7 @@
     "2023": 1231,
     "2024": 1045,
     "2025": 1388,
-    "2026": 1147
+    "2026": 1175
   },
   "ai_assisted": {
     "commits": 68,
@@ -1456,19 +1457,19 @@
       "2026-08": 120,
       "2026-09": 80,
       "2026-10": 128,
-      "2026-11": 99
+      "2026-11": 127
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9951,
+    "commits": 9979,
     "by_kind": {
       "organization": 58,
-      "one_person": 2004,
-      "personal": 5746,
-      "hidden": 1621,
+      "one_person": 2011,
+      "personal": 5757,
+      "hidden": 1624,
       "unknown": 1,
-      "bot": 521
+      "bot": 528
     },
     "organization_count": 4,
     "last_12mo_from": "2025-12",
@@ -1565,24 +1566,24 @@
       },
       "2026-Q4": {
         "organization": 3,
-        "one_person": 75,
-        "personal": 96,
-        "hidden": 19,
+        "one_person": 82,
+        "personal": 107,
+        "hidden": 22,
         "unknown": 0,
-        "bot": 34
+        "bot": 41
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 1078,
-    "authors": 228,
-    "new_authors": 185,
+    "commits": 1099,
+    "authors": 230,
+    "new_authors": 186,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 9430,
+    "commits": 9451,
     "commits_by_year": {
       "2020": 1289,
       "2021": 2163,
@@ -1590,13 +1591,13 @@
       "2023": 1165,
       "2024": 963,
       "2025": 1275,
-      "2026": 997
+      "2026": 1018
     },
-    "active_days": 1761
+    "active_days": 1766
   },
   "timezones": {
     "+0000": 87,
-    "+0100": 898,
+    "+0100": 899,
     "+0200": 1122,
     "+0300": 96,
     "+0330": 9,
@@ -1605,11 +1606,11 @@
     "+0500": 12,
     "+0530": 64,
     "+0545": 5,
-    "+0600": 32,
+    "+0600": 33,
     "+0630": 30,
     "+0700": 35,
-    "+0800": 2523,
-    "+0900": 2517,
+    "+0800": 2531,
+    "+0900": 2532,
     "+0930": 1,
     "+1000": 21,
     "+1030": 1,
@@ -1619,13 +1620,13 @@
     "-0300": 33,
     "-0400": 1044,
     "-0500": 1115,
-    "-0600": 45,
-    "-0700": 147,
+    "-0600": 46,
+    "-0700": 149,
     "-0800": 83,
     "-1000": 2
   },
   "source_lines": {
-    "added": 397314,
-    "current": 156516
+    "added": 398190,
+    "current": 157057
   }
 }

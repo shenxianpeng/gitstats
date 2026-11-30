@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:28:38+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:57:08+00:00",
   "name": "Kubernetes",
   "report_path": "index.html",
   "first_commit": "2014-06-06 23:40:48",
-  "last_commit": "2026-11-21 23:08:18",
-  "age_days": 4551,
-  "active_days": 4510,
-  "total_commits": 144080,
+  "last_commit": "2026-11-27 07:00:48",
+  "age_days": 4557,
+  "active_days": 4515,
+  "total_commits": 144109,
   "total_authors": 4917,
-  "active_authors_12mo": 651,
-  "commits_last_12mo": 9600,
-  "total_files": 32098,
-  "total_lines": 4671159,
-  "lines_added": 28372773,
-  "lines_removed": 20785437,
+  "active_authors_12mo": 645,
+  "commits_last_12mo": 9629,
+  "total_files": 32100,
+  "total_lines": 4671860,
+  "lines_added": 28374267,
+  "lines_removed": 20786230,
   "total_tags": 217,
   "era": "steady",
   "top_authors": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "Davanum Srinivas",
-      "commits": 2392
+      "commits": 2397
     },
     {
       "name": "Jordan Liggitt",
@@ -41,12 +41,18 @@
     }
   ],
   "author_commits": {
+    "Omer Aplatony": 67,
+    "Davanum Srinivas": 2397,
+    "Bryce Palmer": 52,
+    "Kubernetes Release Robot": 322,
+    "Patrick Ohly": 1633,
+    "Natasha Sarkar": 206,
+    "Dan Winship": 665,
+    "Paco Xu": 456,
     "Dixita": 94,
     "Qi Wang": 8,
-    "Natasha Sarkar": 204,
     "Lukasz Wojciechowski": 66,
     "Sotiris Salloumis": 33,
-    "Davanum Srinivas": 2392,
     "Troy Chiu": 47,
     "Bhargavi Gudi": 1,
     "Akihiro Suda": 54,
@@ -67,9 +73,7 @@
     "Divyanshu Prakash": 13,
     "Sebastian Sch": 7,
     "Hemant Kumar": 446,
-    "Patrick Ohly": 1631,
     "Ronny Baturov": 1,
-    "Paco Xu": 455,
     "Antoni Basista": 34,
     "piyushrajyadav": 2,
     "Benjamin A. Petersen": 1,
@@ -110,10 +114,7 @@
     "zl86790": 4,
     "Adam Wathieu": 3,
     "Michael Aspinwall": 94,
-    "Bryce Palmer": 51,
-    "Omer Aplatony": 66,
     "Muskan Kumari": 3,
-    "Dan Winship": 660,
     "Ryan Brewster": 16,
     "Ayato Tokubi": 25,
     "Ryan Hallisey": 6,
@@ -142,7 +143,6 @@
     "gfilipek": 17,
     "Maciej Borsz": 110,
     "lukasmetzner": 34,
-    "Kubernetes Release Robot": 319,
     "KunWuLuan": 17,
     "Daniel Fajmon": 3,
     "krishhna24": 51,
@@ -4972,7 +4972,7 @@
     "2023": 7533,
     "2024": 7051,
     "2025": 7154,
-    "2026": 9196
+    "2026": 9225
   },
   "ai_assisted": {
     "commits": 10,
@@ -5033,46 +5033,46 @@
       "2026-08": 421,
       "2026-09": 922,
       "2026-10": 1229,
-      "2026-11": 887
+      "2026-11": 916
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 144080,
+    "commits": 144109,
     "by_kind": {
-      "organization": 66291,
+      "organization": 66302,
       "one_person": 4978,
-      "personal": 25269,
-      "hidden": 45616,
+      "personal": 25275,
+      "hidden": 45619,
       "unknown": 2,
-      "bot": 1924
+      "bot": 1933
     },
     "organization_count": 156,
     "last_12mo_from": "2025-12",
     "top": [
       {
         "organization": "google.com",
-        "commits": 35617,
-        "commits_last_12mo": 1861,
+        "commits": 35619,
+        "commits_last_12mo": 1863,
         "addresses": 502,
         "first_commit": "2014-06-07",
-        "last_commit": "2026-11-21"
+        "last_commit": "2026-11-24"
       },
       {
         "organization": "redhat.com",
-        "commits": 12858,
-        "commits_last_12mo": 569,
+        "commits": 12864,
+        "commits_last_12mo": 575,
         "addresses": 283,
         "first_commit": "2014-06-26",
-        "last_commit": "2026-11-19"
+        "last_commit": "2026-11-25"
       },
       {
         "organization": "intel.com",
-        "commits": 2283,
-        "commits_last_12mo": 374,
+        "commits": 2285,
+        "commits_last_12mo": 376,
         "addresses": 39,
         "first_commit": "2016-04-01",
-        "last_commit": "2026-11-17"
+        "last_commit": "2026-11-25"
       },
       {
         "organization": "huawei.com",
@@ -5092,11 +5092,11 @@
       },
       {
         "organization": "daocloud.io",
-        "commits": 1429,
-        "commits_last_12mo": 98,
+        "commits": 1430,
+        "commits_last_12mo": 99,
         "addresses": 67,
         "first_commit": "2017-01-17",
-        "last_commit": "2026-11-05"
+        "last_commit": "2026-11-24"
       },
       {
         "organization": "vmware.com",
@@ -6357,25 +6357,25 @@
         "bot": 933
       },
       "2026-Q4": {
-        "organization": 734,
+        "organization": 745,
         "one_person": 54,
-        "personal": 375,
-        "hidden": 65,
+        "personal": 381,
+        "hidden": 68,
         "unknown": 0,
-        "bot": 888
+        "bot": 897
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 7676,
+    "commits": 7696,
     "authors": 645,
     "new_authors": 392,
     "half_of_commits": 17
   },
   "humans": {
-    "commits": 142156,
+    "commits": 142176,
     "commits_by_year": {
       "2014": 4577,
       "2015": 18247,
@@ -6389,14 +6389,14 @@
       "2023": 7533,
       "2024": 7051,
       "2025": 7154,
-      "2026": 7272
+      "2026": 7292
     },
-    "active_days": 4510
+    "active_days": 4514
   },
   "timezones": {
-    "+0000": 9876,
-    "+0100": 8369,
-    "+0200": 10871,
+    "+0000": 9890,
+    "+0100": 8371,
+    "+0200": 10872,
     "+0300": 1656,
     "+0330": 23,
     "+0400": 37,
@@ -6415,14 +6415,14 @@
     "-0200": 42,
     "-0300": 254,
     "-0400": 10582,
-    "-0500": 6373,
+    "-0500": 6384,
     "-0600": 571,
-    "-0700": 51828,
+    "-0700": 51829,
     "-0800": 25821,
     "-1000": 3
   },
   "source_lines": {
-    "added": 14912863,
-    "current": 4671159
+    "added": 14914391,
+    "current": 4671860
   }
 }

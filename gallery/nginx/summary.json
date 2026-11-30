@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:31:48+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T07:01:29+00:00",
   "name": "nginx",
   "report_path": "index.html",
   "first_commit": "2002-08-06 16:39:45",
-  "last_commit": "2026-11-18 16:37:50",
-  "age_days": 8870,
-  "active_days": 3172,
-  "total_commits": 8807,
-  "total_authors": 146,
-  "active_authors_12mo": 48,
-  "commits_last_12mo": 306,
+  "last_commit": "2026-11-26 14:05:31",
+  "age_days": 8878,
+  "active_days": 3183,
+  "total_commits": 8827,
+  "total_authors": 149,
+  "active_authors_12mo": 50,
+  "commits_last_12mo": 326,
   "total_files": 544,
-  "total_lines": 307069,
-  "lines_added": 509164,
-  "lines_removed": 201602,
-  "total_tags": 503,
+  "total_lines": 307354,
+  "lines_added": 509505,
+  "lines_removed": 201658,
+  "total_tags": 504,
   "era": "steady",
   "top_authors": [
     {
@@ -29,11 +29,11 @@
     },
     {
       "name": "Sergey Kandaurov",
-      "commits": 763
+      "commits": 769
     },
     {
       "name": "Roman Arutyunyan",
-      "commits": 670
+      "commits": 672
     },
     {
       "name": "Ruslan Ermilov",
@@ -41,9 +41,13 @@
     }
   ],
   "author_commits": {
-    "Sergey Kandaurov": 763,
-    "Roman Arutyunyan": 670,
-    "Vadim Zhestikov": 31,
+    "Vadim Zhestikov": 37,
+    "Anuj": 1,
+    "Nitin Swami": 3,
+    "Sergey Kandaurov": 769,
+    "Mark Reidenbach": 1,
+    "Aaron Queen": 2,
+    "Roman Arutyunyan": 672,
     "Maxim Dounin": 1710,
     "Aleksei Bavshin": 21,
     "Y.Horie": 2,
@@ -76,7 +80,6 @@
     "Zhidao HONG": 9,
     "Feng Wu": 2,
     "Miao Wang": 1,
-    "Nitin Swami": 1,
     "Boris Tonofa": 1,
     "Sai Krishna Kumar Reddy Yadamakanti": 1,
     "Vladimir Homutov": 420,
@@ -213,7 +216,7 @@
     "2023": 186,
     "2024": 136,
     "2025": 164,
-    "2026": 292
+    "2026": 312
   },
   "ai_assisted": {
     "commits": 6,
@@ -268,20 +271,20 @@
       "2026-05": 22,
       "2026-06": 34,
       "2026-07": 30,
-      "2026-08": 28,
+      "2026-08": 30,
       "2026-09": 44,
-      "2026-10": 25,
-      "2026-11": 12
+      "2026-10": 32,
+      "2026-11": 23
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8807,
+    "commits": 8827,
     "by_kind": {
-      "organization": 3233,
-      "one_person": 5478,
+      "organization": 3250,
+      "one_person": 5479,
       "personal": 88,
-      "hidden": 7,
+      "hidden": 9,
       "unknown": 1,
       "bot": 0
     },
@@ -290,19 +293,19 @@
     "top": [
       {
         "organization": "nginx.com",
-        "commits": 3037,
-        "commits_last_12mo": 187,
+        "commits": 3045,
+        "commits_last_12mo": 195,
         "addresses": 13,
         "first_commit": "2011-08-09",
-        "last_commit": "2026-11-18"
+        "last_commit": "2026-11-24"
       },
       {
         "organization": "f5.com",
-        "commits": 97,
-        "commits_last_12mo": 72,
-        "addresses": 24,
+        "commits": 106,
+        "commits_last_12mo": 81,
+        "addresses": 25,
         "first_commit": "2020-08-28",
-        "last_commit": "2026-11-04"
+        "last_commit": "2026-11-26"
       },
       {
         "organization": "cloudflare.com",
@@ -395,18 +398,18 @@
         "bot": 0
       },
       "2026-Q3": {
-        "organization": 92,
-        "one_person": 7,
+        "organization": 93,
+        "one_person": 8,
         "personal": 1,
         "hidden": 2,
         "unknown": 0,
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 30,
+        "organization": 46,
         "one_person": 4,
         "personal": 3,
-        "hidden": 0,
+        "hidden": 2,
         "unknown": 0,
         "bot": 0
       }
@@ -415,13 +418,13 @@
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 306,
-    "authors": 47,
-    "new_authors": 34,
+    "commits": 326,
+    "authors": 50,
+    "new_authors": 37,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 8807,
+    "commits": 8827,
     "commits_by_year": {
       "2002": 44,
       "2003": 174,
@@ -447,31 +450,31 @@
       "2023": 186,
       "2024": 136,
       "2025": 164,
-      "2026": 292
+      "2026": 312
     },
-    "active_days": 3172
+    "active_days": 3183
   },
   "timezones": {
-    "+0000": 4582,
+    "+0000": 4586,
     "+0100": 67,
     "+0200": 33,
     "+0300": 2787,
     "+0330": 1,
-    "+0400": 1078,
-    "+0530": 4,
+    "+0400": 1083,
+    "+0530": 6,
     "+0700": 1,
     "+0800": 32,
     "+0900": 19,
     "+1100": 1,
     "-0300": 1,
     "-0400": 5,
-    "-0500": 3,
-    "-0600": 2,
-    "-0700": 148,
-    "-0800": 43
+    "-0500": 4,
+    "-0600": 4,
+    "-0700": 151,
+    "-0800": 46
   },
   "source_lines": {
-    "added": 546070,
-    "current": 307069
+    "added": 546411,
+    "current": 307354
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.12.4.post1.dev11",
-  "generated_at": "2026-11-23T06:25:33+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev1",
+  "generated_at": "2026-11-30T06:55:09+00:00",
   "name": "containerd",
   "report_path": "index.html",
   "first_commit": "2015-11-05 23:29:53",
-  "last_commit": "2026-11-22 20:40:23",
-  "age_days": 4035,
-  "active_days": 3172,
-  "total_commits": 17680,
-  "total_authors": 820,
+  "last_commit": "2026-11-30 00:42:11",
+  "age_days": 4043,
+  "active_days": 3180,
+  "total_commits": 17715,
+  "total_authors": 823,
   "active_authors_12mo": 136,
-  "commits_last_12mo": 1740,
-  "total_files": 6776,
-  "total_lines": 356762,
-  "lines_added": 4071929,
-  "lines_removed": 2267024,
+  "commits_last_12mo": 1775,
+  "total_files": 6788,
+  "total_lines": 362356,
+  "lines_added": 4083539,
+  "lines_removed": 2272686,
   "total_tags": 132,
   "era": "steady",
   "top_authors": [
     {
       "name": "Derek McGowan",
-      "commits": 2162
+      "commits": 2171
     },
     {
       "name": "Michael Crosby",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Phil Estes",
-      "commits": 1599
+      "commits": 1601
     },
     {
       "name": "Lantao Liu",
@@ -37,18 +37,21 @@
     },
     {
       "name": "Maksym Pavlenko",
-      "commits": 1275
+      "commits": 1288
     }
   ],
   "author_commits": {
-    "Maksym Pavlenko": 1275,
-    "Derek McGowan": 2162,
-    "Akihiro Suda": 1052,
+    "Maksym Pavlenko": 1288,
+    "Akihiro Suda": 1055,
+    "Derek McGowan": 2171,
+    "Austin Vazquez": 58,
+    "Phil Estes": 1601,
+    "suntp": 2,
+    "Adham Kiwan": 1,
     "Ivan Hell": 1,
     "Sebastiaan van Stijn": 774,
     "Samuel Karp": 458,
     "Sebastien Tardif": 2,
-    "Phil Estes": 1599,
     "Itamar Holder": 1,
     "jony montana": 1,
     "Srinivas Chippagiri": 1,
@@ -64,6 +67,7 @@
     "Craig Gumbley": 2,
     "Michael Zappa": 9,
     "Davanum Srinivas": 101,
+    "Park.Jiyeon": 1,
     "Eric Curtin": 2,
     "Justin Terry": 110,
     "Vincent": 1,
@@ -88,7 +92,6 @@
     "Eshaan Mathur": 2,
     "Philip Laine": 4,
     "Gao Xiang": 34,
-    "Austin Vazquez": 57,
     "Harsh Rawat": 3,
     "Akhil Mohan": 85,
     "Chris Ayoub": 3,
@@ -874,17 +877,17 @@
     "2023": 1659,
     "2024": 1433,
     "2025": 1366,
-    "2026": 1619
+    "2026": 1654
   },
   "ai_assisted": {
-    "commits": 44,
+    "commits": 47,
     "authored": 0,
     "assistants": {
-      "Claude": 35,
+      "Claude": 36,
+      "Codex": 5,
       "Gemini": 5,
+      "ChatGPT": 4,
       "OpenCode": 4,
-      "Codex": 3,
-      "ChatGPT": 2,
       "GitHub Copilot": 2,
       "Cursor": 1
     },
@@ -912,7 +915,7 @@
       "2026-08": 4,
       "2026-09": 3,
       "2026-10": 8,
-      "2026-11": 8
+      "2026-11": 11
     },
     "commits_by_month": {
       "2024-12": 86,
@@ -936,21 +939,21 @@
       "2026-06": 124,
       "2026-07": 144,
       "2026-08": 185,
-      "2026-09": 177,
-      "2026-10": 135,
-      "2026-11": 90
+      "2026-09": 185,
+      "2026-10": 136,
+      "2026-11": 116
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17680,
+    "commits": 17715,
     "by_kind": {
-      "organization": 4750,
-      "one_person": 3868,
-      "personal": 8470,
-      "hidden": 49,
+      "organization": 4753,
+      "one_person": 3877,
+      "personal": 8488,
+      "hidden": 51,
       "unknown": 2,
-      "bot": 541
+      "bot": 544
     },
     "organization_count": 46,
     "last_12mo_from": "2025-12",
@@ -965,11 +968,11 @@
       },
       {
         "organization": "ntt.co.jp",
-        "commits": 1077,
-        "commits_last_12mo": 72,
+        "commits": 1080,
+        "commits_last_12mo": 75,
         "addresses": 2,
         "first_commit": "2015-12-25",
-        "last_commit": "2026-11-18"
+        "last_commit": "2026-11-28"
       },
       {
         "organization": "ibm.com",
@@ -1375,32 +1378,32 @@
       },
       "2026-Q3": {
         "organization": 61,
-        "one_person": 198,
+        "one_person": 206,
         "personal": 202,
         "hidden": 4,
         "unknown": 0,
         "bot": 41
       },
       "2026-Q4": {
-        "organization": 25,
-        "one_person": 64,
-        "personal": 104,
-        "hidden": 3,
+        "organization": 28,
+        "one_person": 65,
+        "personal": 122,
+        "hidden": 5,
         "unknown": 0,
-        "bot": 29
+        "bot": 32
       }
     }
   },
   "people_last_12mo": {
     "from": "2025-12",
     "to": "2026-11",
-    "commits": 1561,
-    "authors": 133,
-    "new_authors": 87,
+    "commits": 1593,
+    "authors": 136,
+    "new_authors": 90,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 17139,
+    "commits": 17171,
     "commits_by_year": {
       "2015": 151,
       "2016": 589,
@@ -1413,34 +1416,34 @@
       "2023": 1629,
       "2024": 1279,
       "2025": 1165,
-      "2026": 1463
+      "2026": 1495
     },
-    "active_days": 3153
+    "active_days": 3162
   },
   "timezones": {
-    "+0000": 3700,
+    "+0000": 3715,
     "+0100": 581,
-    "+0200": 903,
+    "+0200": 904,
     "+0300": 156,
     "+0330": 2,
     "+0400": 3,
     "+0530": 165,
     "+0700": 4,
-    "+0800": 1490,
-    "+0900": 801,
+    "+0800": 1493,
+    "+0900": 804,
     "+1000": 27,
     "+1100": 45,
     "+1200": 2,
     "-0300": 30,
     "-0400": 1725,
     "-0500": 1227,
-    "-0600": 160,
-    "-0700": 4384,
-    "-0800": 2272,
+    "-0600": 161,
+    "-0700": 4392,
+    "-0800": 2276,
     "-0900": 3
   },
   "source_lines": {
-    "added": 725776,
-    "current": 356762
+    "added": 733370,
+    "current": 362356
   }
 }
