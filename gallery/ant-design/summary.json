@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:00:27+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:00:11+00:00",
   "name": "Ant Design",
   "report_path": "index.html",
   "first_commit": "2015-05-07 10:50:36",
-  "last_commit": "2026-11-30 06:49:02",
-  "age_days": 4225,
-  "active_days": 3870,
-  "total_commits": 33428,
-  "total_authors": 2630,
-  "active_authors_12mo": 194,
-  "commits_last_12mo": 2411,
-  "total_files": 5078,
-  "total_lines": 369315,
-  "lines_added": 6418622,
-  "lines_removed": 4553418,
+  "last_commit": "2026-12-07 06:33:17",
+  "age_days": 4232,
+  "active_days": 3877,
+  "total_commits": 33453,
+  "total_authors": 2633,
+  "active_authors_12mo": 195,
+  "commits_last_12mo": 2250,
+  "total_files": 5079,
+  "total_lines": 369512,
+  "lines_added": 6418951,
+  "lines_removed": 4553544,
   "total_tags": 761,
   "era": "steady",
   "top_authors": [
@@ -29,7 +29,7 @@
     },
     {
       "name": "lijianan",
-      "commits": 1594
+      "commits": 1597
     },
     {
       "name": "Benjy Cui",
@@ -37,15 +37,23 @@
     },
     {
       "name": "SaltyC",
-      "commits": 998
+      "commits": 999
     }
   ],
   "author_commits": {
+    "SaltyC": 999,
+    "\u9ad8\u8273\u5175": 397,
+    "lijianan": 1597,
+    "DianDian": 4,
+    "Koyomi": 91,
+    "rico": 1,
+    "cangen185-sudo": 1,
+    "Amumu": 237,
+    "Gal Be": 1,
+    "Ting-An Chen": 28,
     "AMin": 13,
-    "lijianan": 1594,
     "Caio Silva": 1,
     "T Mohan Aditya": 4,
-    "\u9ad8\u8273\u5175": 393,
     "zoomdong": 55,
     "wonjang": 2,
     "ug": 73,
@@ -57,12 +65,10 @@
     "Nicol\u00f2 Zandarin": 17,
     "Vrutik Halani": 1,
     "\u591a\u683c": 63,
-    "DianDian": 1,
     "ngocanhnckh": 1,
     "Faris Basha TM": 1,
     "Gowtham Padala": 3,
     "Nosirbek Xakimov": 1,
-    "Amumu": 236,
     "xrkffgg": 578,
     "Bin": 5,
     "Karim Masmoudi": 1,
@@ -79,9 +85,7 @@
     "Otto": 1,
     "YeYiChen": 3,
     "EmilyyyLiu": 91,
-    "SaltyC": 998,
     "Fatih \u00c7ak\u0131r": 2,
-    "Ting-An Chen": 27,
     "Euan Zhu": 4,
     "xushanpei": 1,
     "Tr\u1ea7n \u0110\u00ecnh Huy": 1,
@@ -98,7 +102,6 @@
     "Zain Qureshi": 1,
     "Zhiqi Zhang": 1,
     "Chris Z": 1,
-    "Koyomi": 90,
     "Peach": 75,
     "surefirestudios": 2,
     "Bhumin Paladiya": 3,
@@ -2684,7 +2687,7 @@
     "2023": 2676,
     "2024": 2021,
     "2025": 2248,
-    "2026": 2225
+    "2026": 2250
   },
   "ai_assisted": {
     "commits": 345,
@@ -2697,7 +2700,6 @@
       "CodeRabbit": 5
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -2720,10 +2722,10 @@
       "2026-08": 16,
       "2026-09": 2,
       "2026-10": 5,
-      "2026-11": 7
+      "2026-11": 7,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 149,
       "2025-01": 221,
       "2025-02": 173,
       "2025-03": 176,
@@ -2746,22 +2748,23 @@
       "2026-08": 200,
       "2026-09": 186,
       "2026-10": 159,
-      "2026-11": 151
+      "2026-11": 153,
+      "2026-12": 23
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 33428,
+    "commits": 33453,
     "by_kind": {
       "organization": 903,
       "one_person": 678,
-      "personal": 27269,
-      "hidden": 2575,
+      "personal": 27281,
+      "hidden": 2580,
       "unknown": 5,
-      "bot": 1998
+      "bot": 2006
     },
     "organization_count": 13,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "alipay.com",
@@ -2774,7 +2777,7 @@
       {
         "organization": "alibaba-inc.com",
         "commits": 329,
-        "commits_last_12mo": 40,
+        "commits_last_12mo": 29,
         "addresses": 25,
         "first_commit": "2015-06-09",
         "last_commit": "2026-06-27"
@@ -2928,23 +2931,23 @@
       "2026-Q4": {
         "organization": 0,
         "one_person": 5,
-        "personal": 193,
-        "hidden": 68,
+        "personal": 205,
+        "hidden": 73,
         "unknown": 0,
-        "bot": 44
+        "bot": 52
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1829,
-    "authors": 194,
-    "new_authors": 149,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1708,
+    "authors": 187,
+    "new_authors": 140,
     "half_of_commits": 4
   },
   "humans": {
-    "commits": 31430,
+    "commits": 31447,
     "commits_by_year": {
       "2015": 3342,
       "2016": 3938,
@@ -2957,15 +2960,15 @@
       "2023": 2426,
       "2024": 1693,
       "2025": 1828,
-      "2026": 1691
+      "2026": 1708
     },
-    "active_days": 3831
+    "active_days": 3837
   },
   "timezones": {
     "+0000": 1026,
     "+0100": 312,
-    "+0200": 396,
-    "+0300": 227,
+    "+0200": 397,
+    "+0300": 228,
     "+0330": 39,
     "+0400": 25,
     "+0430": 7,
@@ -2974,7 +2977,7 @@
     "+0545": 12,
     "+0600": 9,
     "+0700": 145,
-    "+0800": 30222,
+    "+0800": 30245,
     "+0900": 119,
     "+0930": 7,
     "+1000": 40,
@@ -2992,7 +2995,7 @@
     "-1000": 1
   },
   "source_lines": {
-    "added": 1201830,
-    "current": 369315
+    "added": 1202139,
+    "current": 369512
   }
 }

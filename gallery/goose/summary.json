@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:52:54+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:52:52+00:00",
   "name": "goose",
   "report_path": "index.html",
   "first_commit": "2024-08-23 23:39:04",
-  "last_commit": "2026-11-26 23:01:24",
-  "age_days": 825,
-  "active_days": 674,
-  "total_commits": 6152,
-  "total_authors": 684,
-  "active_authors_12mo": 435,
-  "commits_last_12mo": 3273,
-  "total_files": 2626,
-  "total_lines": 1105534,
-  "lines_added": 2543584,
-  "lines_removed": 1387610,
+  "last_commit": "2026-12-04 15:59:19",
+  "age_days": 833,
+  "active_days": 679,
+  "total_commits": 6175,
+  "total_authors": 691,
+  "active_authors_12mo": 432,
+  "commits_last_12mo": 3129,
+  "total_files": 2638,
+  "total_lines": 1113418,
+  "lines_added": 2575502,
+  "lines_removed": 1411582,
   "total_tags": 96,
   "era": "peak",
   "top_authors": [
@@ -37,12 +37,25 @@
     },
     {
       "name": "Michael Neale",
-      "commits": 258
+      "commits": 259
     }
   ],
   "author_commits": {
+    "Michael Neale": 259,
+    "Sina": 1,
+    "Abhijay Jain": 109,
+    "Jasper": 239,
+    "Travis Johnson": 1,
+    "Mathieu Lecarme": 1,
+    "Gabriele Belluardo": 1,
+    "andrewmadson-pplx": 1,
+    "filip": 43,
+    "Freedomn": 1,
+    "Will Pfleger": 30,
+    "Colin Gauvin": 3,
+    "Vincenzo Palazzo": 37,
+    "four1er": 1,
     "nako-ruru": 1,
-    "Abhijay Jain": 102,
     "Lifei Zhou": 354,
     "Alhibb": 1,
     "Raunak Burrows": 2,
@@ -54,9 +67,7 @@
     "LordMelkor": 3,
     "Douwe Osinga": 341,
     "Jack Amadeo": 303,
-    "Jasper": 236,
     "Theofanis Petkos": 5,
-    "filip": 42,
     "Eric Curtin": 1,
     "ogormans-deptstack": 1,
     "Anshu Saurabh": 2,
@@ -106,12 +117,10 @@
     "Dan Wuensch": 2,
     "William Pembleton": 1,
     "KetchupZ": 1,
-    "Will Pfleger": 29,
     "James Dumay": 5,
     "Stefan Kuhn": 1,
     "Diem Nguyen": 1,
     "Alex Hancock": 311,
-    "Michael Neale": 258,
     "\uc774\ub300\ud76c": 7,
     "Oscar": 1,
     "lorenzozane": 1,
@@ -131,7 +140,6 @@
     "Andrew Harvard": 46,
     "Lindsay": 1,
     "benthecarman": 2,
-    "Vincenzo Palazzo": 36,
     "Sandiyo Christan": 1,
     "SynthLuvr": 5,
     "Lucas Alvares Gomes": 6,
@@ -146,7 +154,6 @@
     "N0zoM1z0": 1,
     "Mikkel Roald-Arb\u00f8l": 1,
     "Byte271": 1,
-    "Colin Gauvin": 2,
     "Alex Z": 1,
     "Luki Zainur": 1,
     "Teddy Tennant": 3,
@@ -729,13 +736,13 @@
   "commits_by_year": {
     "2024": 187,
     "2025": 2859,
-    "2026": 3106
+    "2026": 3129
   },
   "ai_assisted": {
-    "commits": 308,
+    "commits": 311,
     "authored": 0,
     "assistants": {
-      "Claude": 225,
+      "Claude": 228,
       "GitHub Copilot": 70,
       "Cursor": 8,
       "Amp": 6,
@@ -743,7 +750,6 @@
       "Codex": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -766,10 +772,10 @@
       "2026-08": 20,
       "2026-09": 12,
       "2026-10": 19,
-      "2026-11": 18
+      "2026-11": 19,
+      "2026-12": 2
     },
     "commits_by_month": {
-      "2024-12": 19,
       "2025-01": 135,
       "2025-02": 221,
       "2025-03": 284,
@@ -792,27 +798,28 @@
       "2026-08": 348,
       "2026-09": 199,
       "2026-10": 152,
-      "2026-11": 239
+      "2026-11": 245,
+      "2026-12": 17
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6152,
+    "commits": 6175,
     "by_kind": {
-      "organization": 2273,
-      "one_person": 423,
-      "personal": 1328,
-      "hidden": 1683,
+      "organization": 2277,
+      "one_person": 427,
+      "personal": 1340,
+      "hidden": 1685,
       "unknown": 0,
-      "bot": 445
+      "bot": 446
     },
-    "organization_count": 5,
-    "last_12mo_from": "2025-12",
+    "organization_count": 7,
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "squareup.com",
         "commits": 1133,
-        "commits_last_12mo": 491,
+        "commits_last_12mo": 461,
         "addresses": 37,
         "first_commit": "2024-08-24",
         "last_commit": "2026-11-26"
@@ -820,7 +827,7 @@
       {
         "organization": "block.xyz",
         "commits": 1047,
-        "commits_last_12mo": 659,
+        "commits_last_12mo": 642,
         "addresses": 10,
         "first_commit": "2025-01-26",
         "last_commit": "2026-11-19"
@@ -828,7 +835,7 @@
       {
         "organization": "redhat.com",
         "commits": 86,
-        "commits_last_12mo": 85,
+        "commits_last_12mo": 83,
         "addresses": 5,
         "first_commit": "2025-06-17",
         "last_commit": "2026-09-18"
@@ -842,12 +849,28 @@
         "last_commit": "2025-04-17"
       },
       {
+        "organization": "canonical.com",
+        "commits": 2,
+        "commits_last_12mo": 2,
+        "addresses": 2,
+        "first_commit": "2026-10-12",
+        "last_commit": "2026-12-02"
+      },
+      {
         "organization": "github.com",
         "commits": 2,
         "commits_last_12mo": 1,
         "addresses": 2,
         "first_commit": "2025-04-17",
         "last_commit": "2026-01-26"
+      },
+      {
+        "organization": "perplexity.ai",
+        "commits": 2,
+        "commits_last_12mo": 2,
+        "addresses": 2,
+        "first_commit": "2026-05-27",
+        "last_commit": "2026-12-02"
       }
     ],
     "quarters": {
@@ -892,8 +915,8 @@
         "bot": 58
       },
       "2026-Q2": {
-        "organization": 368,
-        "one_person": 52,
+        "organization": 369,
+        "one_person": 51,
         "personal": 184,
         "hidden": 153,
         "unknown": 0,
@@ -908,34 +931,34 @@
         "bot": 138
       },
       "2026-Q4": {
-        "organization": 162,
-        "one_person": 18,
-        "personal": 74,
-        "hidden": 45,
+        "organization": 165,
+        "one_person": 23,
+        "personal": 86,
+        "hidden": 47,
         "unknown": 0,
-        "bot": 92
+        "bot": 93
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 2860,
-    "authors": 435,
-    "new_authors": 382,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 2721,
+    "authors": 423,
+    "new_authors": 369,
     "half_of_commits": 9
   },
   "humans": {
-    "commits": 5707,
+    "commits": 5729,
     "commits_by_year": {
       "2024": 187,
       "2025": 2821,
-      "2026": 2699
+      "2026": 2721
     },
-    "active_days": 672
+    "active_days": 676
   },
   "timezones": {
-    "+0000": 942,
+    "+0000": 965,
     "+0100": 202,
     "+0200": 241,
     "+0300": 35,
@@ -960,7 +983,7 @@
     "-1000": 8
   },
   "source_lines": {
-    "added": 2319960,
-    "current": 1105534
+    "added": 2351805,
+    "current": 1113418
   }
 }

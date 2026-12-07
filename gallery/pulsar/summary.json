@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:57:18+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:57:31+00:00",
   "name": "Apache Pulsar",
   "report_path": "index.html",
   "first_commit": "2016-09-07 04:17:28",
-  "last_commit": "2026-11-30 04:03:09",
-  "age_days": 3736,
-  "active_days": 2982,
-  "total_commits": 15785,
+  "last_commit": "2026-12-05 13:10:14",
+  "age_days": 3742,
+  "active_days": 2986,
+  "total_commits": 15807,
   "total_authors": 787,
-  "active_authors_12mo": 147,
-  "commits_last_12mo": 1939,
-  "total_files": 6589,
-  "total_lines": 1423999,
-  "lines_added": 6442271,
-  "lines_removed": 5009471,
+  "active_authors_12mo": 144,
+  "commits_last_12mo": 1918,
+  "total_files": 6592,
+  "total_lines": 1428820,
+  "lines_added": 6447469,
+  "lines_removed": 5009848,
   "total_tags": 6,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Lari Hotari",
-      "commits": 1488
+      "commits": 1489
     },
     {
       "name": "Rajan Dhabalia",
@@ -37,31 +37,32 @@
     },
     {
       "name": "Penghui Li",
-      "commits": 488
+      "commits": 490
     }
   ],
   "author_commits": {
+    "Lari Hotari": 1489,
+    "xiaolong ran": 156,
+    "Oneby Wang": 70,
+    "\u4f55\u6668": 3,
+    "Zixuan Liu": 249,
+    "Penghui Li": 490,
+    "Radiance' \u6ce2\u6ce2": 8,
+    "\u9053\u541b- Tao Jiuming": 65,
+    "void-ptr974": 100,
+    "sinan liu": 83,
     "SeungTaek Lim": 42,
-    "\u9053\u541b- Tao Jiuming": 64,
-    "void-ptr974": 99,
     "kaminski-dev": 5,
     "Aurora Twinkle": 23,
-    "Oneby Wang": 68,
     "Shruti Mane": 1,
     "Himanshu Jha": 2,
-    "Zixuan Liu": 247,
-    "Penghui Li": 488,
     "Ryba": 1,
     "Sharang Gupta": 13,
     "Matteo Merli": 1696,
-    "Lari Hotari": 1488,
     "Nimesh Sharma": 1,
-    "Radiance' \u6ce2\u6ce2": 7,
     "Tim": 3,
-    "sinan liu": 81,
     "\u9f99\u9a91\u58ebk": 1,
     "zhenJiangWang": 8,
-    "\u4f55\u6668": 2,
     "Jaswanth Malasani": 1,
     "Faris Basha TM": 1,
     "jiangpengcheng": 43,
@@ -164,7 +165,6 @@
     "Praveen Kumar": 4,
     "Darin Spivey": 1,
     "Hideaki Oguni": 4,
-    "xiaolong ran": 153,
     "Vishal Kumar Singh": 2,
     "Alexandre Boyer": 1,
     "Xiangying Meng": 142,
@@ -840,18 +840,17 @@
     "2023": 1165,
     "2024": 931,
     "2025": 719,
-    "2026": 1896
+    "2026": 1918
   },
   "ai_assisted": {
-    "commits": 45,
+    "commits": 46,
     "authored": 0,
     "assistants": {
-      "Claude": 36,
+      "Claude": 37,
       "GitHub Copilot": 8,
       "Cursor": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 2,
       "2025-03": 0,
@@ -874,10 +873,10 @@
       "2026-08": 3,
       "2026-09": 3,
       "2026-10": 5,
-      "2026-11": 11
+      "2026-11": 11,
+      "2026-12": 1
     },
     "commits_by_month": {
-      "2024-12": 50,
       "2025-01": 57,
       "2025-02": 65,
       "2025-03": 58,
@@ -900,35 +899,36 @@
       "2026-08": 82,
       "2026-09": 256,
       "2026-10": 413,
-      "2026-11": 431
+      "2026-11": 434,
+      "2026-12": 19
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 15785,
+    "commits": 15807,
     "by_kind": {
-      "organization": 5949,
+      "organization": 5955,
       "one_person": 255,
-      "personal": 5758,
-      "hidden": 3768,
+      "personal": 5765,
+      "hidden": 3771,
       "unknown": 0,
-      "bot": 55
+      "bot": 61
     },
     "organization_count": 9,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 4660,
-        "commits_last_12mo": 685,
+        "commits": 4666,
+        "commits_last_12mo": 689,
         "addresses": 33,
         "first_commit": "2016-09-22",
-        "last_commit": "2026-11-30"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "streamnative.io",
         "commits": 688,
-        "commits_last_12mo": 54,
+        "commits_last_12mo": 49,
         "addresses": 24,
         "first_commit": "2020-02-10",
         "last_commit": "2026-11-19"
@@ -1048,25 +1048,25 @@
         "bot": 4
       },
       "2026-Q4": {
-        "organization": 363,
+        "organization": 369,
         "one_person": 19,
-        "personal": 256,
-        "hidden": 179,
+        "personal": 263,
+        "hidden": 182,
         "unknown": 0,
-        "bot": 27
+        "bot": 33
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1900,
-    "authors": 147,
-    "new_authors": 71,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1874,
+    "authors": 144,
+    "new_authors": 70,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 15730,
+    "commits": 15746,
     "commits_by_year": {
       "2016": 118,
       "2017": 636,
@@ -1078,21 +1078,21 @@
       "2023": 1163,
       "2024": 924,
       "2025": 712,
-      "2026": 1858
+      "2026": 1874
     },
-    "active_days": 2980
+    "active_days": 2984
   },
   "timezones": {
     "+0000": 78,
     "+0100": 432,
-    "+0200": 1144,
+    "+0200": 1148,
     "+0300": 1001,
     "+0400": 2,
     "+0430": 1,
     "+0530": 121,
     "+0600": 1,
     "+0700": 2,
-    "+0800": 7204,
+    "+0800": 7217,
     "+0900": 473,
     "+1000": 6,
     "-0300": 45,
@@ -1100,10 +1100,10 @@
     "-0500": 269,
     "-0600": 215,
     "-0700": 3091,
-    "-0800": 1591
+    "-0800": 1596
   },
   "source_lines": {
-    "added": 6413366,
-    "current": 1423999
+    "added": 6418564,
+    "current": 1428820
   }
 }

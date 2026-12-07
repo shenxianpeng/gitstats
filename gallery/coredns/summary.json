@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:55:21+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:55:22+00:00",
   "name": "CoreDNS",
   "report_path": "index.html",
   "first_commit": "2016-03-18 20:57:35",
-  "last_commit": "2026-11-27 04:14:43",
-  "age_days": 3906,
-  "active_days": 1698,
-  "total_commits": 5272,
-  "total_authors": 529,
-  "active_authors_12mo": 99,
-  "commits_last_12mo": 788,
-  "total_files": 1081,
-  "total_lines": 151561,
-  "lines_added": 15107521,
-  "lines_removed": 14954739,
+  "last_commit": "2026-12-07 05:30:31",
+  "age_days": 3916,
+  "active_days": 1703,
+  "total_commits": 5294,
+  "total_authors": 532,
+  "active_authors_12mo": 101,
+  "commits_last_12mo": 756,
+  "total_files": 1086,
+  "total_lines": 154243,
+  "lines_added": 15110397,
+  "lines_removed": 14954940,
   "total_tags": 85,
   "era": "peak",
   "top_authors": [
@@ -41,6 +41,14 @@
     }
   ],
   "author_commits": {
+    "Ilya Kulakov": 15,
+    "Md. Amdadul Bari Imad": 2,
+    "Simon Vasconcelos Lee": 1,
+    "Mich\u00e9e lengronne": 2,
+    "Aradhya Jain": 7,
+    "yash": 3,
+    "ump45nose": 18,
+    "Perfloop Agent": 5,
     "Ben Kochie": 34,
     "Josu\u00e9 Barros": 1,
     "\u5c0f\u54e5\u4e0d\u592a\u900d\u9065": 1,
@@ -50,8 +58,6 @@
     "Rob Weir": 2,
     "Adham Kiwan": 1,
     "houyuwushang": 43,
-    "Aradhya Jain": 6,
-    "Perfloop Agent": 4,
     "Arpit Jain": 1,
     "Louis Opter": 1,
     "Dene Farrell": 1,
@@ -61,10 +67,8 @@
     "Mishal": 1,
     "Mart\u00edn G\u00f3mez": 1,
     "Ville Vesilehto": 160,
-    "ump45nose": 16,
     "mrchatam": 1,
     "Qingyuan Wang": 1,
-    "Ilya Kulakov": 14,
     "baltasarblanco": 9,
     "Pujitha Paladugu": 3,
     "Ahmad Mehrabi": 1,
@@ -81,7 +85,6 @@
     "Paco Cartones": 4,
     "sam lockart": 1,
     "Zhao Jianing": 3,
-    "Mich\u00e9e lengronne": 1,
     "Manuel R\u00fcger": 14,
     "Andri Yngvason": 1,
     "Sueun Cho": 2,
@@ -582,7 +585,7 @@
     "2023": 299,
     "2024": 234,
     "2025": 493,
-    "2026": 734
+    "2026": 756
   },
   "ai_assisted": {
     "commits": 12,
@@ -593,7 +596,6 @@
       "OpenCode": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -616,10 +618,10 @@
       "2026-08": 2,
       "2026-09": 0,
       "2026-10": 1,
-      "2026-11": 4
+      "2026-11": 4,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 1,
       "2025-01": 1,
       "2025-02": 24,
       "2025-03": 34,
@@ -642,22 +644,23 @@
       "2026-08": 81,
       "2026-09": 82,
       "2026-10": 75,
-      "2026-11": 57
+      "2026-11": 57,
+      "2026-12": 22
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5272,
+    "commits": 5294,
     "by_kind": {
       "organization": 594,
-      "one_person": 1704,
-      "personal": 762,
-      "hidden": 361,
+      "one_person": 1706,
+      "personal": 770,
+      "hidden": 363,
       "unknown": 0,
-      "bot": 1851
+      "bot": 1861
     },
     "organization_count": 12,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "infoblox.com",
@@ -815,24 +818,24 @@
       },
       "2026-Q4": {
         "organization": 5,
-        "one_person": 17,
-        "personal": 23,
-        "hidden": 37,
+        "one_person": 19,
+        "personal": 31,
+        "hidden": 39,
         "unknown": 0,
-        "bot": 50
+        "bot": 60
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 415,
-    "authors": 99,
-    "new_authors": 84,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 406,
+    "authors": 97,
+    "new_authors": 83,
     "half_of_commits": 4
   },
   "humans": {
-    "commits": 3421,
+    "commits": 3433,
     "commits_by_year": {
       "2016": 480,
       "2017": 509,
@@ -844,23 +847,23 @@
       "2023": 91,
       "2024": 68,
       "2025": 184,
-      "2026": 394
+      "2026": 406
     },
-    "active_days": 1479
+    "active_days": 1484
   },
   "timezones": {
     "+0000": 748,
-    "+0100": 880,
+    "+0100": 882,
     "+0200": 522,
-    "+0300": 300,
+    "+0300": 301,
     "+0330": 7,
     "+0400": 16,
     "+0430": 3,
     "+0500": 3,
-    "+0530": 53,
-    "+0600": 1,
+    "+0530": 57,
+    "+0600": 3,
     "+0700": 20,
-    "+0800": 293,
+    "+0800": 295,
     "+0900": 24,
     "+0930": 1,
     "+1000": 5,
@@ -873,10 +876,10 @@
     "-0500": 289,
     "-0600": 29,
     "-0700": 1098,
-    "-0800": 431
+    "-0800": 442
   },
   "source_lines": {
-    "added": 261225,
-    "current": 151561
+    "added": 264063,
+    "current": 154243
   }
 }

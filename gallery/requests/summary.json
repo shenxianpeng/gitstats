@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:51:04+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:51:03+00:00",
   "name": "Requests",
   "report_path": "index.html",
   "first_commit": "2011-02-13 18:41:18",
-  "last_commit": "2026-10-26 17:14:41",
-  "age_days": 5734,
-  "active_days": 1696,
-  "total_commits": 6496,
+  "last_commit": "2026-12-03 22:56:05",
+  "age_days": 5773,
+  "active_days": 1697,
+  "total_commits": 6497,
   "total_authors": 769,
   "active_authors_12mo": 22,
-  "commits_last_12mo": 116,
+  "commits_last_12mo": 117,
   "total_files": 130,
   "total_lines": 19130,
-  "lines_added": 149350,
-  "lines_removed": 121164,
+  "lines_added": 149357,
+  "lines_removed": 121171,
   "total_tags": 159,
   "era": "steady",
   "top_authors": [
@@ -827,7 +827,7 @@
     "2023": 109,
     "2024": 82,
     "2025": 53,
-    "2026": 116
+    "2026": 117
   },
   "ai_assisted": {
     "commits": 1,
@@ -836,7 +836,6 @@
       "Claude": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -859,10 +858,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 1,
       "2025-01": 2,
       "2025-02": 14,
       "2025-03": 4,
@@ -885,22 +884,23 @@
       "2026-08": 5,
       "2026-09": 2,
       "2026-10": 1,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 1
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6496,
+    "commits": 6497,
     "by_kind": {
       "organization": 61,
       "one_person": 3907,
       "personal": 2234,
       "hidden": 212,
       "unknown": 16,
-      "bot": 66
+      "bot": 67
     },
     "organization_count": 14,
-    "last_12mo_from": "2025-11",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "rackspace.com",
@@ -1078,13 +1078,13 @@
         "personal": 0,
         "hidden": 0,
         "unknown": 0,
-        "bot": 1
+        "bot": 2
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-11",
-    "to": "2026-10",
+    "from": "2026-01",
+    "to": "2026-12",
     "commits": 81,
     "authors": 22,
     "new_authors": 18,
@@ -1135,12 +1135,12 @@
     "-0400": 1794,
     "-0500": 1352,
     "-0600": 317,
-    "-0700": 812,
+    "-0700": 813,
     "-0800": 483,
     "-1000": 1
   },
   "source_lines": {
-    "added": 134371,
+    "added": 134378,
     "current": 19130
   }
 }

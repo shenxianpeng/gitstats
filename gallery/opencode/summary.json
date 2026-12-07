@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:52:53+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:52:43+00:00",
   "name": "OpenCode",
   "report_path": "index.html",
   "first_commit": "2025-03-21 17:20:28",
-  "last_commit": "2026-11-30 06:52:02",
-  "age_days": 619,
-  "active_days": 606,
-  "total_commits": 23637,
-  "total_authors": 1059,
-  "active_authors_12mo": 790,
-  "commits_last_12mo": 18983,
-  "total_files": 15692,
-  "total_lines": 2804059,
-  "lines_added": 6342344,
-  "lines_removed": 3457328,
-  "total_tags": 925,
+  "last_commit": "2026-12-07 05:54:25",
+  "age_days": 626,
+  "active_days": 613,
+  "total_commits": 24151,
+  "total_authors": 1066,
+  "active_authors_12mo": 782,
+  "commits_last_12mo": 17622,
+  "total_files": 15985,
+  "total_lines": 2900796,
+  "lines_added": 6520872,
+  "lines_removed": 3535567,
+  "total_tags": 926,
   "era": "steady",
   "top_authors": [
     {
       "name": "Aiden Cline",
-      "commits": 2970
+      "commits": 3157
     },
     {
       "name": "Kit Langton",
-      "commits": 2548
+      "commits": 2576
     },
     {
       "name": "Dax Raad",
@@ -33,41 +33,49 @@
     },
     {
       "name": "Adam",
-      "commits": 2213
+      "commits": 2216
     },
     {
       "name": "Luke Parker",
-      "commits": 1054
+      "commits": 1058
     }
   ],
   "author_commits": {
-    "Adam Hearn": 19,
-    "Dax": 558,
-    "Aiden Cline": 2970,
-    "Kit Langton": 2548,
-    "Luke Parker": 1054,
-    "victor": 145,
+    "Aiden Cline": 3157,
+    "Kit Langton": 2576,
+    "Simon Klee": 215,
+    "victor": 152,
+    "Walter": 14,
+    "Luke Parker": 1058,
+    "Gianmarco": 15,
+    "James Long": 577,
+    "Filip Hejmowski": 229,
+    "hyungraekim-bagelcode": 1,
+    "Narendran": 1,
+    "Adam": 2216,
+    "Sebastian": 154,
+    "usrnk1": 299,
+    "PABLO": 1,
+    "Dax": 561,
+    "Dan Smolsky": 98,
+    "David Hill": 669,
+    "Jack": 153,
+    "Aarav Sareen": 163,
+    "J\u00e9r\u00f4me Benoit": 36,
+    "OpeOginni": 94,
+    "Richard Fairthorne": 1,
+    "Adam Hearn": 25,
+    "nv-nedelman-1": 1,
+    "Adem Ghalleb": 1,
+    "Brendan Allan": 552,
+    "Ludvig Rask": 8,
     "Ryan Vogel": 49,
-    "Jack": 148,
-    "Simon Klee": 158,
     "Frank": 931,
-    "Dan Smolsky": 93,
-    "David Hill": 664,
-    "usrnk1": 278,
     "Jorge Eduardo Rojas": 1,
-    "Filip Hejmowski": 211,
-    "James Long": 509,
-    "Aarav Sareen": 148,
-    "Ludvig Rask": 7,
-    "Sebastian": 149,
     "Ryan Yip": 1,
-    "Adam": 2213,
     "Junying Shao": 1,
-    "OpeOginni": 93,
     "Jensen": 4,
     "Chirag Singhal": 1,
-    "Brendan Allan": 551,
-    "Walter": 13,
     "Lev Smolsky": 1,
     "Dax Raad": 2537,
     "Guy Hartstein": 1,
@@ -121,7 +129,6 @@
     "Lane Wagner": 1,
     "Finn763": 1,
     "Andrei Vince": 1,
-    "J\u00e9r\u00f4me Benoit": 35,
     "F\u00e1bio D. Batista": 1,
     "thdxr": 4,
     "Divanshu": 1,
@@ -1103,7 +1110,7 @@
   },
   "commits_by_year": {
     "2025": 6529,
-    "2026": 17108
+    "2026": 17622
   },
   "ai_assisted": {
     "commits": 141,
@@ -1116,7 +1123,6 @@
       "Jules": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -1139,10 +1145,10 @@
       "2026-08": 4,
       "2026-09": 3,
       "2026-10": 3,
-      "2026-11": 5
+      "2026-11": 5,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 8,
@@ -1165,43 +1171,44 @@
       "2026-08": 1996,
       "2026-09": 1504,
       "2026-10": 2007,
-      "2026-11": 1808
+      "2026-11": 1852,
+      "2026-12": 470
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 23637,
+    "commits": 24151,
     "by_kind": {
-      "organization": 1732,
-      "one_person": 3845,
-      "personal": 6491,
-      "hidden": 7734,
+      "organization": 1737,
+      "one_person": 3908,
+      "personal": 6618,
+      "hidden": 8002,
       "unknown": 1,
-      "bot": 3834
+      "bot": 3885
     },
     "organization_count": 4,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "sst.dev",
         "commits": 1048,
-        "commits_last_12mo": 402,
+        "commits_last_12mo": 268,
         "addresses": 2,
         "first_commit": "2025-05-23",
         "last_commit": "2026-10-23"
       },
       {
         "organization": "anoma.ly",
-        "commits": 670,
+        "commits": 675,
         "commits_last_12mo": 670,
         "addresses": 3,
         "first_commit": "2025-12-29",
-        "last_commit": "2026-11-28"
+        "last_commit": "2026-12-03"
       },
       {
         "organization": "cloudflare.com",
         "commits": 11,
-        "commits_last_12mo": 11,
+        "commits_last_12mo": 10,
         "addresses": 5,
         "first_commit": "2025-12-09",
         "last_commit": "2026-09-28"
@@ -1209,7 +1216,7 @@
       {
         "organization": "sentry.io",
         "commits": 3,
-        "commits_last_12mo": 3,
+        "commits_last_12mo": 2,
         "addresses": 2,
         "first_commit": "2025-12-22",
         "last_commit": "2026-04-02"
@@ -1273,59 +1280,59 @@
         "bot": 1116
       },
       "2026-Q4": {
-        "organization": 75,
-        "one_person": 287,
-        "personal": 883,
-        "hidden": 2131,
+        "organization": 80,
+        "one_person": 350,
+        "personal": 1010,
+        "hidden": 2399,
         "unknown": 0,
-        "bot": 439
+        "bot": 490
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 16148,
-    "authors": 790,
-    "new_authors": 722,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 14754,
+    "authors": 666,
+    "new_authors": 586,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 19803,
+    "commits": 20266,
     "commits_by_year": {
       "2025": 5787,
-      "2026": 14016
+      "2026": 14479
     },
-    "active_days": 605
+    "active_days": 612
   },
   "timezones": {
-    "+0000": 4224,
-    "+0100": 896,
+    "+0000": 4235,
+    "+0100": 1045,
     "+0200": 1042,
     "+0300": 77,
     "+0330": 2,
-    "+0400": 7,
+    "+0400": 8,
     "+0500": 3,
-    "+0530": 801,
+    "+0530": 817,
     "+0600": 4,
     "+0700": 46,
-    "+0800": 1081,
-    "+0900": 74,
-    "+1000": 851,
+    "+0800": 1094,
+    "+0900": 75,
+    "+1000": 853,
     "+1030": 2,
     "+1100": 24,
     "+1200": 1,
     "+1300": 2,
     "-0300": 89,
     "-0400": 5836,
-    "-0500": 4675,
-    "-0600": 2997,
+    "-0500": 4754,
+    "-0600": 3200,
     "-0700": 583,
-    "-0800": 316,
+    "-0800": 355,
     "-1000": 4
   },
   "source_lines": {
-    "added": 6644602,
-    "current": 2804059
+    "added": 6817867,
+    "current": 2900796
   }
 }

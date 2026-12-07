@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:51:28+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:51:20+00:00",
   "name": "Pydantic",
   "report_path": "index.html",
   "first_commit": "2017-05-03 21:23:41",
-  "last_commit": "2026-11-29 16:10:41",
-  "age_days": 3497,
-  "active_days": 1443,
-  "total_commits": 5990,
+  "last_commit": "2026-12-03 15:30:20",
+  "age_days": 3501,
+  "active_days": 1446,
+  "total_commits": 5997,
   "total_authors": 824,
-  "active_authors_12mo": 140,
-  "commits_last_12mo": 678,
-  "total_files": 3590,
-  "total_lines": 318932,
-  "lines_added": 546940,
-  "lines_removed": 220755,
+  "active_authors_12mo": 139,
+  "commits_last_12mo": 670,
+  "total_files": 3591,
+  "total_lines": 318958,
+  "lines_added": 547467,
+  "lines_removed": 221023,
   "total_tags": 143,
   "era": "steady",
   "top_authors": [
@@ -37,10 +37,11 @@
     },
     {
       "name": "David Hewitt",
-      "commits": 322
+      "commits": 323
     }
   ],
   "author_commits": {
+    "David Hewitt": 323,
     "Chaudhary_Harsh": 2,
     "Victorien": 813,
     "Terminal Chai": 1,
@@ -69,7 +70,6 @@
     "Owen Taylor": 1,
     "Bill Easton": 7,
     "adarrevah": 2,
-    "David Hewitt": 322,
     "Wentao Tong": 1,
     "Chirag Patankar": 1,
     "Sofia Bergstr\u00f6m": 1,
@@ -876,7 +876,7 @@
     "2023": 1775,
     "2024": 1029,
     "2025": 644,
-    "2026": 663
+    "2026": 670
   },
   "ai_assisted": {
     "commits": 4,
@@ -886,7 +886,6 @@
       "GitHub Copilot": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -909,10 +908,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 80,
       "2025-01": 62,
       "2025-02": 80,
       "2025-03": 51,
@@ -935,30 +934,31 @@
       "2026-08": 82,
       "2026-09": 64,
       "2026-10": 114,
-      "2026-11": 103
+      "2026-11": 103,
+      "2026-12": 7
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5990,
+    "commits": 5997,
     "by_kind": {
-      "organization": 263,
+      "organization": 264,
       "one_person": 1401,
       "personal": 1198,
       "hidden": 2509,
       "unknown": 0,
-      "bot": 619
+      "bot": 625
     },
     "organization_count": 2,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "pydantic.dev",
-        "commits": 261,
-        "commits_last_12mo": 36,
+        "commits": 262,
+        "commits_last_12mo": 32,
         "addresses": 5,
         "first_commit": "2023-05-17",
-        "last_commit": "2026-10-29"
+        "last_commit": "2026-12-03"
       },
       {
         "organization": "berkeley.edu",
@@ -1027,25 +1027,25 @@
         "bot": 29
       },
       "2026-Q4": {
-        "organization": 4,
+        "organization": 5,
         "one_person": 5,
         "personal": 37,
         "hidden": 147,
         "unknown": 0,
-        "bot": 24
+        "bot": 30
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 568,
-    "authors": 140,
-    "new_authors": 127,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 557,
+    "authors": 135,
+    "new_authors": 122,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 5371,
+    "commits": 5372,
     "commits_by_year": {
       "2017": 116,
       "2018": 131,
@@ -1056,13 +1056,13 @@
       "2023": 1663,
       "2024": 927,
       "2025": 577,
-      "2026": 556
+      "2026": 557
     },
-    "active_days": 1387
+    "active_days": 1388
   },
   "timezones": {
-    "+0000": 733,
-    "+0100": 1790,
+    "+0000": 735,
+    "+0100": 1795,
     "+0200": 1283,
     "+0300": 162,
     "+0330": 111,
@@ -1088,7 +1088,7 @@
     "-0800": 40
   },
   "source_lines": {
-    "added": 588966,
-    "current": 318932
+    "added": 589260,
+    "current": 318958
   }
 }

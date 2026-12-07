@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:59:12+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:59:29+00:00",
   "name": "Apache ShardingSphere",
   "report_path": "index.html",
   "first_commit": "2016-01-18 12:49:26",
-  "last_commit": "2026-11-30 04:27:47",
-  "age_days": 3969,
-  "active_days": 3457,
-  "total_commits": 50205,
-  "total_authors": 745,
-  "active_authors_12mo": 71,
-  "commits_last_12mo": 2799,
-  "total_files": 17475,
-  "total_lines": 1502450,
-  "lines_added": 4849526,
-  "lines_removed": 3346334,
+  "last_commit": "2026-12-06 03:16:49",
+  "age_days": 3975,
+  "active_days": 3462,
+  "total_commits": 50224,
+  "total_authors": 747,
+  "active_authors_12mo": 69,
+  "commits_last_12mo": 2512,
+  "total_files": 17490,
+  "total_lines": 1507221,
+  "lines_added": 4854838,
+  "lines_removed": 3346875,
   "total_tags": 37,
   "era": "steady",
   "top_authors": [
     {
       "name": "Liang Zhang",
-      "commits": 18945
+      "commits": 18955
     },
     {
       "name": "Juan Pan(Trista)",
@@ -37,20 +37,23 @@
     },
     {
       "name": "Zhengqiang Duan",
-      "commits": 1580
+      "commits": 1583
     }
   ],
   "author_commits": {
-    "Liang Zhang": 18945,
+    "Liang Zhang": 18955,
+    "Rishi Kant Rana": 6,
+    "Forry-xrm": 4,
+    "Drifter": 1,
+    "Zhengqiang Duan": 1583,
+    "dev_Hakaze": 1,
+    "Divyansh Yadav": 6,
     "Maxim Igoshin": 50,
     "\u7535\u5927\u8001baby": 1,
-    "Forry-xrm": 3,
-    "Divyansh Yadav": 5,
     "hys": 1,
     "Ayush Kulshreshtha": 1,
     "Sharang Gupta": 1,
     "Gimin Kim": 7,
-    "Zhengqiang Duan": 1580,
     "Hongsheng Zhong": 740,
     "ZhangCheng": 548,
     "Eunbin Son": 59,
@@ -61,7 +64,6 @@
     "jingouzhui": 1,
     "Claire": 73,
     "LiuYC3213687107": 1,
-    "rishi-rana": 4,
     "Rain.": 1,
     "Zhang Muyuan": 1,
     "Cong Hu": 294,
@@ -798,19 +800,18 @@
     "2023": 4028,
     "2024": 3620,
     "2025": 2956,
-    "2026": 2493
+    "2026": 2512
   },
   "ai_assisted": {
-    "commits": 63,
+    "commits": 65,
     "authored": 0,
     "assistants": {
-      "Claude": 61,
+      "Claude": 63,
       "ChatGPT": 1,
       "Codex": 1,
       "GitHub Copilot": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -833,10 +834,10 @@
       "2026-08": 0,
       "2026-09": 1,
       "2026-10": 4,
-      "2026-11": 1
+      "2026-11": 1,
+      "2026-12": 2
     },
     "commits_by_month": {
-      "2024-12": 299,
       "2025-01": 271,
       "2025-02": 250,
       "2025-03": 261,
@@ -859,30 +860,31 @@
       "2026-08": 339,
       "2026-09": 298,
       "2026-10": 295,
-      "2026-11": 102
+      "2026-11": 103,
+      "2026-12": 18
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 50205,
+    "commits": 50224,
     "by_kind": {
-      "organization": 15919,
+      "organization": 15932,
       "one_person": 527,
-      "personal": 30571,
-      "hidden": 3096,
+      "personal": 30575,
+      "hidden": 3098,
       "unknown": 71,
       "bot": 21
     },
     "organization_count": 6,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 15454,
-        "commits_last_12mo": 2127,
+        "commits": 15467,
+        "commits_last_12mo": 1876,
         "addresses": 21,
         "first_commit": "2018-03-02",
-        "last_commit": "2026-11-30"
+        "last_commit": "2026-12-06"
       },
       {
         "organization": "huobi.com",
@@ -983,25 +985,25 @@
         "bot": 4
       },
       "2026-Q4": {
-        "organization": 312,
+        "organization": 325,
         "one_person": 1,
-        "personal": 22,
-        "hidden": 62,
+        "personal": 26,
+        "hidden": 64,
         "unknown": 0,
         "bot": 0
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 2793,
-    "authors": 69,
-    "new_authors": 50,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 2506,
+    "authors": 66,
+    "new_authors": 49,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 50184,
+    "commits": 50203,
     "commits_by_year": {
       "2016": 399,
       "2017": 2025,
@@ -1013,9 +1015,9 @@
       "2023": 4025,
       "2024": 3617,
       "2025": 2953,
-      "2026": 2487
+      "2026": 2506
     },
-    "active_days": 3457
+    "active_days": 3462
   },
   "timezones": {
     "+0000": 15,
@@ -1023,10 +1025,10 @@
     "+0200": 65,
     "+0300": 77,
     "+0400": 2,
-    "+0530": 485,
+    "+0530": 486,
     "+0600": 1,
-    "+0700": 49,
-    "+0800": 48865,
+    "+0700": 50,
+    "+0800": 48880,
     "+0900": 108,
     "+1000": 8,
     "+1100": 7,
@@ -1037,10 +1039,10 @@
     "-0500": 163,
     "-0600": 35,
     "-0700": 42,
-    "-0800": 10
+    "-0800": 12
   },
   "source_lines": {
-    "added": 6515284,
-    "current": 1502450
+    "added": 6520596,
+    "current": 1507221
   }
 }

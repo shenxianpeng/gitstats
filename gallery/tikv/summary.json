@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:56:15+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:56:17+00:00",
   "name": "TiKV",
   "report_path": "index.html",
   "first_commit": "2016-01-07 05:02:04",
-  "last_commit": "2026-11-24 07:39:46",
-  "age_days": 3975,
-  "active_days": 2614,
-  "total_commits": 8560,
+  "last_commit": "2026-12-07 06:11:16",
+  "age_days": 3988,
+  "active_days": 2617,
+  "total_commits": 8563,
   "total_authors": 477,
   "active_authors_12mo": 68,
-  "commits_last_12mo": 229,
+  "commits_last_12mo": 212,
   "total_files": 1557,
-  "total_lines": 847422,
-  "lines_added": 1611199,
-  "lines_removed": 753539,
+  "total_lines": 849403,
+  "lines_added": 1613435,
+  "lines_removed": 753794,
   "total_tags": 47,
   "era": "quiet",
   "top_authors": [
@@ -41,8 +41,9 @@
     }
   ],
   "author_commits": {
+    "lucasliang": 127,
+    "Artem Danilov": 6,
     "ris": 8,
-    "lucasliang": 125,
     "hujiatao": 8,
     "Ti Chi Robot": 22,
     "mittalrishabh": 15,
@@ -87,7 +88,6 @@
     "Yishuai Li": 1,
     "Debin": 4,
     "Zier": 1,
-    "Artem Danilov": 5,
     "Songqing Zhang": 3,
     "wuhuizuo": 8,
     "xhe": 1,
@@ -530,7 +530,7 @@
     "2023": 642,
     "2024": 509,
     "2025": 253,
-    "2026": 209
+    "2026": 212
   },
   "ai_assisted": {
     "commits": 4,
@@ -540,7 +540,6 @@
       "Claude": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -563,10 +562,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 32,
       "2025-01": 27,
       "2025-02": 28,
       "2025-03": 24,
@@ -589,27 +588,28 @@
       "2026-08": 35,
       "2026-09": 12,
       "2026-10": 19,
-      "2026-11": 15
+      "2026-11": 15,
+      "2026-12": 3
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8560,
+    "commits": 8563,
     "by_kind": {
       "organization": 1004,
-      "one_person": 743,
-      "personal": 5350,
+      "one_person": 744,
+      "personal": 5352,
       "hidden": 1410,
       "unknown": 4,
       "bot": 49
     },
     "organization_count": 4,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "pingcap.com",
         "commits": 945,
-        "commits_last_12mo": 15,
+        "commits_last_12mo": 14,
         "addresses": 38,
         "first_commit": "2016-05-24",
         "last_commit": "2026-11-06"
@@ -698,8 +698,8 @@
       },
       "2026-Q4": {
         "organization": 1,
-        "one_person": 1,
-        "personal": 28,
+        "one_person": 2,
+        "personal": 30,
         "hidden": 3,
         "unknown": 0,
         "bot": 1
@@ -707,15 +707,15 @@
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 229,
-    "authors": 68,
-    "new_authors": 31,
-    "half_of_commits": 11
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 212,
+    "authors": 67,
+    "new_authors": 29,
+    "half_of_commits": 10
   },
   "humans": {
-    "commits": 8511,
+    "commits": 8514,
     "commits_by_year": {
       "2016": 1887,
       "2017": 703,
@@ -727,9 +727,9 @@
       "2023": 642,
       "2024": 501,
       "2025": 247,
-      "2026": 201
+      "2026": 204
     },
-    "active_days": 2605
+    "active_days": 2608
   },
   "timezones": {
     "+0000": 9,
@@ -738,7 +738,7 @@
     "+0300": 5,
     "+0530": 27,
     "+0700": 4,
-    "+0800": 7693,
+    "+0800": 7695,
     "+0900": 26,
     "+1000": 1,
     "+1200": 27,
@@ -748,10 +748,10 @@
     "-0500": 173,
     "-0600": 58,
     "-0700": 295,
-    "-0800": 105
+    "-0800": 106
   },
   "source_lines": {
-    "added": 1594681,
-    "current": 847422
+    "added": 1596915,
+    "current": 849403
   }
 }

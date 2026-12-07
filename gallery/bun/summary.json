@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:02:43+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:03:15+00:00",
   "name": "Bun",
   "report_path": "index.html",
   "first_commit": "2021-04-17 22:21:31",
-  "last_commit": "2026-11-30 06:50:06",
-  "age_days": 2053,
-  "active_days": 1914,
-  "total_commits": 18899,
+  "last_commit": "2026-12-07 02:32:57",
+  "age_days": 2060,
+  "active_days": 1921,
+  "total_commits": 19039,
   "total_authors": 899,
-  "active_authors_12mo": 73,
-  "commits_last_12mo": 4733,
-  "total_files": 101005,
-  "total_lines": 7830090,
-  "lines_added": 17318878,
-  "lines_removed": 8847009,
+  "active_authors_12mo": 67,
+  "commits_last_12mo": 4749,
+  "total_files": 103023,
+  "total_lines": 8022792,
+  "lines_added": 17692032,
+  "lines_removed": 9025829,
   "total_tags": 262,
   "era": "peak",
   "top_authors": [
     {
       "name": "Jarred Sumner",
-      "commits": 8724
+      "commits": 8736
     },
     {
       "name": "robobun",
-      "commits": 3098
+      "commits": 3101
     },
     {
       "name": "Dylan Conway",
-      "commits": 1488
+      "commits": 1569
     },
     {
       "name": "Meghan Denny",
@@ -37,19 +37,19 @@
     },
     {
       "name": "Ciro Spaciari",
-      "commits": 529
+      "commits": 530
     }
   ],
   "author_commits": {
-    "SUZUKI Sosuke": 94,
-    "Dylan Conway": 1488,
-    "Alistair Smith": 393,
-    "Jarred Sumner": 8724,
-    "robobun": 3098,
+    "SUZUKI Sosuke": 107,
+    "Dylan Conway": 1569,
+    "robobun": 3101,
+    "Jarred Sumner": 8736,
+    "Alistair Smith": 423,
+    "Ciro Spaciari": 530,
     "Ankur Datta": 1,
     "ig-ant": 3,
     "Samuel Attard": 4,
-    "Ciro Spaciari": 529,
     "Andrew Jefferson": 2,
     "Peter Steinberger": 3,
     "Jo\u00e3o Vitor": 1,
@@ -947,19 +947,18 @@
     "2023": 3560,
     "2024": 2944,
     "2025": 2983,
-    "2026": 4609
+    "2026": 4749
   },
   "ai_assisted": {
-    "commits": 930,
+    "commits": 1029,
     "authored": 0,
     "assistants": {
-      "Claude": 912,
+      "Claude": 1011,
       "CodeRabbit": 15,
       "Cursor": 6,
       "Devin": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -982,10 +981,10 @@
       "2026-08": 0,
       "2026-09": 2,
       "2026-10": 47,
-      "2026-11": 167
+      "2026-11": 168,
+      "2026-12": 98
     },
     "commits_by_month": {
-      "2024-12": 204,
       "2025-01": 338,
       "2025-02": 233,
       "2025-03": 297,
@@ -1008,22 +1007,23 @@
       "2026-08": 1043,
       "2026-09": 560,
       "2026-10": 296,
-      "2026-11": 286
+      "2026-11": 295,
+      "2026-12": 131
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 18899,
+    "commits": 19039,
     "by_kind": {
-      "organization": 884,
-      "one_person": 10685,
-      "personal": 2840,
-      "hidden": 4436,
+      "organization": 897,
+      "one_person": 10708,
+      "personal": 2922,
+      "hidden": 4458,
       "unknown": 4,
       "bot": 50
     },
     "organization_count": 3,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "bun.sh",
@@ -1035,11 +1035,11 @@
       },
       {
         "organization": "bun.com",
-        "commits": 196,
-        "commits_last_12mo": 84,
+        "commits": 209,
+        "commits_last_12mo": 90,
         "addresses": 3,
         "first_commit": "2025-09-04",
-        "last_commit": "2026-11-30"
+        "last_commit": "2026-12-07"
       },
       {
         "organization": "anthropic.com",
@@ -1108,34 +1108,34 @@
         "bot": 5
       },
       "2026-Q4": {
-        "organization": 14,
-        "one_person": 246,
-        "personal": 321,
-        "hidden": 1,
+        "organization": 27,
+        "one_person": 269,
+        "personal": 403,
+        "hidden": 23,
         "unknown": 0,
         "bot": 0
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 4719,
-    "authors": 73,
-    "new_authors": 53,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 4737,
+    "authors": 57,
+    "new_authors": 39,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 18849,
+    "commits": 18989,
     "commits_by_year": {
       "2021": 1465,
       "2022": 3338,
       "2023": 3560,
       "2024": 2932,
       "2025": 2957,
-      "2026": 4597
+      "2026": 4737
     },
-    "active_days": 1913
+    "active_days": 1920
   },
   "timezones": {
     "+0000": 180,
@@ -1151,7 +1151,7 @@
     "+0600": 6,
     "+0700": 48,
     "+0800": 223,
-    "+0900": 170,
+    "+0900": 183,
     "+1000": 56,
     "+1030": 1,
     "+1100": 69,
@@ -1162,11 +1162,11 @@
     "-0500": 157,
     "-0600": 91,
     "-0700": 11575,
-    "-0800": 4930,
+    "-0800": 5057,
     "-1000": 1
   },
   "source_lines": {
-    "added": 16373307,
-    "current": 7830090
+    "added": 16743977,
+    "current": 8022792
   }
 }

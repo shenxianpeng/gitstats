@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:52:37+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:52:28+00:00",
   "name": "Cline",
   "report_path": "index.html",
   "first_commit": "2024-07-06 00:51:41",
-  "last_commit": "2026-11-28 14:50:08",
-  "age_days": 876,
-  "active_days": 767,
-  "total_commits": 7797,
+  "last_commit": "2026-12-01 18:19:36",
+  "age_days": 879,
+  "active_days": 768,
+  "total_commits": 7798,
   "total_authors": 353,
-  "active_authors_12mo": 138,
-  "commits_last_12mo": 3672,
-  "total_files": 4528,
-  "total_lines": 1254739,
-  "lines_added": 2950296,
-  "lines_removed": 1654100,
+  "active_authors_12mo": 135,
+  "commits_last_12mo": 3395,
+  "total_files": 4529,
+  "total_lines": 1254820,
+  "lines_added": 2950378,
+  "lines_removed": 1654101,
   "total_tags": 795,
   "era": "peak",
   "top_authors": [
@@ -41,7 +41,7 @@
     }
   ],
   "author_commits": {
-    "Tom\u00e1s Barreiro": 263,
+    "Tom\u00e1s Barreiro": 264,
     "Saoud Rizwan": 3645,
     "Ara": 329,
     "Miko\u0142aj Kondratek": 234,
@@ -398,7 +398,7 @@
   "commits_by_year": {
     "2024": 1067,
     "2025": 3336,
-    "2026": 3394
+    "2026": 3395
   },
   "ai_assisted": {
     "commits": 169,
@@ -409,7 +409,6 @@
       "GitHub Copilot": 47
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -432,10 +431,10 @@
       "2026-08": 14,
       "2026-09": 26,
       "2026-10": 9,
-      "2026-11": 1
+      "2026-11": 1,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 134,
       "2025-01": 288,
       "2025-02": 255,
       "2025-03": 284,
@@ -458,27 +457,28 @@
       "2026-08": 392,
       "2026-09": 323,
       "2026-10": 227,
-      "2026-11": 70
+      "2026-11": 70,
+      "2026-12": 1
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7797,
+    "commits": 7798,
     "by_kind": {
       "organization": 918,
       "one_person": 257,
       "personal": 1229,
-      "hidden": 5205,
+      "hidden": 5206,
       "unknown": 0,
       "bot": 188
     },
     "organization_count": 6,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "cline.bot",
         "commits": 863,
-        "commits_last_12mo": 678,
+        "commits_last_12mo": 651,
         "addresses": 16,
         "first_commit": "2025-04-15",
         "last_commit": "2026-11-12"
@@ -486,7 +486,7 @@
       {
         "organization": "sap.com",
         "commits": 19,
-        "commits_last_12mo": 7,
+        "commits_last_12mo": 6,
         "addresses": 5,
         "first_commit": "2025-08-15",
         "last_commit": "2026-07-23"
@@ -502,7 +502,7 @@
       {
         "organization": "cerebras.net",
         "commits": 13,
-        "commits_last_12mo": 5,
+        "commits_last_12mo": 3,
         "addresses": 2,
         "first_commit": "2025-05-27",
         "last_commit": "2026-02-18"
@@ -585,28 +585,28 @@
         "organization": 20,
         "one_person": 4,
         "personal": 28,
-        "hidden": 244,
+        "hidden": 245,
         "unknown": 0,
         "bot": 1
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 3617,
-    "authors": 138,
-    "new_authors": 111,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 3355,
+    "authors": 127,
+    "new_authors": 100,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 7609,
+    "commits": 7610,
     "commits_by_year": {
       "2024": 1067,
       "2025": 3188,
-      "2026": 3354
+      "2026": 3355
     },
-    "active_days": 766
+    "active_days": 767
   },
   "timezones": {
     "+0000": 81,
@@ -622,7 +622,7 @@
     "+1000": 5,
     "+1100": 1,
     "+1200": 3,
-    "-0300": 237,
+    "-0300": 238,
     "-0400": 969,
     "-0500": 112,
     "-0600": 66,
@@ -631,7 +631,7 @@
     "-1000": 60
   },
   "source_lines": {
-    "added": 2836274,
-    "current": 1254739
+    "added": 2836356,
+    "current": 1254820
   }
 }

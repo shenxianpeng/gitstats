@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:57:08+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:58:35+00:00",
   "name": "Kubernetes",
   "report_path": "index.html",
   "first_commit": "2014-06-06 23:40:48",
-  "last_commit": "2026-11-27 07:00:48",
-  "age_days": 4557,
-  "active_days": 4515,
-  "total_commits": 144109,
-  "total_authors": 4917,
-  "active_authors_12mo": 645,
-  "commits_last_12mo": 9629,
-  "total_files": 32100,
-  "total_lines": 4671860,
-  "lines_added": 28374267,
-  "lines_removed": 20786230,
-  "total_tags": 217,
+  "last_commit": "2026-12-06 18:57:13",
+  "age_days": 4566,
+  "active_days": 4521,
+  "total_commits": 144140,
+  "total_authors": 4919,
+  "active_authors_12mo": 643,
+  "commits_last_12mo": 9256,
+  "total_files": 32103,
+  "total_lines": 4673451,
+  "lines_added": 28376034,
+  "lines_removed": 20786363,
+  "total_tags": 218,
   "era": "steady",
   "top_authors": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "Davanum Srinivas",
-      "commits": 2397
+      "commits": 2406
     },
     {
       "name": "Jordan Liggitt",
@@ -41,21 +41,26 @@
     }
   ],
   "author_commits": {
+    "Davanum Srinivas": 2406,
+    "Patrick Ohly": 1634,
+    "Kubernetes Release Robot": 323,
+    "Akihiro Suda": 55,
+    "Joe Betz": 559,
+    "Sabuhi": 1,
     "Omer Aplatony": 67,
-    "Davanum Srinivas": 2397,
+    "carlory": 387,
     "Bryce Palmer": 52,
-    "Kubernetes Release Robot": 322,
-    "Patrick Ohly": 1633,
     "Natasha Sarkar": 206,
     "Dan Winship": 665,
     "Paco Xu": 456,
+    "Agustina Barbetta": 2,
     "Dixita": 94,
     "Qi Wang": 8,
     "Lukasz Wojciechowski": 66,
     "Sotiris Salloumis": 33,
     "Troy Chiu": 47,
     "Bhargavi Gudi": 1,
-    "Akihiro Suda": 54,
+    "Damien Grisonnet": 43,
     "Marek Siarkowicz": 499,
     "Ajay Sundar Karuppasamy": 5,
     "Talor Itzhak": 24,
@@ -86,7 +91,6 @@
     "Matt Matejczyk": 69,
     "dom4ha": 44,
     "Antoni Zawodny": 65,
-    "Joe Betz": 558,
     "Walter Fender": 82,
     "Lucas K\u00e4ldstr\u00f6m": 412,
     "Lukasz Szaszkiewicz": 356,
@@ -160,7 +164,6 @@
     "Adrian Moisey": 60,
     "Vera Qin": 2,
     "Junya Okabe": 5,
-    "Damien Grisonnet": 42,
     "Carlos Eduardo Arango Gutierrez": 11,
     "SHAURYA BAJPAI": 1,
     "imusmanmalik": 3,
@@ -179,7 +182,6 @@
     "galal-hussein": 3,
     "patil-prathamesh": 1,
     "sreeram-venkitesh": 27,
-    "carlory": 386,
     "0xkatana": 1,
     "machichima": 1,
     "Abhijeet Gaur": 1,
@@ -4972,7 +4974,7 @@
     "2023": 7533,
     "2024": 7051,
     "2025": 7154,
-    "2026": 9225
+    "2026": 9256
   },
   "ai_assisted": {
     "commits": 10,
@@ -4984,7 +4986,6 @@
       "GitHub Copilot": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -5007,10 +5008,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 339,
       "2025-01": 458,
       "2025-02": 605,
       "2025-03": 815,
@@ -5033,46 +5034,47 @@
       "2026-08": 421,
       "2026-09": 922,
       "2026-10": 1229,
-      "2026-11": 916
+      "2026-11": 924,
+      "2026-12": 23
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 144109,
+    "commits": 144140,
     "by_kind": {
-      "organization": 66302,
+      "organization": 66307,
       "one_person": 4978,
-      "personal": 25275,
-      "hidden": 45619,
+      "personal": 25287,
+      "hidden": 45620,
       "unknown": 2,
-      "bot": 1933
+      "bot": 1946
     },
     "organization_count": 156,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "google.com",
-        "commits": 35619,
-        "commits_last_12mo": 1863,
+        "commits": 35620,
+        "commits_last_12mo": 1827,
         "addresses": 502,
         "first_commit": "2014-06-07",
-        "last_commit": "2026-11-24"
+        "last_commit": "2026-11-30"
       },
       {
         "organization": "redhat.com",
-        "commits": 12864,
-        "commits_last_12mo": 575,
+        "commits": 12865,
+        "commits_last_12mo": 532,
         "addresses": 283,
         "first_commit": "2014-06-26",
         "last_commit": "2026-11-25"
       },
       {
         "organization": "intel.com",
-        "commits": 2285,
-        "commits_last_12mo": 376,
+        "commits": 2286,
+        "commits_last_12mo": 327,
         "addresses": 39,
         "first_commit": "2016-04-01",
-        "last_commit": "2026-11-25"
+        "last_commit": "2026-12-01"
       },
       {
         "organization": "huawei.com",
@@ -5085,18 +5087,18 @@
       {
         "organization": "zte.com.cn",
         "commits": 1555,
-        "commits_last_12mo": 11,
+        "commits_last_12mo": 8,
         "addresses": 52,
         "first_commit": "2016-04-21",
         "last_commit": "2026-08-26"
       },
       {
         "organization": "daocloud.io",
-        "commits": 1430,
-        "commits_last_12mo": 99,
+        "commits": 1431,
+        "commits_last_12mo": 95,
         "addresses": 67,
         "first_commit": "2017-01-17",
-        "last_commit": "2026-11-24"
+        "last_commit": "2026-11-26"
       },
       {
         "organization": "vmware.com",
@@ -5109,7 +5111,7 @@
       {
         "organization": "microsoft.com",
         "commits": 1211,
-        "commits_last_12mo": 51,
+        "commits_last_12mo": 48,
         "addresses": 73,
         "first_commit": "2016-10-12",
         "last_commit": "2026-11-18"
@@ -5117,7 +5119,7 @@
       {
         "organization": "ibm.com",
         "commits": 978,
-        "commits_last_12mo": 47,
+        "commits_last_12mo": 46,
         "addresses": 81,
         "first_commit": "2014-12-01",
         "last_commit": "2026-11-12"
@@ -5149,7 +5151,7 @@
       {
         "organization": "nvidia.com",
         "commits": 333,
-        "commits_last_12mo": 83,
+        "commits_last_12mo": 79,
         "addresses": 25,
         "first_commit": "2017-08-08",
         "last_commit": "2026-11-03"
@@ -5165,7 +5167,7 @@
       {
         "organization": "amazon.com",
         "commits": 302,
-        "commits_last_12mo": 26,
+        "commits_last_12mo": 24,
         "addresses": 49,
         "first_commit": "2017-03-23",
         "last_commit": "2026-11-17"
@@ -5237,7 +5239,7 @@
       {
         "organization": "easystack.cn",
         "commits": 145,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 8,
         "first_commit": "2016-11-21",
         "last_commit": "2025-12-30"
@@ -5357,7 +5359,7 @@
       {
         "organization": "suse.com",
         "commits": 68,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 10,
         "first_commit": "2018-07-06",
         "last_commit": "2025-12-18"
@@ -5396,11 +5398,11 @@
       },
       {
         "organization": "ntt.co.jp",
-        "commits": 56,
-        "commits_last_12mo": 8,
+        "commits": 57,
+        "commits_last_12mo": 9,
         "addresses": 3,
         "first_commit": "2016-01-20",
-        "last_commit": "2026-11-09"
+        "last_commit": "2026-12-01"
       },
       {
         "organization": "sap.com",
@@ -6053,7 +6055,7 @@
       {
         "organization": "ufcg.edu.br",
         "commits": 4,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 3,
         "first_commit": "2017-05-02",
         "last_commit": "2025-12-23"
@@ -6357,25 +6359,25 @@
         "bot": 933
       },
       "2026-Q4": {
-        "organization": 745,
+        "organization": 750,
         "one_person": 54,
-        "personal": 381,
-        "hidden": 68,
+        "personal": 393,
+        "hidden": 69,
         "unknown": 0,
-        "bot": 897
+        "bot": 910
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 7696,
-    "authors": 645,
-    "new_authors": 392,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 7310,
+    "authors": 625,
+    "new_authors": 372,
     "half_of_commits": 17
   },
   "humans": {
-    "commits": 142176,
+    "commits": 142194,
     "commits_by_year": {
       "2014": 4577,
       "2015": 18247,
@@ -6389,40 +6391,40 @@
       "2023": 7533,
       "2024": 7051,
       "2025": 7154,
-      "2026": 7292
+      "2026": 7310
     },
-    "active_days": 4514
+    "active_days": 4520
   },
   "timezones": {
-    "+0000": 9890,
-    "+0100": 8371,
+    "+0000": 9905,
+    "+0100": 8373,
     "+0200": 10872,
     "+0300": 1656,
     "+0330": 23,
-    "+0400": 37,
+    "+0400": 38,
     "+0430": 8,
     "+0500": 6,
     "+0530": 3703,
     "+0545": 6,
     "+0600": 13,
     "+0700": 52,
-    "+0800": 12141,
-    "+0900": 1265,
+    "+0800": 12142,
+    "+0900": 1266,
     "+1000": 191,
     "+1100": 84,
     "+1200": 151,
     "+1300": 154,
     "-0200": 42,
-    "-0300": 254,
+    "-0300": 256,
     "-0400": 10582,
-    "-0500": 6384,
+    "-0500": 6393,
     "-0600": 571,
     "-0700": 51829,
     "-0800": 25821,
     "-1000": 3
   },
   "source_lines": {
-    "added": 14914391,
-    "current": 4671860
+    "added": 14916079,
+    "current": 4673451
   }
 }

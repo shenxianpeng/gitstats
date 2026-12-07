@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:59:44+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:59:14+00:00",
   "name": "Apache SkyWalking",
   "report_path": "index.html",
   "first_commit": "2015-11-07 03:30:37",
-  "last_commit": "2026-11-27 14:02:16",
-  "age_days": 4039,
-  "active_days": 2729,
-  "total_commits": 8708,
-  "total_authors": 520,
-  "active_authors_12mo": 29,
-  "commits_last_12mo": 321,
-  "total_files": 6085,
-  "total_lines": 695680,
-  "lines_added": 2491259,
-  "lines_removed": 1782952,
+  "last_commit": "2026-12-04 08:46:34",
+  "age_days": 4046,
+  "active_days": 2732,
+  "total_commits": 8712,
+  "total_authors": 521,
+  "active_authors_12mo": 30,
+  "commits_last_12mo": 314,
+  "total_files": 6088,
+  "total_lines": 696049,
+  "lines_added": 2491644,
+  "lines_removed": 1782968,
   "total_tags": 18,
   "era": "steady",
   "top_authors": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "kezhenxu94",
-      "commits": 540
+      "commits": 542
     },
     {
       "name": "Wan Kai",
@@ -41,10 +41,11 @@
     }
   ],
   "author_commits": {
-    "songzhendong": 28,
+    "kezhenxu94": 542,
+    "songzhendong": 29,
+    "Rishavbhattarai": 1,
     "peachisai": 27,
     "\u5434\u665f Wu Sheng": 3221,
-    "kezhenxu94": 540,
     "Wan Kai": 391,
     "Tanishq-Choudhary": 1,
     "Faris Basha TM": 1,
@@ -574,7 +575,7 @@
     "2023": 409,
     "2024": 312,
     "2025": 232,
-    "2026": 310
+    "2026": 314
   },
   "ai_assisted": {
     "commits": 5,
@@ -584,7 +585,6 @@
       "Kiro": 2
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -607,10 +607,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 4
+      "2026-11": 4,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 31,
       "2025-01": 35,
       "2025-02": 26,
       "2025-03": 33,
@@ -633,30 +633,31 @@
       "2026-08": 18,
       "2026-09": 25,
       "2026-10": 36,
-      "2026-11": 50
+      "2026-11": 50,
+      "2026-12": 4
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8708,
+    "commits": 8712,
     "by_kind": {
-      "organization": 781,
+      "organization": 783,
       "one_person": 262,
-      "personal": 7341,
-      "hidden": 316,
+      "personal": 7342,
+      "hidden": 317,
       "unknown": 8,
       "bot": 0
     },
     "organization_count": 2,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 772,
-        "commits_last_12mo": 15,
+        "commits": 774,
+        "commits_last_12mo": 16,
         "addresses": 24,
         "first_commit": "2017-12-19",
-        "last_commit": "2026-11-25"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "tetrate.io",
@@ -725,25 +726,25 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 3,
+        "organization": 5,
         "one_person": 0,
-        "personal": 80,
-        "hidden": 3,
+        "personal": 81,
+        "hidden": 4,
         "unknown": 0,
         "bot": 0
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 321,
-    "authors": 29,
-    "new_authors": 19,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 314,
+    "authors": 30,
+    "new_authors": 20,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 8708,
+    "commits": 8712,
     "commits_by_year": {
       "2015": 301,
       "2016": 985,
@@ -756,9 +757,9 @@
       "2023": 409,
       "2024": 312,
       "2025": 232,
-      "2026": 310
+      "2026": 314
     },
-    "active_days": 2729
+    "active_days": 2732
   },
   "timezones": {
     "+0000": 23,
@@ -768,7 +769,7 @@
     "+0400": 16,
     "+0530": 12,
     "+0700": 11,
-    "+0800": 8334,
+    "+0800": 8337,
     "+0900": 23,
     "+1000": 1,
     "+1100": 3,
@@ -777,10 +778,10 @@
     "-0500": 72,
     "-0600": 42,
     "-0700": 72,
-    "-0800": 10
+    "-0800": 11
   },
   "source_lines": {
-    "added": 2213623,
-    "current": 695680
+    "added": 2214008,
+    "current": 696049
   }
 }

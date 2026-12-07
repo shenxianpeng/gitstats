@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:51:48+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:51:31+00:00",
   "name": "Matplotlib",
   "report_path": "index.html",
   "first_commit": "2003-05-12 15:20:38",
-  "last_commit": "2026-11-28 17:42:32",
-  "age_days": 8602,
-  "active_days": 7053,
-  "total_commits": 55722,
-  "total_authors": 1850,
+  "last_commit": "2026-12-06 03:56:47",
+  "age_days": 8609,
+  "active_days": 7061,
+  "total_commits": 55741,
+  "total_authors": 1851,
   "active_authors_12mo": 171,
-  "commits_last_12mo": 2125,
+  "commits_last_12mo": 2044,
   "total_files": 4584,
-  "total_lines": 529381,
-  "lines_added": 1904797,
-  "lines_removed": 1335361,
+  "total_lines": 529494,
+  "lines_added": 1904992,
+  "lines_removed": 1335443,
   "total_tags": 142,
   "era": "steady",
   "top_authors": [
@@ -25,11 +25,11 @@
     },
     {
       "name": "Elliott Sales de Andrade",
-      "commits": 6041
+      "commits": 6043
     },
     {
       "name": "Tim Hoffmann",
-      "commits": 4745
+      "commits": 4748
     },
     {
       "name": "Antony Lee",
@@ -41,11 +41,16 @@
     }
   ],
   "author_commits": {
-    "Ricci Adams": 82,
+    "Ruth Comer": 625,
+    "Ricci Adams": 84,
+    "Elliott Sales de Andrade": 6043,
+    "Tim Hoffmann": 4748,
+    "hannah": 666,
+    "Gabriel Luca": 9,
+    "yuzie007": 5,
+    "Rashed Rana": 2,
     "Thomas A Caswell": 6988,
-    "Elliott Sales de Andrade": 6041,
     "Melissa Weber Mendon\u00e7a": 52,
-    "Tim Hoffmann": 4745,
     "Yongqiang Tian": 3,
     "Eunsu Ok": 3,
     "Abdul Rafey": 1,
@@ -53,12 +58,9 @@
     "Matthew Feickert": 41,
     "Pieter Eendebak": 15,
     "Gautam Chopra": 11,
-    "Gabriel Luca": 6,
     "Christian Brodbeck": 2,
     "Jyotishman Das": 1,
     "adambernier": 3,
-    "hannah": 665,
-    "Ruth Comer": 624,
     "Dan Yeaw": 2,
     "Kyle Sunden": 1087,
     "Trygve R\u00e6der": 16,
@@ -117,7 +119,6 @@
     "David Stansby": 2082,
     "H\u00e5kon Steinkopf S\u00f8hoel": 1,
     "Mustafa Senoglu": 1,
-    "yuzie007": 3,
     "eeshsaxena": 1,
     "goutamadwant": 1,
     "Erik Vo": 1,
@@ -1916,7 +1917,7 @@
     "2023": 3663,
     "2024": 2333,
     "2025": 1843,
-    "2026": 2025
+    "2026": 2044
   },
   "ai_assisted": {
     "commits": 11,
@@ -1928,7 +1929,6 @@
       "OpenCode": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -1951,10 +1951,10 @@
       "2026-08": 0,
       "2026-09": 2,
       "2026-10": 1,
-      "2026-11": 2
+      "2026-11": 2,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 239,
       "2025-01": 218,
       "2025-02": 173,
       "2025-03": 153,
@@ -1977,38 +1977,39 @@
       "2026-08": 135,
       "2026-09": 177,
       "2026-10": 174,
-      "2026-11": 101
+      "2026-11": 109,
+      "2026-12": 11
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 55722,
+    "commits": 55741,
     "by_kind": {
-      "organization": 3518,
+      "organization": 3519,
       "one_person": 3228,
-      "personal": 42702,
-      "hidden": 6051,
+      "personal": 42710,
+      "hidden": 6058,
       "unknown": 78,
-      "bot": 145
+      "bot": 148
     },
     "organization_count": 61,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "hawaii.edu",
         "commits": 1953,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 2,
         "first_commit": "2005-09-25",
         "last_commit": "2025-12-18"
       },
       {
         "organization": "metoffice.gov.uk",
-        "commits": 625,
-        "commits_last_12mo": 150,
+        "commits": 626,
+        "commits_last_12mo": 131,
         "addresses": 2,
         "first_commit": "2014-12-03",
-        "last_commit": "2026-11-15"
+        "last_commit": "2026-12-06"
       },
       {
         "organization": "utoronto.ca",
@@ -2541,25 +2542,25 @@
         "bot": 13
       },
       "2026-Q4": {
-        "organization": 11,
+        "organization": 12,
         "one_person": 30,
-        "personal": 117,
-        "hidden": 108,
+        "personal": 125,
+        "hidden": 115,
         "unknown": 0,
-        "bot": 9
+        "bot": 12
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 2078,
-    "authors": 171,
-    "new_authors": 130,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1995,
+    "authors": 158,
+    "new_authors": 121,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 55577,
+    "commits": 55593,
     "commits_by_year": {
       "2003": 88,
       "2004": 673,
@@ -2584,13 +2585,13 @@
       "2023": 3641,
       "2024": 2302,
       "2025": 1818,
-      "2026": 1979
+      "2026": 1995
     },
-    "active_days": 7049
+    "active_days": 7056
   },
   "timezones": {
-    "+0000": 8735,
-    "+0100": 7845,
+    "+0000": 8744,
+    "+0100": 7850,
     "+0200": 7430,
     "+0300": 561,
     "+0330": 3,
@@ -2612,16 +2613,16 @@
     "-0200": 1,
     "-0300": 112,
     "-0400": 12188,
-    "-0500": 7331,
+    "-0500": 7334,
     "-0600": 1539,
     "-0700": 4983,
-    "-0800": 2517,
+    "-0800": 2519,
     "-0900": 1,
     "-1000": 954,
     "-1100": 2
   },
   "source_lines": {
-    "added": 2054288,
-    "current": 529381
+    "added": 2054486,
+    "current": 529494
   }
 }

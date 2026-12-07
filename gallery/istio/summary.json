@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:55:34+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:55:28+00:00",
   "name": "Istio",
   "report_path": "index.html",
   "first_commit": "2016-11-18 23:57:24",
-  "last_commit": "2026-11-29 21:22:40",
-  "age_days": 3663,
-  "active_days": 3385,
-  "total_commits": 26967,
-  "total_authors": 1302,
-  "active_authors_12mo": 178,
-  "commits_last_12mo": 1301,
-  "total_files": 6865,
-  "total_lines": 772292,
-  "lines_added": 8151817,
-  "lines_removed": 7142549,
+  "last_commit": "2026-12-07 04:53:52",
+  "age_days": 3671,
+  "active_days": 3393,
+  "total_commits": 27012,
+  "total_authors": 1303,
+  "active_authors_12mo": 177,
+  "commits_last_12mo": 1285,
+  "total_files": 6904,
+  "total_lines": 779731,
+  "lines_added": 8161016,
+  "lines_removed": 7143811,
   "total_tags": 54,
   "era": "steady",
   "top_authors": [
     {
       "name": "Istio Automation",
-      "commits": 4236
+      "commits": 4248
     },
     {
       "name": "John Howard",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Rama Chavali",
-      "commits": 873
+      "commits": 874
     },
     {
       "name": "Kuat",
@@ -41,30 +41,35 @@
     }
   ],
   "author_commits": {
-    "Istio Automation": 4236,
+    "Rudrakh Panigrahi": 29,
+    "Istio Automation": 4248,
+    "Sebastian Schepens": 92,
+    "Daniel Grimm": 98,
+    "Michael Fraenkel": 31,
+    "Mitrahsoft": 2,
+    "Petr McAllister": 116,
+    "Francisco Herrera": 33,
+    "Kartik": 5,
+    "wangshun": 1,
+    "Jiaqi Wu": 4,
+    "Johanan Liebermann": 3,
+    "Ricardo Pchevuzinske Katz": 9,
+    "Ian Rudie": 99,
+    "Rama Chavali": 874,
     "Kellen Miller": 1,
     "Krishna Chaitanya": 2,
-    "Sebastian Schepens": 91,
-    "Petr McAllister": 114,
-    "Kartik": 3,
     "zirain": 326,
-    "Michael Fraenkel": 28,
-    "Daniel Grimm": 93,
-    "Ricardo Pchevuzinske Katz": 8,
     "Bahaa Mattar": 2,
     "Gerard Louis Andres Recinto": 1,
     "Ben Goldschmidt": 2,
-    "Mitrahsoft": 1,
     "Dave Protasowski": 4,
     "Hanbyeol Kim": 3,
-    "Rudrakh Panigrahi": 24,
     "bob": 1,
     "Jack Kawell": 11,
     "Jack Ma": 2,
     "code": 10,
     "Faseela K": 85,
     "Konstantin Adzer": 2,
-    "Ian Rudie": 98,
     "Prabhjot Singh": 6,
     "Taiki Ono": 1,
     "my-git9": 173,
@@ -83,14 +88,12 @@
     "Daniel Hawton": 22,
     "artikq": 1,
     "Adil Fulara": 2,
-    "Francisco Herrera": 25,
     "Jackson Greer": 22,
     "nikhilred2619": 1,
     "Jacek Ewertowski": 90,
     "John Mazzitelli": 54,
     "Steven Jin": 77,
     "Jackie Maertens": 46,
-    "Rama Chavali": 873,
     "Nils DEYBACH": 1,
     "yzheatlas": 1,
     "David Jumani": 2,
@@ -126,7 +129,6 @@
     "Krinkin, Mike": 33,
     "Jeremy Schoemaker": 1,
     "Yap Sok Ann": 3,
-    "Johanan Liebermann": 2,
     "Sridhar Gaddam": 47,
     "Tom Reeb": 2,
     "Mads Jensen": 8,
@@ -509,7 +511,6 @@
     "neelimabk": 1,
     "Josh Tischer": 1,
     "Paul Merrison": 3,
-    "Jiaqi Wu": 3,
     "Riya Sinha": 2,
     "hexiaodai": 5,
     "yitingdc": 1,
@@ -1355,18 +1356,17 @@
     "2023": 2538,
     "2024": 2341,
     "2025": 1459,
-    "2026": 1240
+    "2026": 1285
   },
   "ai_assisted": {
-    "commits": 29,
+    "commits": 30,
     "authored": 0,
     "assistants": {
       "Claude": 21,
-      "GitHub Copilot": 7,
+      "GitHub Copilot": 8,
       "Cursor": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -1389,10 +1389,10 @@
       "2026-08": 2,
       "2026-09": 0,
       "2026-10": 5,
-      "2026-11": 6
+      "2026-11": 6,
+      "2026-12": 1
     },
     "commits_by_month": {
-      "2024-12": 151,
       "2025-01": 184,
       "2025-02": 152,
       "2025-03": 146,
@@ -1415,27 +1415,28 @@
       "2026-08": 122,
       "2026-09": 137,
       "2026-10": 145,
-      "2026-11": 136
+      "2026-11": 143,
+      "2026-12": 38
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 26967,
+    "commits": 27012,
     "by_kind": {
-      "organization": 13012,
-      "one_person": 920,
-      "personal": 4556,
-      "hidden": 4487,
+      "organization": 13025,
+      "one_person": 923,
+      "personal": 4571,
+      "hidden": 4489,
       "unknown": 0,
-      "bot": 3992
+      "bot": 4004
     },
     "organization_count": 30,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "google.com",
         "commits": 6881,
-        "commits_last_12mo": 38,
+        "commits_last_12mo": 32,
         "addresses": 85,
         "first_commit": "2016-11-18",
         "last_commit": "2026-10-26"
@@ -1458,43 +1459,43 @@
       },
       {
         "organization": "salesforce.com",
-        "commits": 881,
-        "commits_last_12mo": 39,
+        "commits": 883,
+        "commits_last_12mo": 33,
         "addresses": 4,
         "first_commit": "2019-05-03",
-        "last_commit": "2026-11-03"
+        "last_commit": "2026-12-01"
       },
       {
         "organization": "redhat.com",
-        "commits": 666,
-        "commits_last_12mo": 52,
+        "commits": 671,
+        "commits_last_12mo": 53,
         "addresses": 37,
         "first_commit": "2017-08-15",
-        "last_commit": "2026-11-26"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "daocloud.io",
         "commits": 306,
-        "commits_last_12mo": 18,
+        "commits_last_12mo": 13,
         "addresses": 19,
         "first_commit": "2017-12-27",
         "last_commit": "2026-11-18"
       },
       {
         "organization": "solo.io",
-        "commits": 283,
-        "commits_last_12mo": 90,
+        "commits": 287,
+        "commits_last_12mo": 91,
         "addresses": 23,
         "first_commit": "2021-02-24",
-        "last_commit": "2026-11-26"
+        "last_commit": "2026-12-03"
       },
       {
         "organization": "microsoft.com",
-        "commits": 231,
-        "commits_last_12mo": 93,
+        "commits": 232,
+        "commits_last_12mo": 92,
         "addresses": 11,
         "first_commit": "2018-07-17",
-        "last_commit": "2026-11-23"
+        "last_commit": "2026-12-01"
       },
       {
         "organization": "cisco.com",
@@ -1507,7 +1508,7 @@
       {
         "organization": "acasi.info",
         "commits": 140,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 5,
         "first_commit": "2019-07-24",
         "last_commit": "2025-12-20"
@@ -1530,11 +1531,11 @@
       },
       {
         "organization": "mercadolibre.com",
-        "commits": 92,
-        "commits_last_12mo": 60,
+        "commits": 93,
+        "commits_last_12mo": 61,
         "addresses": 2,
         "first_commit": "2022-06-13",
-        "last_commit": "2026-11-27"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "tetrate.io",
@@ -1731,25 +1732,25 @@
         "bot": 86
       },
       "2026-Q4": {
-        "organization": 66,
-        "one_person": 15,
-        "personal": 77,
-        "hidden": 31,
+        "organization": 79,
+        "one_person": 18,
+        "personal": 92,
+        "hidden": 33,
         "unknown": 0,
-        "bot": 92
+        "bot": 104
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1297,
-    "authors": 178,
-    "new_authors": 115,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1281,
+    "authors": 171,
+    "new_authors": 110,
     "half_of_commits": 6
   },
   "humans": {
-    "commits": 22975,
+    "commits": 23008,
     "commits_by_year": {
       "2016": 134,
       "2017": 2811,
@@ -1761,39 +1762,39 @@
       "2023": 1702,
       "2024": 1497,
       "2025": 849,
-      "2026": 860
+      "2026": 893
     },
-    "active_days": 3141
+    "active_days": 3147
   },
   "timezones": {
     "+0000": 255,
-    "+0100": 510,
-    "+0200": 766,
+    "+0100": 523,
+    "+0200": 767,
     "+0300": 277,
     "+0330": 1,
     "+0400": 6,
     "+0500": 3,
-    "+0530": 1249,
+    "+0530": 1258,
     "+0600": 1,
     "+0700": 23,
-    "+0800": 3707,
+    "+0800": 3708,
     "+0900": 111,
     "+1000": 17,
     "+1100": 6,
     "+1200": 8,
     "+1300": 12,
     "-0200": 7,
-    "-0300": 148,
+    "-0300": 150,
     "-0400": 2280,
-    "-0500": 1529,
-    "-0600": 371,
-    "-0700": 10393,
-    "-0800": 5273,
+    "-0500": 1530,
+    "-0600": 383,
+    "-0700": 10398,
+    "-0800": 5274,
     "-0900": 1,
     "-1000": 13
   },
   "source_lines": {
-    "added": 3432530,
-    "current": 772292
+    "added": 3441217,
+    "current": 779731
   }
 }

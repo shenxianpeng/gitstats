@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:58:12+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:58:00+00:00",
   "name": "Nuxt",
   "report_path": "index.html",
   "first_commit": "2016-10-26 11:18:47",
-  "last_commit": "2026-11-29 23:37:38",
-  "age_days": 3687,
-  "active_days": 2658,
-  "total_commits": 16335,
-  "total_authors": 1319,
-  "active_authors_12mo": 196,
-  "commits_last_12mo": 2023,
-  "total_files": 2935,
-  "total_lines": 220424,
-  "lines_added": 1111662,
-  "lines_removed": 843540,
+  "last_commit": "2026-12-06 19:58:35",
+  "age_days": 3694,
+  "active_days": 2665,
+  "total_commits": 16389,
+  "total_authors": 1322,
+  "active_authors_12mo": 199,
+  "commits_last_12mo": 1977,
+  "total_files": 2996,
+  "total_lines": 225680,
+  "lines_added": 1123783,
+  "lines_removed": 850117,
   "total_tags": 269,
   "era": "steady",
   "top_authors": [
     {
       "name": "Daniel Roe",
-      "commits": 4081
+      "commits": 4126
     },
     {
       "name": "Pooya Parsa",
@@ -41,11 +41,16 @@
     }
   ],
   "author_commits": {
-    "Daniel Roe": 4081,
+    "Daniel Roe": 4126,
+    "lutejka": 2,
+    "Danil": 1,
+    "Leo Chiu": 1,
+    "Max": 74,
+    "Bobbie Goede": 41,
+    "Shravan": 1,
     "okxint": 2,
     "Ori": 41,
     "Max Mostovoy": 1,
-    "Max": 73,
     "Jonas Thelemann": 9,
     "Bryan Lundberg": 1,
     "Adam Kasper": 2,
@@ -141,7 +146,6 @@
     "Maher": 1,
     "Quentin Macq": 11,
     "raminjafary": 3,
-    "lutejka": 1,
     "bdbch": 1,
     "Elecmonkey": 1,
     "Jordan Labrosse": 1,
@@ -193,7 +197,6 @@
     "Paul Melero": 3,
     "Martin Arce": 1,
     "edison": 3,
-    "Bobbie Goede": 40,
     "Nemanja Malesija": 1,
     "David Nahodyl": 3,
     "Octavio Araiza": 5,
@@ -1372,18 +1375,17 @@
     "2023": 2123,
     "2024": 1825,
     "2025": 1398,
-    "2026": 1923
+    "2026": 1977
   },
   "ai_assisted": {
-    "commits": 31,
+    "commits": 33,
     "authored": 0,
     "assistants": {
-      "Claude": 25,
+      "Claude": 27,
       "CodeRabbit": 3,
       "GitHub Copilot": 3
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 1,
@@ -1406,10 +1408,10 @@
       "2026-08": 2,
       "2026-09": 2,
       "2026-10": 7,
-      "2026-11": 10
+      "2026-11": 11,
+      "2026-12": 1
     },
     "commits_by_month": {
-      "2024-12": 129,
       "2025-01": 155,
       "2025-02": 131,
       "2025-03": 187,
@@ -1432,22 +1434,23 @@
       "2026-08": 182,
       "2026-09": 215,
       "2026-10": 220,
-      "2026-11": 391
+      "2026-11": 393,
+      "2026-12": 52
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 16335,
+    "commits": 16389,
     "by_kind": {
       "organization": 220,
-      "one_person": 7180,
-      "personal": 4881,
-      "hidden": 972,
+      "one_person": 7225,
+      "personal": 4885,
+      "hidden": 974,
       "unknown": 0,
-      "bot": 3082
+      "bot": 3085
     },
     "organization_count": 3,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "nuxtjs.com",
@@ -1533,24 +1536,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 456,
-        "personal": 89,
-        "hidden": 36,
+        "one_person": 501,
+        "personal": 93,
+        "hidden": 38,
         "unknown": 0,
-        "bot": 30
+        "bot": 33
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1791,
-    "authors": 196,
-    "new_authors": 136,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1758,
+    "authors": 182,
+    "new_authors": 128,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 13253,
+    "commits": 13304,
     "commits_by_year": {
       "2016": 353,
       "2017": 1647,
@@ -1562,12 +1565,12 @@
       "2023": 1558,
       "2024": 1218,
       "2025": 1062,
-      "2026": 1707
+      "2026": 1758
     },
-    "active_days": 2485
+    "active_days": 2492
   },
   "timezones": {
-    "+0000": 3143,
+    "+0000": 3197,
     "+0100": 5773,
     "+0200": 3315,
     "+0300": 301,
@@ -1595,7 +1598,7 @@
     "-0800": 133
   },
   "source_lines": {
-    "added": 725559,
-    "current": 220424
+    "added": 735414,
+    "current": 225680
   }
 }

@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:02:08+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:02:12+00:00",
   "name": "Neovim",
   "report_path": "index.html",
   "first_commit": "2014-01-31 13:39:15",
-  "last_commit": "2026-11-30 02:13:17",
-  "age_days": 4686,
-  "active_days": 4536,
-  "total_commits": 38917,
-  "total_authors": 1529,
-  "active_authors_12mo": 292,
-  "commits_last_12mo": 4343,
-  "total_files": 3954,
-  "total_lines": 1721578,
-  "lines_added": 3738023,
-  "lines_removed": 1981833,
+  "last_commit": "2026-12-07 00:55:39",
+  "age_days": 4693,
+  "active_days": 4542,
+  "total_commits": 38964,
+  "total_authors": 1530,
+  "active_authors_12mo": 290,
+  "commits_last_12mo": 4085,
+  "total_files": 3955,
+  "total_lines": 1722448,
+  "lines_added": 3739428,
+  "lines_removed": 1982368,
   "total_tags": 26,
   "era": "steady",
   "top_authors": [
     {
       "name": "zeertzjq",
-      "commits": 7224
+      "commits": 7258
     },
     {
       "name": "Justin M. Keyes",
-      "commits": 5203
+      "commits": 5208
     },
     {
       "name": "Jan Edmund Lazo",
-      "commits": 2772
+      "commits": 2775
     },
     {
       "name": "bfredl",
@@ -37,17 +37,20 @@
     },
     {
       "name": "Christian Clason",
-      "commits": 1650
+      "commits": 1651
     }
   ],
   "author_commits": {
-    "zeertzjq": 7224,
-    "Christian Clason": 1650,
+    "zeertzjq": 7258,
+    "Justin M. Keyes": 5208,
+    "Jan Edmund Lazo": 2775,
+    "Christian Clason": 1651,
+    "Volodymyr Chernetskyi": 80,
+    "Andrea Covelli": 2,
+    "Ben Lu": 1,
     "Viacheslav Azarov": 1,
     "Ayoctl": 2,
     "glepnir": 356,
-    "Justin M. Keyes": 5203,
-    "Volodymyr Chernetskyi": 79,
     "Manoj Panda": 4,
     "Adam Quinn Snow": 4,
     "Mason Liu": 1,
@@ -59,7 +62,6 @@
     "singhharsh1708": 1,
     "Awez": 1,
     "Ishian": 1,
-    "Jan Edmund Lazo": 2772,
     "tupos": 2,
     "Ata Altyyev": 1,
     "Oleg Skoromnik": 1,
@@ -92,7 +94,6 @@
     "EKo": 1,
     "Vishnu Srivatsava": 3,
     "Douglas Camata": 1,
-    "Andrea Covelli": 1,
     "awss": 1,
     "Tom Dobson": 2,
     "Chen Linxuan": 1,
@@ -1584,7 +1585,7 @@
     "2023": 3985,
     "2024": 3283,
     "2025": 3384,
-    "2026": 4038
+    "2026": 4085
   },
   "ai_assisted": {
     "commits": 57,
@@ -1594,7 +1595,6 @@
       "Unnamed assistant": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -1617,10 +1617,10 @@
       "2026-08": 20,
       "2026-09": 0,
       "2026-10": 1,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 229,
       "2025-01": 247,
       "2025-02": 270,
       "2025-03": 316,
@@ -1643,22 +1643,23 @@
       "2026-08": 428,
       "2026-09": 409,
       "2026-10": 276,
-      "2026-11": 297
+      "2026-11": 300,
+      "2026-12": 44
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 38917,
+    "commits": 38964,
     "by_kind": {
       "organization": 31,
-      "one_person": 6612,
-      "personal": 30209,
+      "one_person": 6614,
+      "personal": 30253,
       "hidden": 1883,
       "unknown": 17,
-      "bot": 165
+      "bot": 166
     },
     "organization_count": 7,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "berkeley.edu",
@@ -1776,24 +1777,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 65,
-        "personal": 458,
+        "one_person": 67,
+        "personal": 502,
         "hidden": 37,
         "unknown": 0,
-        "bot": 13
+        "bot": 14
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 4229,
-    "authors": 292,
-    "new_authors": 208,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 3979,
+    "authors": 280,
+    "new_authors": 198,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 38752,
+    "commits": 38798,
     "commits_by_year": {
       "2014": 2640,
       "2015": 2124,
@@ -1807,13 +1808,13 @@
       "2023": 3971,
       "2024": 3279,
       "2025": 3354,
-      "2026": 3933
+      "2026": 3979
     },
-    "active_days": 4536
+    "active_days": 4542
   },
   "timezones": {
-    "+0000": 1135,
-    "+0100": 6294,
+    "+0000": 1136,
+    "+0100": 6301,
     "+0200": 7789,
     "+0300": 1875,
     "+0330": 2,
@@ -1824,7 +1825,7 @@
     "+0545": 2,
     "+0600": 231,
     "+0700": 109,
-    "+0800": 8383,
+    "+0800": 8418,
     "+0900": 978,
     "+1000": 82,
     "+1100": 23,
@@ -1834,13 +1835,13 @@
     "-0230": 1,
     "-0300": 1186,
     "-0400": 4945,
-    "-0500": 3177,
+    "-0500": 3181,
     "-0600": 477,
     "-0700": 1290,
     "-0800": 616
   },
   "source_lines": {
-    "added": 3707535,
-    "current": 1721578
+    "added": 3708941,
+    "current": 1722448
   }
 }

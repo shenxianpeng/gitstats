@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:58:58+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:59:26+00:00",
   "name": "Apache ECharts",
   "report_path": "index.html",
   "first_commit": "2013-05-31 09:45:54",
-  "last_commit": "2026-10-04 10:59:16",
-  "age_days": 4875,
-  "active_days": 2680,
-  "total_commits": 10403,
-  "total_authors": 330,
-  "active_authors_12mo": 20,
-  "commits_last_12mo": 217,
-  "total_files": 2182,
-  "total_lines": 880423,
-  "lines_added": 4162894,
-  "lines_removed": 3232955,
+  "last_commit": "2026-12-05 21:26:45",
+  "age_days": 4937,
+  "active_days": 2702,
+  "total_commits": 10458,
+  "total_authors": 344,
+  "active_authors_12mo": 34,
+  "commits_last_12mo": 233,
+  "total_files": 2194,
+  "total_lines": 865444,
+  "lines_added": 4243206,
+  "lines_removed": 3328241,
   "total_tags": 156,
   "era": "quiet",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "100pah",
-      "commits": 2584
+      "commits": 2598
     },
     {
       "name": "Ovilia",
@@ -37,15 +37,29 @@
     },
     {
       "name": "Zhongxiang Wang",
-      "commits": 671
+      "commits": 692
     }
   ],
   "author_commits": {
-    "Zhongxiang Wang": 671,
+    "Zhongxiang Wang": 692,
+    "Jay Pokale": 1,
+    "100pah": 2598,
+    "As\u0131m Mirza \u00c7iftler": 1,
+    "linzch3": 1,
+    "TINGyu123644": 1,
+    "prateeksingh": 1,
+    "Panorama": 1,
+    "Vic": 1,
+    "SEPURI-SAI-KRISHNA": 3,
+    "Hanabi": 2,
     "wwwmake-ui": 1,
+    "linhanxi": 1,
+    "jesco-absolut": 1,
+    "Jin Xu": 2,
     "tiwarir": 2,
+    "Amin Ghadersohi": 1,
+    "aloktomarr": 2,
     "Jin": 29,
-    "100pah": 2584,
     "Ovilia": 1258,
     "Resbi Anik": 2,
     "tom": 2,
@@ -386,14 +400,15 @@
     "2023": 232,
     "2024": 384,
     "2025": 541,
-    "2026": 178
+    "2026": 233
   },
   "ai_assisted": {
-    "commits": 0,
+    "commits": 2,
     "authored": 0,
-    "assistants": {},
+    "assistants": {
+      "Claude": 2
+    },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -412,14 +427,14 @@
       "2026-04": 0,
       "2026-05": 0,
       "2026-06": 0,
-      "2026-07": 0,
+      "2026-07": 1,
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 1,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 51,
       "2025-01": 28,
       "2025-02": 22,
       "2025-03": 48,
@@ -436,28 +451,29 @@
       "2026-02": 15,
       "2026-03": 45,
       "2026-04": 39,
-      "2026-05": 34,
-      "2026-06": 1,
-      "2026-07": 8,
-      "2026-08": 2,
-      "2026-09": 11,
-      "2026-10": 2,
-      "2026-11": 0
+      "2026-05": 35,
+      "2026-06": 2,
+      "2026-07": 17,
+      "2026-08": 5,
+      "2026-09": 21,
+      "2026-10": 6,
+      "2026-11": 8,
+      "2026-12": 19
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 10403,
+    "commits": 10458,
     "by_kind": {
       "organization": 112,
-      "one_person": 816,
-      "personal": 9329,
-      "hidden": 85,
+      "one_person": 842,
+      "personal": 9351,
+      "hidden": 91,
       "unknown": 16,
-      "bot": 45
+      "bot": 46
     },
     "organization_count": 5,
-    "last_12mo_from": "2025-11",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "baidu.com",
@@ -478,7 +494,7 @@
       {
         "organization": "siemens.com",
         "commits": 8,
-        "commits_last_12mo": 2,
+        "commits_last_12mo": 1,
         "addresses": 3,
         "first_commit": "2020-08-07",
         "last_commit": "2026-02-05"
@@ -543,40 +559,40 @@
       },
       "2026-Q2": {
         "organization": 0,
-        "one_person": 6,
-        "personal": 63,
+        "one_person": 7,
+        "personal": 64,
         "hidden": 1,
         "unknown": 0,
         "bot": 4
       },
       "2026-Q3": {
         "organization": 0,
-        "one_person": 12,
-        "personal": 1,
-        "hidden": 0,
+        "one_person": 27,
+        "personal": 6,
+        "hidden": 2,
         "unknown": 0,
         "bot": 8
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 1,
-        "personal": 0,
-        "hidden": 0,
+        "one_person": 11,
+        "personal": 16,
+        "hidden": 4,
         "unknown": 0,
-        "bot": 1
+        "bot": 2
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-11",
-    "to": "2026-10",
-    "commits": 219,
-    "authors": 22,
-    "new_authors": 16,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 215,
+    "authors": 30,
+    "new_authors": 25,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 10358,
+    "commits": 10412,
     "commits_by_year": {
       "2013": 308,
       "2014": 979,
@@ -591,32 +607,32 @@
       "2023": 227,
       "2024": 381,
       "2025": 530,
-      "2026": 161
+      "2026": 215
     },
-    "active_days": 2660
+    "active_days": 2684
   },
   "timezones": {
-    "+0000": 71,
+    "+0000": 72,
     "+0100": 51,
     "+0200": 76,
-    "+0300": 42,
+    "+0300": 44,
     "+0500": 2,
-    "+0530": 34,
+    "+0530": 40,
     "+0600": 2,
     "+0700": 10,
-    "+0800": 10037,
+    "+0800": 10080,
     "+0900": 15,
     "+1000": 2,
     "+1300": 1,
     "-0300": 8,
-    "-0400": 14,
+    "-0400": 15,
     "-0500": 14,
     "-0600": 5,
-    "-0700": 12,
-    "-0800": 7
+    "-0700": 13,
+    "-0800": 8
   },
   "source_lines": {
-    "added": 4832934,
-    "current": 880423
+    "added": 4835058,
+    "current": 865444
   }
 }

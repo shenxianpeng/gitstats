@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:54:48+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:54:53+00:00",
   "name": "LlamaIndex",
   "report_path": "index.html",
   "first_commit": "2022-11-02 04:25:10",
-  "last_commit": "2026-11-26 01:31:57",
-  "age_days": 1485,
-  "active_days": 1184,
-  "total_commits": 7985,
-  "total_authors": 1921,
-  "active_authors_12mo": 272,
-  "commits_last_12mo": 678,
-  "total_files": 9800,
-  "total_lines": 1806451,
-  "lines_added": 14173212,
-  "lines_removed": 9599876,
+  "last_commit": "2026-12-02 21:17:00",
+  "age_days": 1492,
+  "active_days": 1187,
+  "total_commits": 8031,
+  "total_authors": 1922,
+  "active_authors_12mo": 269,
+  "commits_last_12mo": 669,
+  "total_files": 9753,
+  "total_lines": 1802031,
+  "lines_added": 15377538,
+  "lines_removed": 10681048,
   "total_tags": 277,
   "era": "steady",
   "top_authors": [
@@ -41,8 +41,9 @@
     }
   ],
   "author_commits": {
+    "Kevin Meyer": 28,
+    "\u7f57\u6770": 1,
     "CyanPersica": 1,
-    "Kevin Meyer": 10,
     "Logan": 1302,
     "Martim Santos": 10,
     "LuckVd": 1,
@@ -1968,18 +1969,17 @@
     "2023": 2382,
     "2024": 3281,
     "2025": 1564,
-    "2026": 623
+    "2026": 669
   },
   "ai_assisted": {
-    "commits": 22,
+    "commits": 38,
     "authored": 0,
     "assistants": {
-      "Claude": 20,
+      "Claude": 36,
       "Cursor": 2,
       "GitHub Copilot": 2
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -2002,10 +2002,10 @@
       "2026-08": 0,
       "2026-09": 1,
       "2026-10": 0,
-      "2026-11": 8
+      "2026-11": 16,
+      "2026-12": 8
     },
     "commits_by_month": {
-      "2024-12": 143,
       "2025-01": 126,
       "2025-02": 140,
       "2025-03": 161,
@@ -2028,22 +2028,23 @@
       "2026-08": 46,
       "2026-09": 33,
       "2026-10": 11,
-      "2026-11": 23
+      "2026-11": 40,
+      "2026-12": 29
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7985,
+    "commits": 8031,
     "by_kind": {
       "organization": 211,
       "one_person": 476,
-      "personal": 4696,
-      "hidden": 2070,
+      "personal": 4697,
+      "hidden": 2088,
       "unknown": 0,
-      "bot": 532
+      "bot": 559
     },
     "organization_count": 23,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "intel.com",
@@ -2200,7 +2201,7 @@
       {
         "organization": "workiva.com",
         "commits": 3,
-        "commits_last_12mo": 3,
+        "commits_last_12mo": 2,
         "addresses": 2,
         "first_commit": "2025-12-24",
         "last_commit": "2026-05-01"
@@ -2290,34 +2291,34 @@
       "2026-Q4": {
         "organization": 0,
         "one_person": 2,
-        "personal": 8,
-        "hidden": 17,
+        "personal": 9,
+        "hidden": 35,
         "unknown": 0,
-        "bot": 7
+        "bot": 34
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 569,
-    "authors": 272,
-    "new_authors": 223,
-    "half_of_commits": 37
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 540,
+    "authors": 250,
+    "new_authors": 201,
+    "half_of_commits": 31
   },
   "humans": {
-    "commits": 7453,
+    "commits": 7472,
     "commits_by_year": {
       "2022": 135,
       "2023": 2378,
       "2024": 2890,
       "2025": 1529,
-      "2026": 521
+      "2026": 540
     },
-    "active_days": 1181
+    "active_days": 1184
   },
   "timezones": {
-    "+0000": 101,
+    "+0000": 113,
     "+0100": 505,
     "+0200": 579,
     "+0300": 181,
@@ -2328,7 +2329,7 @@
     "+0545": 12,
     "+0600": 15,
     "+0700": 89,
-    "+0800": 600,
+    "+0800": 601,
     "+0900": 118,
     "+0930": 3,
     "+1000": 30,
@@ -2338,14 +2339,14 @@
     "-0200": 1,
     "-0300": 104,
     "-0400": 588,
-    "-0500": 555,
-    "-0600": 1874,
+    "-0500": 583,
+    "-0600": 1879,
     "-0700": 1193,
     "-0800": 814,
     "-1000": 1
   },
   "source_lines": {
-    "added": 3175116,
-    "current": 1806451
+    "added": 3176845,
+    "current": 1802031
   }
 }

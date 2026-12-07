@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:55:54+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:56:02+00:00",
   "name": "Linkerd",
   "report_path": "index.html",
   "first_commit": "2017-12-05 00:17:02",
-  "last_commit": "2026-11-27 16:44:24",
-  "age_days": 3280,
-  "active_days": 2014,
-  "total_commits": 9226,
-  "total_authors": 405,
-  "active_authors_12mo": 33,
-  "commits_last_12mo": 742,
-  "total_files": 1474,
-  "total_lines": 267394,
-  "lines_added": 1211591,
-  "lines_removed": 768005,
-  "total_tags": 426,
+  "last_commit": "2026-12-04 20:23:42",
+  "age_days": 3287,
+  "active_days": 2018,
+  "total_commits": 9233,
+  "total_authors": 406,
+  "active_authors_12mo": 34,
+  "commits_last_12mo": 700,
+  "total_files": 1481,
+  "total_lines": 268340,
+  "lines_added": 1212564,
+  "lines_removed": 768032,
+  "total_tags": 427,
   "era": "steady",
   "top_authors": [
     {
@@ -41,14 +41,15 @@
     }
   ],
   "author_commits": {
+    "Raymond Kroeker": 13,
+    "l5d-bot": 145,
+    "toidiu": 8,
+    "Matt Bailey": 4,
+    "Shafikul Islam Tanbir": 1,
     "Donald Anyamba": 1,
-    "Raymond Kroeker": 12,
-    "Matt Bailey": 3,
     "Allison Richardet": 9,
     "Anthony Turcios": 5,
     "Ehsan Shirazi": 1,
-    "l5d-bot": 144,
-    "toidiu": 5,
     "Alejandro Pedraza": 626,
     "Spicy Shark": 1,
     "Pujitha Paladugu": 2,
@@ -457,16 +458,15 @@
     "2023": 1054,
     "2024": 1235,
     "2025": 1042,
-    "2026": 693
+    "2026": 700
   },
   "ai_assisted": {
-    "commits": 5,
+    "commits": 6,
     "authored": 0,
     "assistants": {
-      "Claude": 5
+      "Claude": 6
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -489,10 +489,10 @@
       "2026-08": 0,
       "2026-09": 1,
       "2026-10": 1,
-      "2026-11": 3
+      "2026-11": 3,
+      "2026-12": 1
     },
     "commits_by_month": {
-      "2024-12": 94,
       "2025-01": 76,
       "2025-02": 99,
       "2025-03": 138,
@@ -515,30 +515,31 @@
       "2026-08": 42,
       "2026-09": 59,
       "2026-10": 22,
-      "2026-11": 24
+      "2026-11": 25,
+      "2026-12": 6
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9226,
+    "commits": 9233,
     "by_kind": {
-      "organization": 2931,
+      "organization": 2935,
       "one_person": 705,
       "personal": 819,
-      "hidden": 353,
+      "hidden": 355,
       "unknown": 0,
-      "bot": 4418
+      "bot": 4419
     },
     "organization_count": 4,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "buoyant.io",
-        "commits": 2913,
-        "commits_last_12mo": 92,
+        "commits": 2917,
+        "commits_last_12mo": 87,
         "addresses": 22,
         "first_commit": "2017-12-05",
-        "last_commit": "2026-11-26"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "fujitsu.com",
@@ -623,25 +624,25 @@
         "bot": 177
       },
       "2026-Q4": {
-        "organization": 14,
+        "organization": 18,
         "one_person": 2,
         "personal": 3,
-        "hidden": 8,
+        "hidden": 10,
         "unknown": 0,
-        "bot": 19
+        "bot": 20
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 169,
-    "authors": 33,
-    "new_authors": 25,
-    "half_of_commits": 3
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 164,
+    "authors": 34,
+    "new_authors": 26,
+    "half_of_commits": 4
   },
   "humans": {
-    "commits": 4808,
+    "commits": 4814,
     "commits_by_year": {
       "2017": 65,
       "2018": 948,
@@ -652,9 +653,9 @@
       "2023": 387,
       "2024": 322,
       "2025": 231,
-      "2026": 120
+      "2026": 126
     },
-    "active_days": 1705
+    "active_days": 1709
   },
   "timezones": {
     "+0000": 339,
@@ -664,6 +665,7 @@
     "+0330": 1,
     "+0400": 11,
     "+0530": 353,
+    "+0600": 1,
     "+0700": 5,
     "+0800": 60,
     "+0900": 21,
@@ -673,12 +675,12 @@
     "-0400": 372,
     "-0500": 2138,
     "-0600": 276,
-    "-0700": 3336,
-    "-0800": 1461,
+    "-0700": 3337,
+    "-0800": 1466,
     "-1000": 114
   },
   "source_lines": {
-    "added": 569211,
-    "current": 267394
+    "added": 570184,
+    "current": 268340
   }
 }

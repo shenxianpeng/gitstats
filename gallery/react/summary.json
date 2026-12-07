@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:58:04+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:58:33+00:00",
   "name": "React",
   "report_path": "index.html",
   "first_commit": "2013-05-28 17:04:45",
-  "last_commit": "2026-11-25 17:49:58",
-  "age_days": 4930,
-  "active_days": 3832,
-  "total_commits": 21814,
-  "total_authors": 1940,
-  "active_authors_12mo": 99,
-  "commits_last_12mo": 602,
-  "total_files": 7280,
-  "total_lines": 792677,
-  "lines_added": 3062421,
-  "lines_removed": 1895605,
+  "last_commit": "2026-12-04 16:17:44",
+  "age_days": 4938,
+  "active_days": 3837,
+  "total_commits": 21831,
+  "total_authors": 1941,
+  "active_authors_12mo": 98,
+  "commits_last_12mo": 580,
+  "total_files": 7295,
+  "total_lines": 798557,
+  "lines_added": 3069443,
+  "lines_removed": 1896072,
   "total_tags": 73,
   "era": "quiet",
   "top_authors": [
@@ -33,15 +33,20 @@
     },
     {
       "name": "dan",
-      "commits": 1688
+      "commits": 1690
     },
     {
       "name": "Andrew Clark",
-      "commits": 1453
+      "commits": 1462
     }
   ],
   "author_commits": {
-    "Andrew Clark": 1453,
+    "Dhruv P.": 1,
+    "Sam Zhou": 11,
+    "dan": 1690,
+    "Rub\u00e9n Norte": 38,
+    "The number one sword cultivator in the south of the sky": 5,
+    "Andrew Clark": 1462,
     "Rick Hanlon": 322,
     "Pieter De Baets": 21,
     "Trevor I. Lasn": 1,
@@ -50,9 +55,7 @@
     "Will Binns-Smith": 5,
     "Hendrik Liebau": 72,
     "Ruslan Lesiutin": 317,
-    "Sam Zhou": 10,
     "Alex Hunt": 7,
-    "Rub\u00e9n Norte": 35,
     "Jan Kassens": 349,
     "Xinzi Zhou": 2,
     "Jack Pope": 147,
@@ -61,7 +64,6 @@
     "Lazizbek Ergashev": 4,
     "SHAKIL UR REHMAN": 1,
     "Cheng": 3,
-    "The number one sword cultivator in the south of the sky": 4,
     "Gourav Kumar Dhiman": 2,
     "Josh Story": 260,
     "Minho Yoo": 2,
@@ -88,7 +90,6 @@
     "chirokas": 2,
     "Joey Arhar": 4,
     "Leo": 4,
-    "dan": 1688,
     "ronnakamoto": 1,
     "BIKI DAS": 20,
     "Minh Vu": 6,
@@ -1996,18 +1997,17 @@
     "2023": 1955,
     "2024": 2173,
     "2025": 1434,
-    "2026": 563
+    "2026": 580
   },
   "ai_assisted": {
-    "commits": 48,
+    "commits": 50,
     "authored": 0,
     "assistants": {
-      "Claude": 45,
+      "Claude": 47,
       "Cursor": 3,
       "Amp": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -2030,10 +2030,10 @@
       "2026-08": 13,
       "2026-09": 5,
       "2026-10": 5,
-      "2026-11": 9
+      "2026-11": 9,
+      "2026-12": 2
     },
     "commits_by_month": {
-      "2024-12": 111,
       "2025-01": 124,
       "2025-02": 86,
       "2025-03": 173,
@@ -2056,22 +2056,23 @@
       "2026-08": 45,
       "2026-09": 48,
       "2026-10": 48,
-      "2026-11": 57
+      "2026-11": 65,
+      "2026-12": 9
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 21814,
+    "commits": 21831,
     "by_kind": {
       "organization": 4459,
-      "one_person": 7642,
-      "personal": 7365,
+      "one_person": 7652,
+      "personal": 7372,
       "hidden": 2243,
       "unknown": 7,
       "bot": 98
     },
     "organization_count": 13,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "meta.com",
@@ -2084,7 +2085,7 @@
       {
         "organization": "vercel.com",
         "commits": 297,
-        "commits_last_12mo": 125,
+        "commits_last_12mo": 116,
         "addresses": 5,
         "first_commit": "2023-05-03",
         "last_commit": "2026-11-17"
@@ -2237,8 +2238,8 @@
       },
       "2026-Q4": {
         "organization": 12,
-        "one_person": 57,
-        "personal": 32,
+        "one_person": 67,
+        "personal": 39,
         "hidden": 4,
         "unknown": 0,
         "bot": 0
@@ -2246,15 +2247,15 @@
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 598,
-    "authors": 99,
-    "new_authors": 66,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 576,
+    "authors": 95,
+    "new_authors": 64,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 21716,
+    "commits": 21733,
     "commits_by_year": {
       "2013": 1412,
       "2014": 1946,
@@ -2269,12 +2270,12 @@
       "2023": 1938,
       "2024": 2146,
       "2025": 1432,
-      "2026": 559
+      "2026": 576
     },
-    "active_days": 3832
+    "active_days": 3837
   },
   "timezones": {
-    "+0000": 1318,
+    "+0000": 1321,
     "+0100": 2414,
     "+0200": 913,
     "+0300": 233,
@@ -2286,8 +2287,8 @@
     "+0545": 3,
     "+0600": 3,
     "+0700": 14,
-    "+0800": 318,
-    "+0900": 406,
+    "+0800": 319,
+    "+0900": 408,
     "+0930": 1,
     "+1000": 42,
     "+1100": 29,
@@ -2296,7 +2297,7 @@
     "-0200": 34,
     "-0300": 71,
     "-0400": 3451,
-    "-0500": 1712,
+    "-0500": 1723,
     "-0600": 265,
     "-0700": 6967,
     "-0800": 3329,
@@ -2304,7 +2305,7 @@
     "-1100": 1
   },
   "source_lines": {
-    "added": 2303352,
-    "current": 792677
+    "added": 2309696,
+    "current": 798557
   }
 }

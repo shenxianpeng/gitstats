@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:01:23+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:01:25+00:00",
   "name": "Deno",
   "report_path": "index.html",
   "first_commit": "2018-05-14 03:32:01",
-  "last_commit": "2026-11-29 12:40:59",
-  "age_days": 3122,
-  "active_days": 2804,
-  "total_commits": 17409,
+  "last_commit": "2026-12-04 09:09:01",
+  "age_days": 3127,
+  "active_days": 2809,
+  "total_commits": 17421,
   "total_authors": 1221,
-  "active_authors_12mo": 187,
-  "commits_last_12mo": 2829,
-  "total_files": 14945,
-  "total_lines": 1700139,
-  "lines_added": 4433370,
-  "lines_removed": 2667068,
+  "active_authors_12mo": 181,
+  "commits_last_12mo": 2721,
+  "total_files": 14971,
+  "total_lines": 1701095,
+  "lines_added": 4434694,
+  "lines_removed": 2667433,
   "total_tags": 284,
   "era": "peak",
   "top_authors": [
     {
       "name": "Bartek Iwa\u0144czuk",
-      "commits": 3281
+      "commits": 3293
     },
     {
       "name": "David Sherret",
@@ -41,7 +41,7 @@
     }
   ],
   "author_commits": {
-    "Bartek Iwa\u0144czuk": 3281,
+    "Bartek Iwa\u0144czuk": 3293,
     "Ikki Nishihara": 2,
     "ismail ramzi": 1,
     "Ian Hickson": 8,
@@ -1272,7 +1272,7 @@
     "2023": 2066,
     "2024": 2462,
     "2025": 1758,
-    "2026": 2709
+    "2026": 2721
   },
   "ai_assisted": {
     "commits": 431,
@@ -1284,7 +1284,6 @@
       "Codex": 2
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -1307,10 +1306,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 118,
       "2025-01": 157,
       "2025-02": 162,
       "2025-03": 95,
@@ -1333,22 +1332,23 @@
       "2026-08": 150,
       "2026-09": 35,
       "2026-10": 24,
-      "2026-11": 11
+      "2026-11": 15,
+      "2026-12": 8
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17409,
+    "commits": 17421,
     "by_kind": {
       "organization": 898,
       "one_person": 3838,
-      "personal": 9168,
+      "personal": 9180,
       "hidden": 3475,
       "unknown": 0,
       "bot": 30
     },
     "organization_count": 4,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "littledivy.com",
@@ -1361,7 +1361,7 @@
       {
         "organization": "deno.com",
         "commits": 395,
-        "commits_last_12mo": 135,
+        "commits_last_12mo": 131,
         "addresses": 8,
         "first_commit": "2023-04-28",
         "last_commit": "2026-08-03"
@@ -1443,7 +1443,7 @@
       "2026-Q4": {
         "organization": 1,
         "one_person": 5,
-        "personal": 22,
+        "personal": 34,
         "hidden": 6,
         "unknown": 0,
         "bot": 1
@@ -1451,15 +1451,15 @@
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 2815,
-    "authors": 187,
-    "new_authors": 145,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 2707,
+    "authors": 175,
+    "new_authors": 132,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 17379,
+    "commits": 17391,
     "commits_by_year": {
       "2018": 1128,
       "2019": 1463,
@@ -1469,13 +1469,13 @@
       "2023": 2061,
       "2024": 2458,
       "2025": 1751,
-      "2026": 2695
+      "2026": 2707
     },
-    "active_days": 2804
+    "active_days": 2809
   },
   "timezones": {
     "+0000": 533,
-    "+0100": 2918,
+    "+0100": 2930,
     "+0200": 3741,
     "+0300": 238,
     "+0330": 9,
@@ -1502,7 +1502,7 @@
     "-1000": 1
   },
   "source_lines": {
-    "added": 4227863,
-    "current": 1700139
+    "added": 4229116,
+    "current": 1701095
   }
 }

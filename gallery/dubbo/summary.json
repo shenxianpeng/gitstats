@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:58:33+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:58:28+00:00",
   "name": "Apache Dubbo",
   "report_path": "index.html",
   "first_commit": "2011-10-20 15:04:29",
-  "last_commit": "2026-11-29 09:14:10",
-  "age_days": 5519,
-  "active_days": 2087,
-  "total_commits": 8960,
-  "total_authors": 692,
-  "active_authors_12mo": 54,
-  "commits_last_12mo": 349,
-  "total_files": 5123,
-  "total_lines": 578721,
-  "lines_added": 1391810,
-  "lines_removed": 812720,
+  "last_commit": "2026-12-07 04:13:10",
+  "age_days": 5527,
+  "active_days": 2092,
+  "total_commits": 8970,
+  "total_authors": 696,
+  "active_authors_12mo": 58,
+  "commits_last_12mo": 278,
+  "total_files": 5125,
+  "total_lines": 579446,
+  "lines_added": 1392970,
+  "lines_removed": 813154,
   "total_tags": 74,
   "era": "steady",
   "top_authors": [
@@ -41,17 +41,21 @@
     }
   ],
   "author_commits": {
+    "CCCLL": 8,
+    "Rainly": 1,
+    "Sahaj Dubey": 1,
+    "earthchen": 74,
+    "TINGyu123644": 1,
+    "Yukina": 23,
+    "Dejan Stojadinovi\u0107": 1,
+    "flush921": 2,
     "Ken Liu": 1151,
     "lanqing431": 1,
-    "earthchen": 73,
-    "CCCLL": 6,
     "Biheto": 1,
-    "flush921": 1,
     "Kayokoi": 2,
     "zrlw": 99,
     "ChaoYoung": 6,
     "Utkarsh Patil": 1,
-    "Yukina": 21,
     "Junpei Zhang": 2,
     "xiaobaicai66695": 2,
     "binbin.zhang": 1,
@@ -750,7 +754,7 @@
     "2023": 1468,
     "2024": 720,
     "2025": 456,
-    "2026": 268
+    "2026": 278
   },
   "ai_assisted": {
     "commits": 9,
@@ -760,7 +764,6 @@
       "Claude": 2
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -783,10 +786,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 1,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 15,
       "2025-01": 59,
       "2025-02": 51,
       "2025-03": 54,
@@ -809,22 +812,23 @@
       "2026-08": 6,
       "2026-09": 10,
       "2026-10": 17,
-      "2026-11": 34
+      "2026-11": 34,
+      "2026-12": 10
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8960,
+    "commits": 8970,
     "by_kind": {
-      "organization": 239,
+      "organization": 242,
       "one_person": 160,
-      "personal": 5285,
-      "hidden": 748,
+      "personal": 5289,
+      "hidden": 751,
       "unknown": 1424,
       "bot": 1104
     },
     "organization_count": 4,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "alibaba-inc.com",
@@ -836,11 +840,11 @@
       },
       {
         "organization": "apache.org",
-        "commits": 94,
+        "commits": 97,
         "commits_last_12mo": 15,
         "addresses": 14,
         "first_commit": "2018-06-29",
-        "last_commit": "2026-11-28"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "xiaomi.com",
@@ -917,25 +921,25 @@
         "bot": 12
       },
       "2026-Q4": {
-        "organization": 4,
+        "organization": 7,
         "one_person": 1,
-        "personal": 36,
-        "hidden": 10,
+        "personal": 40,
+        "hidden": 13,
         "unknown": 0,
         "bot": 0
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 133,
-    "authors": 54,
-    "new_authors": 45,
-    "half_of_commits": 6
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 130,
+    "authors": 55,
+    "new_authors": 47,
+    "half_of_commits": 7
   },
   "humans": {
-    "commits": 7856,
+    "commits": 7866,
     "commits_by_year": {
       "2011": 565,
       "2012": 1200,
@@ -952,19 +956,19 @@
       "2023": 1047,
       "2024": 415,
       "2025": 233,
-      "2026": 120
+      "2026": 130
     },
-    "active_days": 2023
+    "active_days": 2028
   },
   "timezones": {
     "+0000": 1423,
-    "+0100": 17,
+    "+0100": 18,
     "+0200": 12,
     "+0300": 9,
     "+0400": 1,
-    "+0530": 23,
+    "+0530": 24,
     "+0600": 1,
-    "+0800": 7318,
+    "+0800": 7326,
     "+0900": 5,
     "-0300": 11,
     "-0400": 6,
@@ -974,7 +978,7 @@
     "-0800": 8
   },
   "source_lines": {
-    "added": 1583859,
-    "current": 578721
+    "added": 1585019,
+    "current": 579446
   }
 }

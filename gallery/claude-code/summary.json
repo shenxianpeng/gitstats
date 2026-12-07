@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:52:15+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:52:08+00:00",
   "name": "Claude Code",
   "report_path": "index.html",
   "first_commit": "2025-02-22 17:23:42",
-  "last_commit": "2026-11-30 06:06:57",
-  "age_days": 646,
-  "active_days": 403,
-  "total_commits": 1186,
+  "last_commit": "2026-12-06 20:30:22",
+  "age_days": 653,
+  "active_days": 409,
+  "total_commits": 1236,
   "total_authors": 61,
   "active_authors_12mo": 31,
-  "commits_last_12mo": 819,
-  "total_files": 3426,
-  "total_lines": 106350,
-  "lines_added": 169821,
-  "lines_removed": 57066,
-  "total_tags": 275,
+  "commits_last_12mo": 831,
+  "total_files": 3453,
+  "total_lines": 109707,
+  "lines_added": 174208,
+  "lines_removed": 58074,
+  "total_tags": 280,
   "era": "steady",
   "top_authors": [
     {
       "name": "GitHub Actions (publish-mods)",
-      "commits": 723
+      "commits": 771
     },
     {
       "name": "Alice T'Poteat",
@@ -41,12 +41,12 @@
     }
   ],
   "author_commits": {
-    "GitHub Actions (publish-mods)": 723,
-    "Benjamin Pasero": 1,
+    "GitHub Actions (publish-mods)": 771,
+    "Benjamin Pasero": 2,
+    "Claude": 17,
     "Mohamed Hegazy": 7,
     "Alice T'Poteat": 114,
     "ant-kurt": 33,
-    "Claude": 16,
     "Sarah Deaton": 5,
     "Qing Wang": 1,
     "7487": 2,
@@ -105,16 +105,15 @@
   },
   "commits_by_year": {
     "2025": 405,
-    "2026": 781
+    "2026": 831
   },
   "ai_assisted": {
-    "commits": 86,
-    "authored": 17,
+    "commits": 87,
+    "authored": 18,
     "assistants": {
-      "Claude": 86
+      "Claude": 87
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -137,10 +136,10 @@
       "2026-08": 0,
       "2026-09": 7,
       "2026-10": 2,
-      "2026-11": 4
+      "2026-11": 5,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 1,
       "2025-03": 1,
@@ -163,30 +162,31 @@
       "2026-08": 30,
       "2026-09": 155,
       "2026-10": 58,
-      "2026-11": 229
+      "2026-11": 238,
+      "2026-12": 41
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 1186,
+    "commits": 1236,
     "by_kind": {
-      "organization": 247,
+      "organization": 248,
       "one_person": 10,
       "personal": 31,
-      "hidden": 174,
+      "hidden": 175,
       "unknown": 0,
-      "bot": 724
+      "bot": 772
     },
     "organization_count": 1,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "anthropic.com",
-        "commits": 247,
-        "commits_last_12mo": 87,
+        "commits": 248,
+        "commits_last_12mo": 76,
         "addresses": 29,
         "first_commit": "2025-02-22",
-        "last_commit": "2026-11-27"
+        "last_commit": "2026-11-30"
       }
     ],
     "quarters": {
@@ -247,33 +247,33 @@
         "bot": 84
       },
       "2026-Q4": {
-        "organization": 5,
+        "organization": 6,
         "one_person": 0,
         "personal": 0,
-        "hidden": 10,
+        "hidden": 11,
         "unknown": 0,
-        "bot": 272
+        "bot": 320
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 819,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 831,
     "authors": 31,
-    "new_authors": 19,
+    "new_authors": 17,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 462,
+    "commits": 464,
     "commits_by_year": {
       "2025": 234,
-      "2026": 228
+      "2026": 230
     },
-    "active_days": 156
+    "active_days": 157
   },
   "timezones": {
-    "+0000": 758,
+    "+0000": 807,
     "+0100": 7,
     "+0200": 5,
     "+0300": 3,
@@ -285,10 +285,10 @@
     "-0500": 17,
     "-0600": 1,
     "-0700": 304,
-    "-0800": 74
+    "-0800": 75
   },
   "source_lines": {
-    "added": 165696,
-    "current": 106350
+    "added": 170057,
+    "current": 109707
   }
 }

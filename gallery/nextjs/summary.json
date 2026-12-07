@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:00:29+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:00:47+00:00",
   "name": "Next.js",
   "report_path": "index.html",
   "first_commit": "2016-10-05 23:35:00",
-  "last_commit": "2026-11-29 23:17:10",
-  "age_days": 3707,
-  "active_days": 3363,
-  "total_commits": 37089,
-  "total_authors": 3977,
-  "active_authors_12mo": 232,
-  "commits_last_12mo": 5214,
-  "total_files": 35534,
-  "total_lines": 3166716,
-  "lines_added": 13328040,
-  "lines_removed": 10031542,
-  "total_tags": 3953,
+  "last_commit": "2026-12-06 23:41:43",
+  "age_days": 3715,
+  "active_days": 3370,
+  "total_commits": 37235,
+  "total_authors": 3982,
+  "active_authors_12mo": 234,
+  "commits_last_12mo": 5107,
+  "total_files": 35880,
+  "total_lines": 3196019,
+  "lines_added": 13379647,
+  "lines_removed": 10052159,
+  "total_tags": 3964,
   "era": "surge",
   "top_authors": [
     {
       "name": "Tim Neutkens",
-      "commits": 4021
+      "commits": 4033
     },
     {
       "name": "JJ Kasper",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Tobias Koppers",
-      "commits": 2830
+      "commits": 2845
     },
     {
       "name": "nextjs-bot",
@@ -41,23 +41,29 @@
     }
   ],
   "author_commits": {
-    "Tobias Koppers": 2830,
-    "Luke Sandberg": 545,
-    "Tim Neutkens": 4021,
-    "Jiwon Choi": 581,
-    "Benjamin Woodruff \u202e": 660,
-    "Aurora Scharff": 407,
-    "Niklas Mischkulnig": 909,
-    "Joseph": 341,
-    "Jimmy Miller": 44,
-    "Will Binns-Smith": 615,
+    "Luke Sandberg": 572,
+    "Aurora Scharff": 423,
+    "Tobias Koppers": 2845,
+    "Tim Neutkens": 4033,
+    "Jimmy Miller": 55,
+    "Joseph": 361,
+    "Nick Schrock": 1,
+    "Niklas Mischkulnig": 918,
+    "Devesh Asawa Maheshwari": 4,
+    "Jamiboy Mohammad": 74,
+    "Will Binns-Smith": 620,
+    "Andrew Clark": 317,
+    "Richard Davison": 1,
+    "Benjamin Woodruff \u202e": 662,
+    "Vladimir Pirotskiy": 1,
+    "Pranay Prakash": 1,
+    "Jiwon Choi": 582,
+    "Steven": 578,
+    "Christopher Chedeau": 1,
     "Andrew Imm": 14,
-    "Jamiboy Mohammad": 68,
     "Ali Smesseim": 1,
     "Hyungji": 8,
-    "Devesh Asawa Maheshwari": 3,
     "Jan Kassens": 26,
-    "Andrew Clark": 316,
     "Sam Selikoff": 19,
     "\u5218\u4ea6\u8fbe": 1,
     "Dominik Koniarz": 1,
@@ -71,7 +77,6 @@
     "Reza Karimzadeh": 1,
     "Robert J. Simmons": 1,
     "SK Uncle Kim": 2,
-    "Steven": 576,
     "Lawrence Lin": 1,
     "Darpan Kakadia": 3,
     "Shotaro Tsubouchi": 1,
@@ -4030,19 +4035,18 @@
     "2023": 5710,
     "2024": 5744,
     "2025": 5619,
-    "2026": 4961
+    "2026": 5107
   },
   "ai_assisted": {
-    "commits": 321,
+    "commits": 330,
     "authored": 5,
     "assistants": {
-      "Claude": 259,
+      "Claude": 268,
       "Cursor": 53,
       "GitHub Copilot": 7,
       "Devin": 3
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -4065,10 +4069,10 @@
       "2026-08": 28,
       "2026-09": 27,
       "2026-10": 36,
-      "2026-11": 41
+      "2026-11": 46,
+      "2026-12": 4
     },
     "commits_by_month": {
-      "2024-12": 387,
       "2025-01": 482,
       "2025-02": 624,
       "2025-03": 349,
@@ -4091,30 +4095,31 @@
       "2026-08": 490,
       "2026-09": 478,
       "2026-10": 584,
-      "2026-11": 526
+      "2026-11": 558,
+      "2026-12": 114
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 37089,
+    "commits": 37235,
     "by_kind": {
-      "organization": 5550,
-      "one_person": 12485,
-      "personal": 12000,
-      "hidden": 5310,
+      "organization": 5584,
+      "one_person": 12488,
+      "personal": 12043,
+      "hidden": 5363,
       "unknown": 0,
-      "bot": 1744
+      "bot": 1757
     },
     "organization_count": 18,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "vercel.com",
-        "commits": 4272,
-        "commits_last_12mo": 880,
-        "addresses": 43,
+        "commits": 4306,
+        "commits_last_12mo": 853,
+        "addresses": 44,
         "first_commit": "2020-05-08",
-        "last_commit": "2026-11-27"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "zeit.co",
@@ -4311,25 +4316,25 @@
         "bot": 163
       },
       "2026-Q4": {
-        "organization": 158,
-        "one_person": 103,
-        "personal": 394,
-        "hidden": 348,
+        "organization": 192,
+        "one_person": 106,
+        "personal": 437,
+        "hidden": 401,
         "unknown": 0,
-        "bot": 107
+        "bot": 120
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 4888,
-    "authors": 232,
-    "new_authors": 172,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 4768,
+    "authors": 226,
+    "new_authors": 169,
     "half_of_commits": 6
   },
   "humans": {
-    "commits": 35345,
+    "commits": 35478,
     "commits_by_year": {
       "2016": 446,
       "2017": 1137,
@@ -4341,24 +4346,24 @@
       "2023": 5677,
       "2024": 5609,
       "2025": 4834,
-      "2026": 4331
+      "2026": 4464
     },
-    "active_days": 3350
+    "active_days": 3357
   },
   "timezones": {
-    "+0000": 2444,
-    "+0100": 6461,
+    "+0000": 2455,
+    "+0100": 6535,
     "+0200": 8910,
     "+0300": 397,
     "+0330": 36,
     "+0400": 34,
     "+0430": 14,
     "+0500": 78,
-    "+0530": 870,
+    "+0530": 871,
     "+0545": 8,
     "+0600": 36,
     "+0630": 2,
-    "+0700": 173,
+    "+0700": 174,
     "+0800": 840,
     "+0900": 1895,
     "+0930": 1,
@@ -4372,14 +4377,14 @@
     "-0300": 256,
     "-0330": 1,
     "-0400": 2432,
-    "-0500": 3214,
-    "-0600": 1198,
+    "-0500": 3229,
+    "-0600": 1199,
     "-0700": 5348,
-    "-0800": 2288,
+    "-0800": 2331,
     "-1000": 4
   },
   "source_lines": {
-    "added": 14018682,
-    "current": 3166716
+    "added": 14067058,
+    "current": 3196019
   }
 }

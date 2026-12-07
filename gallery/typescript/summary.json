@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:02:13+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:03:29+00:00",
   "name": "TypeScript",
   "report_path": "index.html",
   "first_commit": "2014-07-08 00:08:16",
-  "last_commit": "2026-11-26 20:37:07",
-  "age_days": 4525,
-  "active_days": 3951,
-  "total_commits": 39805,
-  "total_authors": 1010,
+  "last_commit": "2026-12-05 00:13:00",
+  "age_days": 4534,
+  "active_days": 3957,
+  "total_commits": 39852,
+  "total_authors": 1013,
   "active_authors_12mo": 154,
-  "commits_last_12mo": 1909,
-  "total_files": 69666,
-  "total_lines": 1453822,
-  "lines_added": 26217178,
-  "lines_removed": 19550250,
+  "commits_last_12mo": 1828,
+  "total_files": 69794,
+  "total_lines": 1456223,
+  "lines_added": 26275426,
+  "lines_removed": 19554296,
   "total_tags": 17,
   "era": "steady",
   "top_authors": [
     {
       "name": "Anders Hejlsberg",
-      "commits": 4134
+      "commits": 4137
     },
     {
       "name": "Sheetal Nandi",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Daniel Rosenwasser",
-      "commits": 2420
+      "commits": 2421
     },
     {
       "name": "Nathan Shively-Sanders",
@@ -41,28 +41,31 @@
     }
   ],
   "author_commits": {
+    "Andrew Branch": 901,
+    "Ryan Cavanaugh": 1030,
+    "Copilot": 362,
+    "Jake Bailey": 1540,
+    "Daniel Rosenwasser": 2421,
+    "Anders Hejlsberg": 4137,
+    "Jemmy": 2,
+    "Isabel Duan": 84,
+    "Wesley Wigham": 1784,
+    "Cheng": 2,
+    "Muhammad Azka Naufal": 1,
+    "Martin Ferret": 1,
+    "Ankit Das": 1,
     "Oleksandr Tarasiuk": 597,
     "Mateusz Burzy\u0144ski": 596,
-    "Ryan Cavanaugh": 1021,
-    "Wesley Wigham": 1783,
-    "Cheng": 1,
-    "Andrew Branch": 891,
-    "Jake Bailey": 1526,
-    "Anders Hejlsberg": 4134,
     "S.H Jeong": 1,
-    "Daniel Rosenwasser": 2420,
     "Sumit G": 1,
     "Gabriela Araujo Britto": 295,
-    "Copilot": 359,
     "Mohit Nayak": 2,
     "Lior-Altarescu": 1,
-    "Jemmy": 1,
     "Harsh Vardhan Chauhan": 4,
     "Arnav Dugar": 1,
     "NullVoxPopuli": 2,
     "Andrea Cappuccio": 1,
     "Yusuf YILDIZ": 1,
-    "Isabel Duan": 83,
     "OKAN TIKTAS": 1,
     "rafa\u0142 przypek": 1,
     "erantianantha": 2,
@@ -1065,19 +1068,18 @@
     "2023": 1305,
     "2024": 1085,
     "2025": 1465,
-    "2026": 1781
+    "2026": 1828
   },
   "ai_assisted": {
-    "commits": 490,
-    "authored": 359,
+    "commits": 507,
+    "authored": 362,
     "assistants": {
-      "GitHub Copilot": 480,
+      "GitHub Copilot": 497,
       "Claude": 9,
       "Codex": 1,
       "Cursor": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 1,
       "2025-03": 0,
@@ -1100,10 +1102,10 @@
       "2026-08": 27,
       "2026-09": 22,
       "2026-10": 17,
-      "2026-11": 43
+      "2026-11": 46,
+      "2026-12": 14
     },
     "commits_by_month": {
-      "2024-12": 93,
       "2025-01": 104,
       "2025-02": 125,
       "2025-03": 196,
@@ -1126,30 +1128,31 @@
       "2026-08": 137,
       "2026-09": 153,
       "2026-10": 153,
-      "2026-11": 170
+      "2026-11": 182,
+      "2026-12": 35
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 39805,
+    "commits": 39852,
     "by_kind": {
-      "organization": 25477,
+      "organization": 25482,
       "one_person": 1169,
-      "personal": 5906,
-      "hidden": 7097,
+      "personal": 5908,
+      "hidden": 7137,
       "unknown": 10,
       "bot": 146
     },
     "organization_count": 8,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "microsoft.com",
-        "commits": 25161,
-        "commits_last_12mo": 188,
+        "commits": 25166,
+        "commits_last_12mo": 178,
         "addresses": 70,
         "first_commit": "2014-07-08",
-        "last_commit": "2026-11-25"
+        "last_commit": "2026-12-03"
       },
       {
         "organization": "umich.edu",
@@ -1266,25 +1269,25 @@
         "bot": 11
       },
       "2026-Q4": {
-        "organization": 30,
+        "organization": 35,
         "one_person": 3,
-        "personal": 56,
-        "hidden": 220,
+        "personal": 58,
+        "hidden": 260,
         "unknown": 0,
         "bot": 14
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1851,
-    "authors": 154,
-    "new_authors": 117,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1776,
+    "authors": 145,
+    "new_authors": 113,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 39659,
+    "commits": 39706,
     "commits_by_year": {
       "2014": 3328,
       "2015": 6550,
@@ -1298,12 +1301,12 @@
       "2023": 1301,
       "2024": 1053,
       "2025": 1409,
-      "2026": 1729
+      "2026": 1776
     },
-    "active_days": 3949
+    "active_days": 3955
   },
   "timezones": {
-    "+0000": 2233,
+    "+0000": 2280,
     "+0100": 848,
     "+0200": 1171,
     "+0300": 803,
@@ -1330,7 +1333,7 @@
     "-1000": 238
   },
   "source_lines": {
-    "added": 27270737,
-    "current": 1453822
+    "added": 27276618,
+    "current": 1456223
   }
 }

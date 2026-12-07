@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:51:20+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:51:17+00:00",
   "name": "SQLAlchemy",
   "report_path": "index.html",
   "first_commit": "2005-07-01 02:25:16",
-  "last_commit": "2026-11-27 17:36:20",
-  "age_days": 7820,
-  "active_days": 5280,
-  "total_commits": 18533,
-  "total_authors": 861,
-  "active_authors_12mo": 94,
-  "commits_last_12mo": 700,
-  "total_files": 919,
-  "total_lines": 806172,
-  "lines_added": 1768243,
-  "lines_removed": 960440,
-  "total_tags": 202,
+  "last_commit": "2026-12-04 21:41:06",
+  "age_days": 7827,
+  "active_days": 5286,
+  "total_commits": 18563,
+  "total_authors": 863,
+  "active_authors_12mo": 95,
+  "commits_last_12mo": 674,
+  "total_files": 917,
+  "total_lines": 808540,
+  "lines_added": 1770959,
+  "lines_removed": 960791,
+  "total_tags": 203,
   "era": "steady",
   "top_authors": [
     {
       "name": "Mike Bayer",
-      "commits": 14669
+      "commits": 14694
     },
     {
       "name": "Federico Caselli",
-      "commits": 719
+      "commits": 720
     },
     {
       "name": "Jason Kirtland",
@@ -41,9 +41,13 @@
     }
   ],
   "author_commits": {
-    "Mike Bayer": 14669,
+    "aka-khannaji": 1,
+    "Mike Bayer": 14694,
+    "Federico Caselli": 720,
+    "HardMax71": 2,
+    "vinayak": 1,
+    "Frazer McLean": 7,
     "Yannick P\u00c9ROUX": 2,
-    "Federico Caselli": 719,
     "Justin Joyce": 1,
     "NingLin Liu": 1,
     "art": 1,
@@ -65,7 +69,6 @@
     "James Guthrie": 1,
     "\u5f20\u5cfb\u794e": 1,
     "LeonardoRosaa": 1,
-    "HardMax71": 1,
     "mathewOracle": 1,
     "Evan Rusackas": 1,
     "vivodi": 1,
@@ -193,7 +196,6 @@
     "hashAbhiBytes": 1,
     "Jason Pebble": 1,
     "Guilherme Martins Crocetti": 2,
-    "Frazer McLean": 6,
     "Nick Wilkinson": 1,
     "Adam \u017durek": 1,
     "Oleg Ovcharuk": 1,
@@ -925,7 +927,7 @@
     "2023": 956,
     "2024": 533,
     "2025": 604,
-    "2026": 644
+    "2026": 674
   },
   "ai_assisted": {
     "commits": 1,
@@ -934,7 +936,6 @@
       "Claude": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -957,10 +958,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 1
+      "2026-11": 1,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 36,
       "2025-01": 29,
       "2025-02": 47,
       "2025-03": 64,
@@ -983,30 +984,31 @@
       "2026-08": 79,
       "2026-09": 79,
       "2026-10": 103,
-      "2026-11": 79
+      "2026-11": 84,
+      "2026-12": 25
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 18533,
+    "commits": 18563,
     "by_kind": {
-      "organization": 14722,
-      "one_person": 1577,
-      "personal": 2011,
+      "organization": 14747,
+      "one_person": 1578,
+      "personal": 2015,
       "hidden": 156,
       "unknown": 22,
       "bot": 45
     },
     "organization_count": 19,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "zzzcomputing.com",
-        "commits": 14669,
-        "commits_last_12mo": 488,
+        "commits": 14694,
+        "commits_last_12mo": 476,
         "addresses": 2,
         "first_commit": "2005-07-01",
-        "last_commit": "2026-11-27"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "google.com",
@@ -1211,9 +1213,9 @@
         "bot": 3
       },
       "2026-Q4": {
-        "organization": 140,
-        "one_person": 5,
-        "personal": 27,
+        "organization": 165,
+        "one_person": 6,
+        "personal": 31,
         "hidden": 6,
         "unknown": 0,
         "bot": 4
@@ -1221,15 +1223,15 @@
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 686,
-    "authors": 94,
-    "new_authors": 78,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 660,
+    "authors": 90,
+    "new_authors": 76,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 18488,
+    "commits": 18518,
     "commits_by_year": {
       "2005": 742,
       "2006": 1115,
@@ -1252,19 +1254,19 @@
       "2023": 942,
       "2024": 523,
       "2025": 604,
-      "2026": 630
+      "2026": 660
     },
-    "active_days": 5277
+    "active_days": 5283
   },
   "timezones": {
-    "+0000": 7015,
+    "+0000": 7024,
     "+0100": 441,
     "+0200": 536,
     "+0300": 63,
     "+0330": 3,
     "+0400": 14,
     "+0500": 5,
-    "+0530": 14,
+    "+0530": 15,
     "+0600": 2,
     "+0800": 25,
     "+0900": 54,
@@ -1274,13 +1276,13 @@
     "-0200": 1,
     "-0300": 10,
     "-0400": 6461,
-    "-0500": 3423,
+    "-0500": 3443,
     "-0600": 187,
     "-0700": 189,
     "-0800": 57
   },
   "source_lines": {
-    "added": 1794652,
-    "current": 806172
+    "added": 1797368,
+    "current": 808540
   }
 }

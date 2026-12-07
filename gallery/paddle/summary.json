@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T07:00:21+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T07:00:41+00:00",
   "name": "PaddlePaddle",
   "report_path": "index.html",
   "first_commit": "2016-08-29 14:32:53",
-  "last_commit": "2026-11-27 11:27:33",
-  "age_days": 3742,
-  "active_days": 3328,
-  "total_commits": 58252,
+  "last_commit": "2026-12-07 05:11:45",
+  "age_days": 3752,
+  "active_days": 3334,
+  "total_commits": 58264,
   "total_authors": 1237,
-  "active_authors_12mo": 164,
-  "commits_last_12mo": 1782,
-  "total_files": 15644,
-  "total_lines": 3623996,
-  "lines_added": 7861579,
-  "lines_removed": 4236956,
+  "active_authors_12mo": 159,
+  "commits_last_12mo": 1463,
+  "total_files": 15648,
+  "total_lines": 3627058,
+  "lines_added": 7866475,
+  "lines_removed": 4238790,
   "total_tags": 12,
   "era": "quiet",
   "top_authors": [
@@ -41,21 +41,22 @@
     }
   ],
   "author_commits": {
-    "ZhenxingLi": 84,
-    "zhengshengning": 111,
+    "AlAuAu": 15,
+    "SUN Dong": 141,
+    "LxG_01": 5,
+    "liym27": 211,
+    "Difer": 56,
+    "zhengshengning": 112,
+    "ZhenxingLi": 87,
+    "Haze188 \u704f\u5586": 10,
     "Wang Shigure": 8,
-    "AlAuAu": 13,
     "Liumengyuan": 5,
     "sneaxiy": 861,
     "omoYang": 36,
     "Kafka-Hatsune": 1,
-    "liym27": 210,
     "Xiangrui Yu": 18,
-    "Difer": 55,
     "Ray961123": 8,
     "Chen Zhiyang": 133,
-    "LxG_01": 3,
-    "SUN Dong": 140,
     "yuweivvv": 1,
     "liuruyan": 157,
     "feixi": 44,
@@ -73,7 +74,6 @@
     "Paddle-Bot": 1,
     "gouzil": 415,
     "Nyakku Shigure": 881,
-    "Haze188 \u704f\u5586": 9,
     "Wennie396": 23,
     "\u82cd\u5929\u8352": 36,
     "yong yao": 1,
@@ -1290,19 +1290,18 @@
     "2023": 6440,
     "2024": 6646,
     "2025": 4381,
-    "2026": 1451
+    "2026": 1463
   },
   "ai_assisted": {
-    "commits": 153,
+    "commits": 156,
     "authored": 0,
     "assistants": {
-      "Claude": 73,
+      "Claude": 76,
       "GitHub Copilot": 67,
       "Codex": 17,
       "Cursor": 1
     },
     "by_month": {
-      "2024-12": 3,
       "2025-01": 0,
       "2025-02": 1,
       "2025-03": 3,
@@ -1325,10 +1324,10 @@
       "2026-08": 2,
       "2026-09": 2,
       "2026-10": 4,
-      "2026-11": 7
+      "2026-11": 7,
+      "2026-12": 3
     },
     "commits_by_month": {
-      "2024-12": 518,
       "2025-01": 314,
       "2025-02": 248,
       "2025-03": 402,
@@ -1351,35 +1350,36 @@
       "2026-08": 54,
       "2026-09": 47,
       "2026-10": 47,
-      "2026-11": 41
+      "2026-11": 41,
+      "2026-12": 12
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 58252,
+    "commits": 58264,
     "by_kind": {
-      "organization": 23087,
+      "organization": 23093,
       "one_person": 532,
-      "personal": 18168,
-      "hidden": 16328,
+      "personal": 18171,
+      "hidden": 16331,
       "unknown": 135,
       "bot": 2
     },
     "organization_count": 11,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "baidu.com",
-        "commits": 21188,
-        "commits_last_12mo": 255,
+        "commits": 21194,
+        "commits_last_12mo": 211,
         "addresses": 186,
         "first_commit": "2016-08-31",
-        "last_commit": "2026-11-27"
+        "last_commit": "2026-12-05"
       },
       {
         "organization": "intel.com",
         "commits": 1319,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 44,
         "first_commit": "2017-07-18",
         "last_commit": "2025-12-25"
@@ -1435,7 +1435,7 @@
       {
         "organization": "kunlunxin.com",
         "commits": 12,
-        "commits_last_12mo": 5,
+        "commits_last_12mo": 0,
         "addresses": 2,
         "first_commit": "2025-09-28",
         "last_commit": "2025-12-30"
@@ -1515,25 +1515,25 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 28,
+        "organization": 34,
         "one_person": 0,
-        "personal": 9,
-        "hidden": 50,
+        "personal": 12,
+        "hidden": 53,
         "unknown": 0,
         "bot": 1
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1782,
-    "authors": 164,
-    "new_authors": 66,
-    "half_of_commits": 9
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1463,
+    "authors": 135,
+    "new_authors": 46,
+    "half_of_commits": 8
   },
   "humans": {
-    "commits": 58250,
+    "commits": 58262,
     "commits_by_year": {
       "2016": 1423,
       "2017": 9090,
@@ -1545,9 +1545,9 @@
       "2023": 6440,
       "2024": 6646,
       "2025": 4381,
-      "2026": 1450
+      "2026": 1462
     },
-    "active_days": 3328
+    "active_days": 3334
   },
   "timezones": {
     "+0000": 2308,
@@ -1559,7 +1559,7 @@
     "+0530": 21,
     "+0600": 1,
     "+0700": 1,
-    "+0800": 50434,
+    "+0800": 50446,
     "+0900": 6,
     "+1400": 9,
     "-0400": 100,
@@ -1569,7 +1569,7 @@
     "-0800": 937
   },
   "source_lines": {
-    "added": 8074658,
-    "current": 3623996
+    "added": 8079554,
+    "current": 3627058
   }
 }

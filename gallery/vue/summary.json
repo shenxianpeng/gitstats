@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:57:16+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:57:14+00:00",
   "name": "Vue",
   "report_path": "index.html",
   "first_commit": "2018-09-19 15:35:38",
-  "last_commit": "2026-11-30 01:13:53",
-  "age_days": 2994,
-  "active_days": 1251,
-  "total_commits": 7311,
-  "total_authors": 653,
-  "active_authors_12mo": 109,
-  "commits_last_12mo": 463,
-  "total_files": 704,
-  "total_lines": 186563,
-  "lines_added": 484864,
-  "lines_removed": 279903,
-  "total_tags": 269,
+  "last_commit": "2026-12-06 00:36:10",
+  "age_days": 3000,
+  "active_days": 1257,
+  "total_commits": 7351,
+  "total_authors": 659,
+  "active_authors_12mo": 115,
+  "commits_last_12mo": 475,
+  "total_files": 705,
+  "total_lines": 188775,
+  "lines_added": 488125,
+  "lines_removed": 281067,
+  "total_tags": 270,
   "era": "steady",
   "top_authors": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "edison",
-      "commits": 408
+      "commits": 422
     },
     {
       "name": "Kevin Deng \u4e09\u54b2\u667a\u5b50",
@@ -41,11 +41,20 @@
     }
   ],
   "author_commits": {
-    "edison": 408,
+    "edison": 422,
+    "btea": 27,
+    "Ruslana Avramova": 1,
+    "Lazizbek Ergashev": 4,
+    "\u00d6nderhan \u0130\u015fleko\u011flu": 13,
+    "Merlijn van den Berg": 2,
+    "Wei-Lun Li": 1,
+    "Valentin": 6,
+    "Shuvro Roy": 1,
+    "Mantas Kantautas": 2,
+    "Ngo Quoc Viet": 1,
     "Kevin.Liao": 1,
     "Jackie Xia": 1,
     "soreavis": 1,
-    "Valentin": 3,
     "Eduardo San Martin Morote": 26,
     "danyadev": 2,
     "\u54c8\u57fa\u7c73": 1,
@@ -56,20 +65,17 @@
     "KevinZhou": 1,
     "Abderrahmane Messaadi": 1,
     "Max": 2,
-    "\u00d6nderhan \u0130\u015fleko\u011flu": 9,
     "Maksym Lyskov": 2,
     "JoaoMarcos44": 1,
     "Dylan Pulver": 1,
     "Alexander Lichter": 1,
     "Junpei Zhang": 1,
     "Robby Russell": 1,
-    "btea": 25,
     "Luke Nelson": 2,
     "Parsa Jiravand": 3,
     "patienry": 2,
     "Checo": 1,
     "Mansurkhoja Temirkhojaev": 1,
-    "Lazizbek Ergashev": 3,
     "Kazuki Miyazaki": 1,
     "Maciej Bak": 1,
     "Alexandre Kohler": 1,
@@ -704,14 +710,13 @@
     "2023": 867,
     "2024": 1027,
     "2025": 372,
-    "2026": 435
+    "2026": 475
   },
   "ai_assisted": {
     "commits": 0,
     "authored": 0,
     "assistants": {},
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -734,10 +739,10 @@
       "2026-08": 0,
       "2026-09": 0,
       "2026-10": 0,
-      "2026-11": 0
+      "2026-11": 0,
+      "2026-12": 0
     },
     "commits_by_month": {
-      "2024-12": 18,
       "2025-01": 23,
       "2025-02": 23,
       "2025-03": 31,
@@ -760,30 +765,31 @@
       "2026-08": 42,
       "2026-09": 29,
       "2026-10": 39,
-      "2026-11": 74
+      "2026-11": 75,
+      "2026-12": 39
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7311,
+    "commits": 7351,
     "by_kind": {
-      "organization": 259,
+      "organization": 272,
       "one_person": 299,
-      "personal": 5055,
-      "hidden": 578,
+      "personal": 5070,
+      "hidden": 582,
       "unknown": 0,
-      "bot": 1120
+      "bot": 1128
     },
     "organization_count": 2,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "vuejs.org",
-        "commits": 253,
-        "commits_last_12mo": 43,
+        "commits": 266,
+        "commits_last_12mo": 56,
         "addresses": 2,
         "first_commit": "2024-06-22",
-        "last_commit": "2026-11-30"
+        "last_commit": "2026-12-06"
       },
       {
         "organization": "bytedance.com",
@@ -852,25 +858,25 @@
         "bot": 27
       },
       "2026-Q4": {
-        "organization": 36,
+        "organization": 49,
         "one_person": 11,
-        "personal": 31,
-        "hidden": 16,
+        "personal": 46,
+        "hidden": 20,
         "unknown": 0,
-        "bot": 19
+        "bot": 27
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 327,
-    "authors": 109,
-    "new_authors": 83,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 340,
+    "authors": 110,
+    "new_authors": 84,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 6191,
+    "commits": 6223,
     "commits_by_year": {
       "2018": 223,
       "2019": 961,
@@ -880,24 +886,24 @@
       "2023": 786,
       "2024": 831,
       "2025": 243,
-      "2026": 308
+      "2026": 340
     },
-    "active_days": 1119
+    "active_days": 1125
   },
   "timezones": {
     "+0000": 500,
     "+0100": 264,
-    "+0200": 190,
-    "+0300": 94,
+    "+0200": 195,
+    "+0300": 101,
     "+0330": 3,
     "+0400": 6,
-    "+0500": 10,
+    "+0500": 11,
     "+0530": 38,
-    "+0600": 4,
+    "+0600": 5,
     "+0630": 1,
-    "+0700": 11,
-    "+0800": 3494,
-    "+0900": 60,
+    "+0700": 12,
+    "+0800": 3516,
+    "+0900": 61,
     "+1000": 5,
     "+1100": 8,
     "+1300": 2,
@@ -906,10 +912,10 @@
     "-0500": 634,
     "-0600": 14,
     "-0700": 43,
-    "-0800": 7
+    "-0800": 9
   },
   "source_lines": {
-    "added": 350157,
-    "current": 186563
+    "added": 352603,
+    "current": 188775
   }
 }

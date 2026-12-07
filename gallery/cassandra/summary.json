@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:57:30+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:57:16+00:00",
   "name": "Apache Cassandra",
   "report_path": "index.html",
   "first_commit": "2009-03-02 07:57:22",
-  "last_commit": "2026-11-27 11:22:29",
-  "age_days": 6480,
-  "active_days": 4900,
-  "total_commits": 32680,
+  "last_commit": "2026-12-06 00:58:17",
+  "age_days": 6488,
+  "active_days": 4905,
+  "total_commits": 32713,
   "total_authors": 593,
-  "active_authors_12mo": 90,
-  "commits_last_12mo": 1143,
-  "total_files": 8868,
-  "total_lines": 2026941,
-  "lines_added": 3728163,
-  "lines_removed": 1678797,
+  "active_authors_12mo": 87,
+  "commits_last_12mo": 1120,
+  "total_files": 8872,
+  "total_lines": 2029137,
+  "lines_added": 3730497,
+  "lines_removed": 1678935,
   "total_tags": 250,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Brandon Williams",
-      "commits": 3038
+      "commits": 3048
     },
     {
       "name": "Sylvain Lebresne",
@@ -41,22 +41,25 @@
     }
   ],
   "author_commits": {
+    "Francisco Guerrero": 119,
+    "Caleb Rackliffe": 301,
+    "David Capwell": 361,
+    "Jeremiah Jordan": 27,
+    "Brandon Williams": 3048,
+    "Lukasz Antoniak": 6,
+    "Aparna Naik": 4,
     "Stefan Miklosovic": 1185,
     "Dmitry Konstantinov": 231,
-    "Francisco Guerrero": 109,
     "Arvind Kandpal": 27,
     "Perfloop Agent": 1,
     "Rishabh Saraswat": 4,
     "Alan Wang": 13,
     "Jon Meredith": 121,
-    "Caleb Rackliffe": 298,
     "Benedict Elliott Smith": 810,
-    "Brandon Williams": 3038,
     "tommy stendahl": 9,
     "Bernardo Botella": 27,
     "Sam Tunnicliffe": 633,
     "nivy": 13,
-    "David Capwell": 359,
     "Hugo de Sousa Pereira": 1,
     "Marcus Eriksson": 1252,
     "mck": 1034,
@@ -74,7 +77,6 @@
     "Alexandre Viau": 3,
     "Yash Nasery": 1,
     "Pranav Shenoy": 4,
-    "Jeremiah Jordan": 23,
     "bharathbikkavolu": 1,
     "Johnny Miller": 3,
     "Jon Haddad": 35,
@@ -88,7 +90,6 @@
     "Minal Kyada": 6,
     "viktoriiakotovets": 1,
     "Sunil Ramchandra Pawar": 11,
-    "Aparna Naik": 3,
     "samlightfoot": 12,
     "Matt Byrd": 13,
     "Terry Moschou": 1,
@@ -145,7 +146,6 @@
     "Yaman Ziadeh": 2,
     "Nitsan Wakart": 1,
     "Abe Ratnofsky": 17,
-    "Lukasz Antoniak": 3,
     "Arra, Praveen R": 3,
     "Miko\u0142aj Diakowski": 1,
     "Valery Baranov": 1,
@@ -653,19 +653,18 @@
     "2023": 1367,
     "2024": 945,
     "2025": 1008,
-    "2026": 1087
+    "2026": 1120
   },
   "ai_assisted": {
-    "commits": 26,
+    "commits": 27,
     "authored": 0,
     "assistants": {
-      "Claude": 23,
+      "Claude": 24,
       "Codex": 1,
       "GitHub Copilot": 1,
       "Unnamed assistant": 1
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -688,10 +687,10 @@
       "2026-08": 9,
       "2026-09": 9,
       "2026-10": 2,
-      "2026-11": 2
+      "2026-11": 2,
+      "2026-12": 1
     },
     "commits_by_month": {
-      "2024-12": 36,
       "2025-01": 137,
       "2025-02": 117,
       "2025-03": 133,
@@ -714,30 +713,31 @@
       "2026-08": 140,
       "2026-09": 125,
       "2026-10": 153,
-      "2026-11": 120
+      "2026-11": 121,
+      "2026-12": 32
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 32680,
+    "commits": 32713,
     "by_kind": {
-      "organization": 25559,
+      "organization": 25585,
       "one_person": 2504,
-      "personal": 4512,
+      "personal": 4519,
       "hidden": 84,
       "unknown": 21,
       "bot": 0
     },
     "organization_count": 29,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 20407,
-        "commits_last_12mo": 709,
+        "commits": 20433,
+        "commits_last_12mo": 702,
         "addresses": 58,
         "first_commit": "2009-03-02",
-        "last_commit": "2026-11-27"
+        "last_commit": "2026-12-06"
       },
       {
         "organization": "datastax.com",
@@ -750,7 +750,7 @@
       {
         "organization": "apple.com",
         "commits": 625,
-        "commits_last_12mo": 33,
+        "commits_last_12mo": 28,
         "addresses": 45,
         "first_commit": "2012-10-16",
         "last_commit": "2026-11-03"
@@ -822,7 +822,7 @@
       {
         "organization": "bloomberg.net",
         "commits": 13,
-        "commits_last_12mo": 2,
+        "commits_last_12mo": 1,
         "addresses": 5,
         "first_commit": "2021-12-12",
         "last_commit": "2026-05-07"
@@ -918,7 +918,7 @@
       {
         "organization": "intel.com",
         "commits": 3,
-        "commits_last_12mo": 1,
+        "commits_last_12mo": 0,
         "addresses": 2,
         "first_commit": "2018-04-11",
         "last_commit": "2025-12-04"
@@ -1022,9 +1022,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 165,
+        "organization": 191,
         "one_person": 12,
-        "personal": 96,
+        "personal": 103,
         "hidden": 0,
         "unknown": 0,
         "bot": 0
@@ -1032,15 +1032,15 @@
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1143,
-    "authors": 90,
-    "new_authors": 33,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 1120,
+    "authors": 83,
+    "new_authors": 32,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 32680,
+    "commits": 32713,
     "commits_by_year": {
       "2009": 1025,
       "2010": 1862,
@@ -1059,13 +1059,13 @@
       "2023": 1367,
       "2024": 945,
       "2025": 1008,
-      "2026": 1087
+      "2026": 1120
     },
-    "active_days": 4900
+    "active_days": 4905
   },
   "timezones": {
     "+0000": 6821,
-    "+0100": 5061,
+    "+0100": 5064,
     "+0200": 4839,
     "+0300": 1404,
     "+0400": 24,
@@ -1083,12 +1083,12 @@
     "-0300": 86,
     "-0400": 2113,
     "-0500": 6313,
-    "-0600": 2433,
+    "-0600": 2450,
     "-0700": 1800,
-    "-0800": 898
+    "-0800": 911
   },
   "source_lines": {
-    "added": 3844039,
-    "current": 2026941
+    "added": 3846399,
+    "current": 2029137
   }
 }

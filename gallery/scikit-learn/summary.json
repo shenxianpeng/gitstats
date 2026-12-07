@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:51:19+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:51:13+00:00",
   "name": "scikit-learn",
   "report_path": "index.html",
   "first_commit": "2010-01-05 13:26:32",
-  "last_commit": "2026-11-28 17:22:44",
-  "age_days": 6172,
-  "active_days": 5156,
-  "total_commits": 34217,
-  "total_authors": 3383,
-  "active_authors_12mo": 191,
-  "commits_last_12mo": 1021,
-  "total_files": 1897,
-  "total_lines": 575898,
-  "lines_added": 2942648,
-  "lines_removed": 2363146,
+  "last_commit": "2026-12-06 16:01:03",
+  "age_days": 6180,
+  "active_days": 5163,
+  "total_commits": 34246,
+  "total_authors": 3393,
+  "active_authors_12mo": 200,
+  "commits_last_12mo": 981,
+  "total_files": 1912,
+  "total_lines": 578987,
+  "lines_added": 2947499,
+  "lines_removed": 2364904,
   "total_tags": 25,
   "era": "steady",
   "top_authors": [
@@ -41,24 +41,35 @@
     }
   ],
   "author_commits": {
-    "Christian Lorentzen": 310,
+    "Unique Shrestha": 2,
+    "Arthur Lacote": 82,
+    "Owais Junedi": 1,
+    "Chris Buckminster": 1,
+    "Tanmay Saini": 1,
+    "Tim Head": 130,
+    "Christian Lorentzen": 313,
+    "Florent": 1,
+    "weekin": 1,
+    "\u77f3\u5168\u6d9b": 1,
+    "Virgil Chan": 29,
+    "Lucy Liu": 269,
+    "VATHSAN": 1,
+    "Jihane Vall": 1,
+    "Sujair Ibrahim": 1,
+    "Itamar Turner-Trauring": 17,
+    "Malek Ben Salah": 1,
+    "Fran\u00e7ois Paugam": 50,
     "Olivier Grisel": 2586,
     "Romain Clement": 1,
-    "Lucy Liu": 267,
     "Lau": 1,
-    "Tim Head": 128,
     "Gleb Popov": 1,
     "Anne Beyer": 67,
     "Direk Kakkar": 1,
     "Dea Mar\u00eda L\u00e9on": 73,
-    "Arthur Lacote": 76,
     "JAYANT DUBEY": 1,
     "david-cortes-intel": 5,
-    "Fran\u00e7ois Paugam": 49,
     "J\u00e9r\u00e9mie du Boisberranger": 529,
     "Loic Esteve": 659,
-    "Virgil Chan": 28,
-    "Itamar Turner-Trauring": 15,
     "Dongjin Choi": 1,
     "Josef Affourtit": 4,
     "scikit-learn-bot": 540,
@@ -216,7 +227,6 @@
     "GarimaGarg222": 1,
     "Bharat Raghunathan": 25,
     "Levente Csibi": 1,
-    "Unique Shrestha": 1,
     "Bodhi Russell Silberling": 3,
     "ABHISHEK": 1,
     "Albert Dorador Chalar": 1,
@@ -3442,18 +3452,17 @@
     "2023": 1349,
     "2024": 1268,
     "2025": 1237,
-    "2026": 952
+    "2026": 981
   },
   "ai_assisted": {
-    "commits": 31,
+    "commits": 35,
     "authored": 3,
     "assistants": {
-      "Claude": 19,
+      "Claude": 23,
       "Cursor": 8,
       "GitHub Copilot": 6
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -3476,10 +3485,10 @@
       "2026-08": 1,
       "2026-09": 1,
       "2026-10": 5,
-      "2026-11": 20
+      "2026-11": 20,
+      "2026-12": 4
     },
     "commits_by_month": {
-      "2024-12": 72,
       "2025-01": 100,
       "2025-02": 77,
       "2025-03": 97,
@@ -3502,22 +3511,23 @@
       "2026-08": 77,
       "2026-09": 62,
       "2026-10": 70,
-      "2026-11": 115
+      "2026-11": 123,
+      "2026-12": 21
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 34217,
+    "commits": 34246,
     "by_kind": {
       "organization": 8790,
-      "one_person": 8379,
-      "personal": 13585,
-      "hidden": 3404,
+      "one_person": 8382,
+      "personal": 13604,
+      "hidden": 3410,
       "unknown": 38,
-      "bot": 21
+      "bot": 22
     },
     "organization_count": 55,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "inria.fr",
@@ -3546,7 +3556,7 @@
       {
         "organization": "probabl.ai",
         "commits": 289,
-        "commits_last_12mo": 61,
+        "commits_last_12mo": 60,
         "addresses": 8,
         "first_commit": "2024-02-10",
         "last_commit": "2026-11-23"
@@ -4019,24 +4029,24 @@
       },
       "2026-Q4": {
         "organization": 5,
-        "one_person": 10,
-        "personal": 144,
-        "hidden": 24,
+        "one_person": 13,
+        "personal": 163,
+        "hidden": 30,
         "unknown": 0,
-        "bot": 2
+        "bot": 3
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 1015,
-    "authors": 190,
-    "new_authors": 136,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 974,
+    "authors": 197,
+    "new_authors": 142,
     "half_of_commits": 7
   },
   "humans": {
-    "commits": 34196,
+    "commits": 34224,
     "commits_by_year": {
       "2010": 2604,
       "2011": 4913,
@@ -4054,41 +4064,41 @@
       "2023": 1349,
       "2024": 1262,
       "2025": 1230,
-      "2026": 946
+      "2026": 974
     },
-    "active_days": 5156
+    "active_days": 5163
   },
   "timezones": {
-    "+0000": 1119,
-    "+0100": 8494,
+    "+0000": 1120,
+    "+0100": 8510,
     "+0200": 11673,
     "+0300": 941,
     "+0330": 24,
     "+0400": 28,
     "+0430": 13,
     "+0500": 139,
-    "+0530": 1180,
-    "+0545": 2,
+    "+0530": 1184,
+    "+0545": 3,
     "+0600": 35,
     "+0700": 16,
-    "+0800": 804,
+    "+0800": 805,
     "+0900": 945,
     "+1000": 756,
     "+1030": 1,
-    "+1100": 537,
+    "+1100": 539,
     "+1200": 5,
     "+1300": 27,
     "-0200": 20,
     "-0300": 250,
     "-0400": 2797,
-    "-0500": 1749,
+    "-0500": 1752,
     "-0600": 189,
     "-0700": 1630,
-    "-0800": 822,
+    "-0800": 823,
     "-1000": 21
   },
   "source_lines": {
-    "added": 3709109,
-    "current": 575898
+    "added": 3713853,
+    "current": 578987
   }
 }

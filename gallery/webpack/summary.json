@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:58:49+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:59:33+00:00",
   "name": "webpack",
   "report_path": "index.html",
   "first_commit": "2012-03-10 12:11:23",
-  "last_commit": "2026-11-30 05:33:25",
-  "age_days": 5378,
-  "active_days": 3293,
-  "total_commits": 20799,
-  "total_authors": 944,
-  "active_authors_12mo": 56,
-  "commits_last_12mo": 2573,
-  "total_files": 69745,
-  "total_lines": 1024600,
-  "lines_added": 3313586,
-  "lines_removed": 1484045,
+  "last_commit": "2026-12-07 05:40:16",
+  "age_days": 5385,
+  "active_days": 3300,
+  "total_commits": 20959,
+  "total_authors": 947,
+  "active_authors_12mo": 59,
+  "commits_last_12mo": 2680,
+  "total_files": 105828,
+  "total_lines": 1077402,
+  "lines_added": 5500578,
+  "lines_removed": 2776498,
   "total_tags": 655,
   "era": "surge",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Alexander Akait",
-      "commits": 3569
+      "commits": 3696
     },
     {
       "name": "Sean Larkin",
@@ -41,15 +41,18 @@
     }
   ],
   "author_commits": {
-    "Alexander Akait": 3569,
-    "Raj Aryan": 130,
-    "Shuvagata": 5,
-    "Xiao": 177,
+    "Alexander Akait": 3696,
+    "Xiao": 183,
+    "ItsAbir005": 2,
+    "Raj Aryan": 135,
+    "hai-x": 230,
+    "Martin Jesper Low Madsen": 1,
+    "Mohammed Siddiq": 1,
+    "Shuvagata": 9,
     "Sparsh Tyagi": 1,
     "Gal Be": 1,
     "CPunisher": 1,
     "Divyansh Patel": 1,
-    "hai-x": 228,
     "Richard Crovern": 1,
     "Prakash Meena": 2,
     "Lucas Pereira": 1,
@@ -1001,18 +1004,17 @@
     "2023": 1153,
     "2024": 1152,
     "2025": 681,
-    "2026": 2520
+    "2026": 2680
   },
   "ai_assisted": {
-    "commits": 508,
+    "commits": 585,
     "authored": 2,
     "assistants": {
-      "Claude": 478,
-      "GitHub Copilot": 24,
+      "Claude": 545,
+      "GitHub Copilot": 34,
       "CodeRabbit": 8
     },
     "by_month": {
-      "2024-12": 0,
       "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
@@ -1035,10 +1037,10 @@
       "2026-08": 2,
       "2026-09": 30,
       "2026-10": 219,
-      "2026-11": 224
+      "2026-11": 236,
+      "2026-12": 65
     },
     "commits_by_month": {
-      "2024-12": 25,
       "2025-01": 1,
       "2025-02": 34,
       "2025-03": 49,
@@ -1061,22 +1063,23 @@
       "2026-08": 238,
       "2026-09": 383,
       "2026-10": 554,
-      "2026-11": 520
+      "2026-11": 541,
+      "2026-12": 139
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 20799,
+    "commits": 20959,
     "by_kind": {
       "organization": 331,
-      "one_person": 1493,
-      "personal": 14295,
-      "hidden": 3023,
+      "one_person": 1494,
+      "personal": 14306,
+      "hidden": 3159,
       "unknown": 6,
-      "bot": 1651
+      "bot": 1663
     },
     "organization_count": 15,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "microsoft.com",
@@ -1258,24 +1261,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 6,
-        "personal": 105,
-        "hidden": 895,
+        "one_person": 7,
+        "personal": 116,
+        "hidden": 1031,
         "unknown": 0,
-        "bot": 68
+        "bot": 80
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 2311,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 2419,
     "authors": 56,
     "new_authors": 45,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 19148,
+    "commits": 19296,
     "commits_by_year": {
       "2012": 274,
       "2013": 306,
@@ -1291,22 +1294,22 @@
       "2023": 1088,
       "2024": 1053,
       "2025": 587,
-      "2026": 2271
+      "2026": 2419
     },
-    "active_days": 3161
+    "active_days": 3168
   },
   "timezones": {
-    "+0000": 1417,
+    "+0000": 1422,
     "+0100": 4713,
     "+0200": 6309,
-    "+0300": 4342,
+    "+0300": 4471,
     "+0330": 1,
     "+0400": 38,
     "+0500": 7,
-    "+0530": 734,
+    "+0530": 746,
     "+0600": 1,
     "+0700": 56,
-    "+0800": 928,
+    "+0800": 936,
     "+0900": 100,
     "+1000": 81,
     "+1100": 334,
@@ -1314,13 +1317,13 @@
     "-0200": 5,
     "-0300": 22,
     "-0400": 224,
-    "-0500": 430,
-    "-0600": 221,
+    "-0500": 435,
+    "-0600": 222,
     "-0700": 628,
     "-0800": 206
   },
   "source_lines": {
-    "added": 2153720,
-    "current": 1024600
+    "added": 2221998,
+    "current": 1077402
   }
 }

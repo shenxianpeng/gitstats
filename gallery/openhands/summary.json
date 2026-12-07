@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev1",
-  "generated_at": "2026-11-30T06:52:48+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev3",
+  "generated_at": "2026-12-07T06:52:51+00:00",
   "name": "OpenHands",
   "report_path": "index.html",
   "first_commit": "2024-03-13 03:36:30",
-  "last_commit": "2026-11-29 21:30:49",
-  "age_days": 992,
-  "active_days": 942,
-  "total_commits": 9276,
-  "total_authors": 595,
-  "active_authors_12mo": 213,
-  "commits_last_12mo": 3677,
-  "total_files": 3047,
-  "total_lines": 617889,
-  "lines_added": 2335536,
-  "lines_removed": 1694053,
-  "total_tags": 119,
+  "last_commit": "2026-12-07 01:30:12",
+  "age_days": 999,
+  "active_days": 950,
+  "total_commits": 9363,
+  "total_authors": 603,
+  "active_authors_12mo": 219,
+  "commits_last_12mo": 3578,
+  "total_files": 3108,
+  "total_lines": 631906,
+  "lines_added": 2353117,
+  "lines_removed": 1697512,
+  "total_tags": 121,
   "era": "peak",
   "top_authors": [
     {
       "name": "Hiep",
-      "commits": 734
+      "commits": 737
     },
     {
       "name": "Engel Nyst",
-      "commits": 671
+      "commits": 688
     },
     {
       "name": "Tim O'Farrell",
-      "commits": 667
+      "commits": 668
     },
     {
       "name": "Xingyao Wang",
@@ -41,33 +41,41 @@
     }
   ],
   "author_commits": {
-    "Engel Nyst": 671,
+    "GouraV": 1,
+    "TZ11": 2,
+    "Vasco Schiavo": 134,
+    "Baruch Jacob Niebloom": 3,
+    "Engel Nyst": 688,
+    "Alex Tumanov": 1,
+    "Yuchuan He": 2,
+    "Graham Neubig": 510,
+    "Alaettin Sakcali": 1,
+    "Alona": 149,
+    "\ud83d\udc3e smolpaws": 41,
+    "Rohit Malhotra": 536,
+    "Hiep": 737,
+    "John-Mason P. Shackelford": 35,
+    "James Van Daele": 1,
+    "Tim O'Farrell": 668,
+    "ella-ai-labs": 1,
+    "ShiHuiwen-creat": 1,
+    "Aniket chavan": 1,
+    "Shanmukh Dheekonda": 1,
+    "Leizhen Zhang": 3,
     "simonrosenberg": 98,
-    "TZ11": 1,
     "Berat \u00d6lmez": 1,
     "Fahim": 1,
-    "Hiep": 734,
     "Devin": 18,
-    "Graham Neubig": 509,
-    "Rohit Malhotra": 534,
     "Liang Xu": 10,
-    "John-Mason P. Shackelford": 28,
-    "Leizhen Zhang": 2,
     "SaltGardenia": 4,
-    "Tim O'Farrell": 667,
-    "Vasco Schiavo": 132,
-    "Alona": 148,
     "Irhas Abdul Rosyid": 3,
     "Kailasnath T": 1,
     "dylan": 3,
     "OpenHands": 85,
     "TINGyu123644": 1,
-    "Baruch Jacob Niebloom": 2,
-    "Yuchuan He": 1,
     "Su": 1,
     "OpenHands Bot": 80,
     "Marcello Pichini": 1,
-    "\ud83d\udc3e smolpaws": 37,
     "Bin MingQing": 1,
     "Mohit Singh": 2,
     "Yunus Arda G\u00fcney": 1,
@@ -640,14 +648,14 @@
   "commits_by_year": {
     "2024": 2995,
     "2025": 2790,
-    "2026": 3491
+    "2026": 3578
   },
   "ai_assisted": {
-    "commits": 2701,
+    "commits": 2723,
     "authored": 17,
     "assistants": {
-      "OpenHands": 2442,
-      "Claude": 246,
+      "OpenHands": 2459,
+      "Claude": 252,
       "Cursor": 38,
       "GitHub Copilot": 5,
       "Codex": 4,
@@ -656,7 +664,6 @@
       "Jules": 1
     },
     "by_month": {
-      "2024-12": 44,
       "2025-01": 38,
       "2025-02": 38,
       "2025-03": 87,
@@ -679,10 +686,10 @@
       "2026-08": 63,
       "2026-09": 161,
       "2026-10": 161,
-      "2026-11": 137
+      "2026-11": 147,
+      "2026-12": 12
     },
     "commits_by_month": {
-      "2024-12": 275,
       "2025-01": 298,
       "2025-02": 207,
       "2025-03": 245,
@@ -705,30 +712,31 @@
       "2026-08": 179,
       "2026-09": 250,
       "2026-10": 454,
-      "2026-11": 449
+      "2026-11": 469,
+      "2026-12": 67
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9276,
+    "commits": 9363,
     "by_kind": {
-      "organization": 1043,
-      "one_person": 1183,
-      "personal": 3445,
-      "hidden": 2311,
+      "organization": 1044,
+      "one_person": 1187,
+      "personal": 3479,
+      "hidden": 2322,
       "unknown": 0,
-      "bot": 1294
+      "bot": 1331
     },
     "organization_count": 1,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "openhands.dev",
-        "commits": 1043,
-        "commits_last_12mo": 528,
+        "commits": 1044,
+        "commits_last_12mo": 517,
         "addresses": 11,
         "first_commit": "2024-08-28",
-        "last_commit": "2026-11-19"
+        "last_commit": "2026-12-03"
       }
     ],
     "quarters": {
@@ -789,58 +797,58 @@
         "bot": 88
       },
       "2026-Q4": {
-        "organization": 111,
-        "one_person": 41,
-        "personal": 429,
-        "hidden": 138,
+        "organization": 112,
+        "one_person": 45,
+        "personal": 463,
+        "hidden": 149,
         "unknown": 0,
-        "bot": 184
+        "bot": 221
       }
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 3286,
-    "authors": 213,
-    "new_authors": 190,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 3171,
+    "authors": 204,
+    "new_authors": 178,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 7982,
+    "commits": 8032,
     "commits_by_year": {
       "2024": 2270,
       "2025": 2591,
-      "2026": 3121
+      "2026": 3171
     },
-    "active_days": 942
+    "active_days": 950
   },
   "timezones": {
-    "+0000": 455,
-    "+0100": 468,
+    "+0000": 457,
+    "+0100": 491,
     "+0200": 1100,
-    "+0300": 106,
+    "+0300": 107,
     "+0330": 5,
     "+0400": 388,
     "+0500": 3,
-    "+0530": 254,
+    "+0530": 257,
     "+0545": 5,
     "+0600": 1,
-    "+0700": 820,
-    "+0800": 779,
+    "+0700": 823,
+    "+0800": 782,
     "+0900": 54,
     "+1000": 2,
     "+1100": 2,
     "+1300": 1,
-    "-0300": 67,
+    "-0300": 82,
     "-0400": 2094,
-    "-0500": 1251,
-    "-0600": 547,
+    "-0500": 1285,
+    "-0600": 550,
     "-0700": 781,
     "-0800": 93
   },
   "source_lines": {
-    "added": 1914903,
-    "current": 617889
+    "added": 1931488,
+    "current": 631906
   }
 }
