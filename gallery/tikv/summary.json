@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:56:17+00:00",
+  "generated_at": "2026-12-14T13:04:36+00:00",
   "name": "TiKV",
   "report_path": "index.html",
   "first_commit": "2016-01-07 05:02:04",
-  "last_commit": "2026-12-07 06:11:16",
-  "age_days": 3988,
-  "active_days": 2617,
-  "total_commits": 8563,
-  "total_authors": 477,
-  "active_authors_12mo": 68,
-  "commits_last_12mo": 212,
+  "last_commit": "2026-12-11 04:29:55",
+  "age_days": 3991,
+  "active_days": 2620,
+  "total_commits": 8568,
+  "total_authors": 478,
+  "active_authors_12mo": 69,
+  "commits_last_12mo": 217,
   "total_files": 1557,
-  "total_lines": 849403,
-  "lines_added": 1613435,
-  "lines_removed": 753794,
+  "total_lines": 852015,
+  "lines_added": 1616398,
+  "lines_removed": 754120,
   "total_tags": 47,
   "era": "quiet",
   "top_authors": [
@@ -41,6 +41,10 @@
     }
   ],
   "author_commits": {
+    "Sanket Kedia": 3,
+    "Ziqian Qin": 49,
+    "Jiong": 2,
+    "NewbieOrange": 1,
     "lucasliang": 127,
     "Artem Danilov": 6,
     "ris": 8,
@@ -57,18 +61,15 @@
     "Neil Shen": 504,
     "YangKeao": 28,
     "Vlad Dmitriev": 5,
-    "Sanket Kedia": 2,
     "Dongpo Liu": 10,
     "expxiaoli": 1,
     "Wenxuan": 236,
-    "Ziqian Qin": 47,
     "Chen YiBo": 1,
     "mayjiang0203": 4,
     "D3Hunter": 1,
     "timzxz": 1,
     "Zhang Haoyuan": 9,
     "Otto Westerlund": 2,
-    "Jiong": 1,
     "Paulo Cabral Sanz": 4,
     "disksing": 286,
     "nhsmw": 3,
@@ -530,7 +531,7 @@
     "2023": 642,
     "2024": 509,
     "2025": 253,
-    "2026": 212
+    "2026": 217
   },
   "ai_assisted": {
     "commits": 4,
@@ -589,17 +590,17 @@
       "2026-09": 12,
       "2026-10": 19,
       "2026-11": 15,
-      "2026-12": 3
+      "2026-12": 8
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8563,
+    "commits": 8568,
     "by_kind": {
       "organization": 1004,
       "one_person": 744,
-      "personal": 5352,
-      "hidden": 1410,
+      "personal": 5356,
+      "hidden": 1411,
       "unknown": 4,
       "bot": 49
     },
@@ -699,8 +700,8 @@
       "2026-Q4": {
         "organization": 1,
         "one_person": 2,
-        "personal": 30,
-        "hidden": 3,
+        "personal": 34,
+        "hidden": 4,
         "unknown": 0,
         "bot": 1
       }
@@ -709,13 +710,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 212,
-    "authors": 67,
-    "new_authors": 29,
-    "half_of_commits": 10
+    "commits": 217,
+    "authors": 68,
+    "new_authors": 30,
+    "half_of_commits": 11
   },
   "humans": {
-    "commits": 8514,
+    "commits": 8519,
     "commits_by_year": {
       "2016": 1887,
       "2017": 703,
@@ -727,9 +728,9 @@
       "2023": 642,
       "2024": 501,
       "2025": 247,
-      "2026": 204
+      "2026": 209
     },
-    "active_days": 2608
+    "active_days": 2611
   },
   "timezones": {
     "+0000": 9,
@@ -738,7 +739,7 @@
     "+0300": 5,
     "+0530": 27,
     "+0700": 4,
-    "+0800": 7695,
+    "+0800": 7699,
     "+0900": 26,
     "+1000": 1,
     "+1200": 27,
@@ -748,10 +749,10 @@
     "-0500": 173,
     "-0600": 58,
     "-0700": 295,
-    "-0800": 106
+    "-0800": 107
   },
   "source_lines": {
-    "added": 1596915,
-    "current": 849403
+    "added": 1599840,
+    "current": 852015
   }
 }

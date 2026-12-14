@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:53:58+00:00",
+  "generated_at": "2026-12-14T13:01:52+00:00",
   "name": "LangChain",
   "report_path": "index.html",
   "first_commit": "2022-10-24 21:51:15",
-  "last_commit": "2026-12-07 04:54:36",
-  "age_days": 1505,
-  "active_days": 1348,
-  "total_commits": 17345,
-  "total_authors": 3602,
-  "active_authors_12mo": 220,
-  "commits_last_12mo": 2325,
-  "total_files": 3318,
-  "total_lines": 518468,
-  "lines_added": 3920539,
-  "lines_removed": 3319357,
-  "total_tags": 1374,
+  "last_commit": "2026-12-13 21:11:58",
+  "age_days": 1511,
+  "active_days": 1354,
+  "total_commits": 17400,
+  "total_authors": 3603,
+  "active_authors_12mo": 212,
+  "commits_last_12mo": 2380,
+  "total_files": 3325,
+  "total_lines": 525288,
+  "lines_added": 3930575,
+  "lines_removed": 3322583,
+  "total_tags": 1383,
   "era": "steady",
   "top_authors": [
     {
@@ -24,16 +24,16 @@
       "commits": 1398
     },
     {
+      "name": "ccurme",
+      "commits": 1237
+    },
+    {
       "name": "Harrison Chase",
       "commits": 1235
     },
     {
-      "name": "ccurme",
-      "commits": 1223
-    },
-    {
       "name": "Mason Daugherty",
-      "commits": 1032
+      "commits": 1039
     },
     {
       "name": "Erick Friis",
@@ -41,23 +41,24 @@
     }
   ],
   "author_commits": {
-    "Mason Daugherty": 1032,
+    "Mason Daugherty": 1039,
+    "Elior Nataf Lackritz": 6,
+    "ccurme": 1237,
+    "Zlatko Duric": 2,
+    "Thushanth Bengre": 11,
+    "Baihao Wang": 9,
+    "Udit Sharma": 1,
     "Sera": 10,
     "Christophe Bornet": 429,
     "KiewanVillatel": 1,
-    "ccurme": 1223,
     "Larry-Osakwe": 1,
     "Mukil Loganathan": 3,
-    "Thushanth Bengre": 6,
     "Aleksandr Filippov": 2,
     "Hunter Lovell": 39,
-    "Baihao Wang": 3,
     "Sydney Runkle": 191,
     "John Kennedy": 25,
     "Sai Annam": 20,
-    "Elior Nataf Lackritz": 2,
     "nm-fireworks": 2,
-    "Zlatko Duric": 1,
     "Caspar Broekhuizen": 4,
     "Ch Revanth reddy": 1,
     "Eugene Yurtsev": 764,
@@ -3649,7 +3650,7 @@
     "2023": 6342,
     "2024": 5701,
     "2025": 2693,
-    "2026": 2325
+    "2026": 2380
   },
   "ai_assisted": {
     "commits": 57,
@@ -3708,30 +3709,30 @@
       "2026-09": 187,
       "2026-10": 229,
       "2026-11": 193,
-      "2026-12": 49
+      "2026-12": 104
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17345,
+    "commits": 17400,
     "by_kind": {
-      "organization": 2588,
+      "organization": 2605,
       "one_person": 824,
-      "personal": 7518,
-      "hidden": 5457,
+      "personal": 7519,
+      "hidden": 5477,
       "unknown": 0,
-      "bot": 958
+      "bot": 975
     },
     "organization_count": 34,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "langchain.dev",
-        "commits": 2286,
-        "commits_last_12mo": 563,
+        "commits": 2303,
+        "commits_last_12mo": 580,
         "addresses": 23,
         "first_commit": "2023-07-25",
-        "last_commit": "2026-12-07"
+        "last_commit": "2026-12-13"
       },
       {
         "organization": "unstructuredai.io",
@@ -4056,44 +4057,44 @@
         "bot": 214
       },
       "2026-Q4": {
-        "organization": 108,
+        "organization": 125,
         "one_person": 2,
-        "personal": 101,
-        "hidden": 30,
+        "personal": 102,
+        "hidden": 50,
         "unknown": 0,
-        "bot": 230
+        "bot": 247
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1391,
-    "authors": 193,
-    "new_authors": 155,
+    "commits": 1429,
+    "authors": 194,
+    "new_authors": 156,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 16387,
+    "commits": 16425,
     "commits_by_year": {
       "2022": 284,
       "2023": 6340,
       "2024": 5700,
       "2025": 2672,
-      "2026": 1391
+      "2026": 1429
     },
-    "active_days": 1307
+    "active_days": 1313
   },
   "timezones": {
-    "+0000": 269,
-    "+0100": 1161,
+    "+0000": 270,
+    "+0100": 1162,
     "+0200": 1207,
     "+0300": 258,
     "+0330": 9,
     "+0400": 30,
     "+0430": 1,
     "+0500": 140,
-    "+0530": 681,
+    "+0530": 682,
     "+0545": 13,
     "+0600": 32,
     "+0700": 55,
@@ -4107,14 +4108,14 @@
     "-0100": 1,
     "-0300": 147,
     "-0400": 3623,
-    "-0500": 1605,
-    "-0600": 210,
+    "-0500": 1631,
+    "-0600": 227,
     "-0700": 4143,
-    "-0800": 2049,
+    "-0800": 2058,
     "-1000": 3
   },
   "source_lines": {
-    "added": 2787203,
-    "current": 518468
+    "added": 2795429,
+    "current": 525288
   }
 }

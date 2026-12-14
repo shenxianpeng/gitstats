@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:54:08+00:00",
+  "generated_at": "2026-12-14T13:02:22+00:00",
   "name": "Diffusers",
   "report_path": "index.html",
   "first_commit": "2022-05-30 16:07:33",
-  "last_commit": "2026-12-07 06:36:11",
-  "age_days": 1652,
-  "active_days": 1346,
-  "total_commits": 7122,
-  "total_authors": 1177,
-  "active_authors_12mo": 227,
-  "commits_last_12mo": 1034,
-  "total_files": 3078,
-  "total_lines": 1207117,
-  "lines_added": 1680363,
-  "lines_removed": 472998,
+  "last_commit": "2026-12-14 11:51:40",
+  "age_days": 1659,
+  "active_days": 1349,
+  "total_commits": 7138,
+  "total_authors": 1179,
+  "active_authors_12mo": 228,
+  "commits_last_12mo": 1050,
+  "total_files": 3106,
+  "total_lines": 1218550,
+  "lines_added": 1693544,
+  "lines_removed": 474746,
   "total_tags": 26,
   "era": "steady",
   "top_authors": [
     {
       "name": "Sayak Paul",
-      "commits": 1106
+      "commits": 1110
     },
     {
       "name": "Patrick von Platen",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Dhruv Nair",
-      "commits": 368
+      "commits": 370
     },
     {
       "name": "Suraj Patil",
@@ -37,25 +37,30 @@
     },
     {
       "name": "YiYi Xu",
-      "commits": 298
+      "commits": 300
     }
   ],
   "author_commits": {
+    "Sayak Paul": 1110,
+    "Ziyu Lin": 2,
+    "equilibrium": 2,
+    "apolin\u00e1rio": 38,
+    "YiYi Xu": 300,
+    "YE": 1,
+    "regisss": 8,
+    "David Corvoysier": 1,
+    "Alexander Ivanov": 3,
+    "Sylvan Liu": 4,
+    "Dhruv Nair": 370,
     "Hsu, Chan Fu": 4,
     "kaixuanliu": 17,
-    "equilibrium": 1,
     "Ishtiaq Ahmed": 1,
     "Yiming Zhao": 3,
     "Daniel Luan": 1,
     "klin": 3,
     "Zibin": 2,
-    "Sayak Paul": 1106,
     "Mert Kaya": 1,
-    "regisss": 7,
-    "Sylvan Liu": 3,
     "Chen Mingyi": 2,
-    "Dhruv Nair": 368,
-    "YiYi Xu": 298,
     "PufferFish": 1,
     "Hong Zhang": 1,
     "DoronGenzelHass": 1,
@@ -87,7 +92,6 @@
     "kahlun": 1,
     "Aloys Jehwin": 2,
     "Wang, Yi": 23,
-    "Ziyu Lin": 1,
     "A-Raphie": 1,
     "Linoy Tsaban": 75,
     "Aayush D C Dangi": 1,
@@ -95,7 +99,6 @@
     "Christopher": 5,
     "Muhammad Usman Mateen": 1,
     "muhammadali-afridi": 1,
-    "Alexander Ivanov": 2,
     "Akshan Krithick": 63,
     "Stephen Batifol": 1,
     "Pauline Bailly-Masson": 12,
@@ -132,7 +135,6 @@
     "Sreekant Baheti": 1,
     "Atharva Joshi": 6,
     "Buffett Liu": 2,
-    "apolin\u00e1rio": 37,
     "Kashif Rasul": 60,
     "Benjamin Bossan": 8,
     "BADAOUI Abdennacer": 1,
@@ -1224,13 +1226,13 @@
     "2023": 1890,
     "2024": 1466,
     "2025": 1151,
-    "2026": 1034
+    "2026": 1050
   },
   "ai_assisted": {
-    "commits": 128,
+    "commits": 131,
     "authored": 0,
     "assistants": {
-      "Claude": 122,
+      "Claude": 125,
       "GitHub Copilot": 6
     },
     "by_month": {
@@ -1257,7 +1259,7 @@
       "2026-09": 15,
       "2026-10": 19,
       "2026-11": 19,
-      "2026-12": 1
+      "2026-12": 4
     },
     "commits_by_month": {
       "2025-01": 138,
@@ -1283,17 +1285,17 @@
       "2026-09": 64,
       "2026-10": 78,
       "2026-11": 80,
-      "2026-12": 17
+      "2026-12": 33
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7122,
+    "commits": 7138,
     "by_kind": {
-      "organization": 834,
+      "organization": 835,
       "one_person": 333,
-      "personal": 4322,
-      "hidden": 1612,
+      "personal": 4333,
+      "hidden": 1616,
       "unknown": 1,
       "bot": 20
     },
@@ -1326,8 +1328,8 @@
       },
       {
         "organization": "amd.com",
-        "commits": 13,
-        "commits_last_12mo": 11,
+        "commits": 14,
+        "commits_last_12mo": 12,
         "addresses": 6,
         "first_commit": "2025-04-05",
         "last_commit": "2026-12-07"
@@ -1495,10 +1497,10 @@
         "bot": 6
       },
       "2026-Q4": {
-        "organization": 26,
+        "organization": 27,
         "one_person": 1,
-        "personal": 98,
-        "hidden": 50,
+        "personal": 109,
+        "hidden": 54,
         "unknown": 0,
         "bot": 0
       }
@@ -1507,36 +1509,36 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1024,
-    "authors": 222,
-    "new_authors": 166,
+    "commits": 1040,
+    "authors": 224,
+    "new_authors": 168,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 7102,
+    "commits": 7118,
     "commits_by_year": {
       "2022": 1581,
       "2023": 1889,
       "2024": 1462,
       "2025": 1146,
-      "2026": 1024
+      "2026": 1040
     },
-    "active_days": 1346
+    "active_days": 1349
   },
   "timezones": {
     "+0000": 396,
-    "+0100": 746,
+    "+0100": 749,
     "+0200": 1552,
-    "+0300": 265,
+    "+0300": 266,
     "+0330": 1,
     "+0400": 24,
     "+0500": 7,
-    "+0530": 1755,
+    "+0530": 1758,
     "+0545": 2,
     "+0600": 1,
     "+0700": 74,
-    "+0800": 646,
-    "+0900": 183,
+    "+0800": 650,
+    "+0900": 186,
     "+1000": 12,
     "+1100": 6,
     "+1200": 4,
@@ -1547,10 +1549,10 @@
     "-0600": 65,
     "-0700": 544,
     "-0800": 249,
-    "-1000": 298
+    "-1000": 300
   },
   "source_lines": {
-    "added": 1685158,
-    "current": 1207117
+    "added": 1698339,
+    "current": 1218550
   }
 }

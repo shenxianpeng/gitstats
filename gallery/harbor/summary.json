@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:56:01+00:00",
+  "generated_at": "2026-12-14T13:05:10+00:00",
   "name": "Harbor",
   "report_path": "index.html",
   "first_commit": "2016-02-01 11:59:10",
-  "last_commit": "2026-12-07 03:19:18",
-  "age_days": 3962,
-  "active_days": 2454,
-  "total_commits": 12969,
-  "total_authors": 472,
-  "active_authors_12mo": 92,
-  "commits_last_12mo": 434,
-  "total_files": 3318,
-  "total_lines": 443878,
-  "lines_added": 4988254,
-  "lines_removed": 4502544,
+  "last_commit": "2026-12-14 08:23:58",
+  "age_days": 3969,
+  "active_days": 2456,
+  "total_commits": 12972,
+  "total_authors": 473,
+  "active_authors_12mo": 93,
+  "commits_last_12mo": 437,
+  "total_files": 3321,
+  "total_lines": 444149,
+  "lines_added": 4988708,
+  "lines_removed": 4502729,
   "total_tags": 41,
   "era": "steady",
   "top_authors": [
@@ -41,7 +41,8 @@
     }
   ],
   "author_commits": {
-    "stonezdj(Daojun Zhang)": 565,
+    "stonezdj(Daojun Zhang)": 567,
+    "Bahaa Mattar": 1,
     "fiona-xie": 8,
     "Prasanth Baskar": 59,
     "Ethan": 3,
@@ -525,14 +526,14 @@
     "2023": 434,
     "2024": 323,
     "2025": 269,
-    "2026": 434
+    "2026": 437
   },
   "ai_assisted": {
-    "commits": 18,
+    "commits": 19,
     "authored": 0,
     "assistants": {
+      "GitHub Copilot": 8,
       "Cursor": 7,
-      "GitHub Copilot": 7,
       "Claude": 5
     },
     "by_month": {
@@ -559,7 +560,7 @@
       "2026-09": 5,
       "2026-10": 3,
       "2026-11": 1,
-      "2026-12": 0
+      "2026-12": 1
     },
     "commits_by_month": {
       "2025-01": 33,
@@ -585,17 +586,17 @@
       "2026-09": 46,
       "2026-10": 81,
       "2026-11": 26,
-      "2026-12": 2
+      "2026-12": 5
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 12969,
+    "commits": 12972,
     "by_kind": {
       "organization": 9002,
       "one_person": 308,
-      "personal": 2308,
-      "hidden": 1078,
+      "personal": 2310,
+      "hidden": 1079,
       "unknown": 8,
       "bot": 265
     },
@@ -743,8 +744,8 @@
       "2026-Q4": {
         "organization": 2,
         "one_person": 27,
-        "personal": 36,
-        "hidden": 12,
+        "personal": 38,
+        "hidden": 13,
         "unknown": 0,
         "bot": 32
       }
@@ -753,13 +754,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 356,
-    "authors": 92,
-    "new_authors": 74,
+    "commits": 359,
+    "authors": 93,
+    "new_authors": 75,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 12704,
+    "commits": 12707,
     "commits_by_year": {
       "2016": 2176,
       "2017": 1824,
@@ -771,21 +772,21 @@
       "2023": 407,
       "2024": 237,
       "2025": 204,
-      "2026": 356
+      "2026": 359
     },
-    "active_days": 2404
+    "active_days": 2406
   },
   "timezones": {
     "+0000": 337,
     "+0100": 189,
-    "+0200": 237,
+    "+0200": 238,
     "+0300": 56,
     "+0400": 1,
     "+0500": 3,
     "+0530": 129,
     "+0600": 11,
     "+0700": 4,
-    "+0800": 11302,
+    "+0800": 11304,
     "+0900": 22,
     "+1100": 11,
     "+1200": 1,
@@ -799,7 +800,7 @@
     "-0800": 72
   },
   "source_lines": {
-    "added": 1502584,
-    "current": 443878
+    "added": 1503038,
+    "current": 444149
   }
 }

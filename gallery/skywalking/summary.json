@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:59:14+00:00",
+  "generated_at": "2026-12-14T13:07:40+00:00",
   "name": "Apache SkyWalking",
   "report_path": "index.html",
   "first_commit": "2015-11-07 03:30:37",
-  "last_commit": "2026-12-04 08:46:34",
-  "age_days": 4046,
-  "active_days": 2732,
-  "total_commits": 8712,
-  "total_authors": 521,
-  "active_authors_12mo": 30,
-  "commits_last_12mo": 314,
-  "total_files": 6088,
-  "total_lines": 696049,
-  "lines_added": 2491644,
-  "lines_removed": 1782968,
+  "last_commit": "2026-12-14 01:24:28",
+  "age_days": 4055,
+  "active_days": 2738,
+  "total_commits": 8723,
+  "total_authors": 523,
+  "active_authors_12mo": 32,
+  "commits_last_12mo": 325,
+  "total_files": 6110,
+  "total_lines": 700861,
+  "lines_added": 2497140,
+  "lines_removed": 1783652,
   "total_tags": 18,
   "era": "steady",
   "top_authors": [
     {
       "name": "\u5434\u665f Wu Sheng",
-      "commits": 3221
+      "commits": 3223
     },
     {
       "name": "\u5f6d\u52c7\u5347 pengys",
@@ -37,17 +37,19 @@
     },
     {
       "name": "Wan Kai",
-      "commits": 391
+      "commits": 392
     }
   ],
   "author_commits": {
+    "Tanishq-Choudhary": 2,
+    "Evan Rusackas": 1,
+    "Lance Linder": 5,
+    "Wan Kai": 392,
+    "songzhendong": 30,
+    "\u5434\u665f Wu Sheng": 3223,
     "kezhenxu94": 542,
-    "songzhendong": 29,
     "Rishavbhattarai": 1,
     "peachisai": 27,
-    "\u5434\u665f Wu Sheng": 3221,
-    "Wan Kai": 391,
-    "Tanishq-Choudhary": 1,
     "Faris Basha TM": 1,
     "2748109647": 1,
     "Mohd Irshad": 1,
@@ -575,7 +577,7 @@
     "2023": 409,
     "2024": 312,
     "2025": 232,
-    "2026": 314
+    "2026": 325
   },
   "ai_assisted": {
     "commits": 5,
@@ -634,16 +636,16 @@
       "2026-09": 25,
       "2026-10": 36,
       "2026-11": 50,
-      "2026-12": 4
+      "2026-12": 15
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8712,
+    "commits": 8723,
     "by_kind": {
-      "organization": 783,
-      "one_person": 262,
-      "personal": 7342,
+      "organization": 787,
+      "one_person": 263,
+      "personal": 7348,
       "hidden": 317,
       "unknown": 8,
       "bot": 0
@@ -661,11 +663,11 @@
       },
       {
         "organization": "tetrate.io",
-        "commits": 9,
-        "commits_last_12mo": 1,
-        "addresses": 2,
+        "commits": 13,
+        "commits_last_12mo": 5,
+        "addresses": 3,
         "first_commit": "2019-03-01",
-        "last_commit": "2026-06-19"
+        "last_commit": "2026-12-11"
       }
     ],
     "quarters": {
@@ -726,9 +728,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 5,
-        "one_person": 0,
-        "personal": 81,
+        "organization": 9,
+        "one_person": 1,
+        "personal": 87,
         "hidden": 4,
         "unknown": 0,
         "bot": 0
@@ -738,13 +740,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 314,
-    "authors": 30,
-    "new_authors": 20,
+    "commits": 325,
+    "authors": 32,
+    "new_authors": 22,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 8712,
+    "commits": 8723,
     "commits_by_year": {
       "2015": 301,
       "2016": 985,
@@ -757,9 +759,9 @@
       "2023": 409,
       "2024": 312,
       "2025": 232,
-      "2026": 314
+      "2026": 325
     },
-    "active_days": 2732
+    "active_days": 2738
   },
   "timezones": {
     "+0000": 23,
@@ -767,9 +769,9 @@
     "+0200": 21,
     "+0300": 12,
     "+0400": 16,
-    "+0530": 12,
-    "+0700": 11,
-    "+0800": 8337,
+    "+0530": 13,
+    "+0700": 16,
+    "+0800": 8339,
     "+0900": 23,
     "+1000": 1,
     "+1100": 3,
@@ -778,10 +780,10 @@
     "-0500": 72,
     "-0600": 42,
     "-0700": 72,
-    "-0800": 11
+    "-0800": 14
   },
   "source_lines": {
-    "added": 2214008,
-    "current": 696049
+    "added": 2219504,
+    "current": 700861
   }
 }

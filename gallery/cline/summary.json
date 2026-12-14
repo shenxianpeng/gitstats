@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:52:28+00:00",
+  "generated_at": "2026-12-14T13:01:12+00:00",
   "name": "Cline",
   "report_path": "index.html",
   "first_commit": "2024-07-06 00:51:41",
-  "last_commit": "2026-12-01 18:19:36",
-  "age_days": 879,
-  "active_days": 768,
-  "total_commits": 7798,
-  "total_authors": 353,
-  "active_authors_12mo": 135,
-  "commits_last_12mo": 3395,
-  "total_files": 4529,
-  "total_lines": 1254820,
-  "lines_added": 2950378,
-  "lines_removed": 1654101,
+  "last_commit": "2026-12-13 10:31:19",
+  "age_days": 891,
+  "active_days": 773,
+  "total_commits": 7811,
+  "total_authors": 354,
+  "active_authors_12mo": 131,
+  "commits_last_12mo": 3408,
+  "total_files": 4560,
+  "total_lines": 1262095,
+  "lines_added": 2958494,
+  "lines_removed": 1654784,
   "total_tags": 795,
   "era": "peak",
   "top_authors": [
     {
       "name": "Saoud Rizwan",
-      "commits": 3645
+      "commits": 3653
     },
     {
       "name": "celestial-vault",
@@ -41,8 +41,11 @@
     }
   ],
   "author_commits": {
+    "Saoud Rizwan": 3653,
+    "John Simone": 8,
+    "mk": 1,
+    "James Arlen": 7,
     "Tom\u00e1s Barreiro": 264,
-    "Saoud Rizwan": 3645,
     "Ara": 329,
     "Miko\u0142aj Kondratek": 234,
     "Junpei Zhang": 2,
@@ -56,7 +59,6 @@
     "Etisha Garg": 6,
     "coby-mckinney": 1,
     "Hugo": 1,
-    "James Arlen": 4,
     "Dante": 3,
     "zurrll": 1,
     "Lucien": 2,
@@ -90,7 +92,6 @@
     "JasmineLCY": 1,
     "Fnine59": 1,
     "Sufiyan Khan": 9,
-    "John Simone": 7,
     "Deach": 1,
     "oab24413gmai": 2,
     "Octopus": 3,
@@ -398,13 +399,13 @@
   "commits_by_year": {
     "2024": 1067,
     "2025": 3336,
-    "2026": 3395
+    "2026": 3408
   },
   "ai_assisted": {
-    "commits": 169,
+    "commits": 170,
     "authored": 0,
     "assistants": {
-      "Claude": 73,
+      "Claude": 74,
       "Cursor": 50,
       "GitHub Copilot": 47
     },
@@ -432,7 +433,7 @@
       "2026-09": 26,
       "2026-10": 9,
       "2026-11": 1,
-      "2026-12": 0
+      "2026-12": 1
     },
     "commits_by_month": {
       "2025-01": 288,
@@ -458,17 +459,17 @@
       "2026-09": 323,
       "2026-10": 227,
       "2026-11": 70,
-      "2026-12": 1
+      "2026-12": 14
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7798,
+    "commits": 7811,
     "by_kind": {
-      "organization": 918,
+      "organization": 922,
       "one_person": 257,
-      "personal": 1229,
-      "hidden": 5206,
+      "personal": 1230,
+      "hidden": 5214,
       "unknown": 0,
       "bot": 188
     },
@@ -477,11 +478,11 @@
     "top": [
       {
         "organization": "cline.bot",
-        "commits": 863,
-        "commits_last_12mo": 651,
+        "commits": 867,
+        "commits_last_12mo": 655,
         "addresses": 16,
         "first_commit": "2025-04-15",
-        "last_commit": "2026-11-12"
+        "last_commit": "2026-12-11"
       },
       {
         "organization": "sap.com",
@@ -582,10 +583,10 @@
         "bot": 9
       },
       "2026-Q4": {
-        "organization": 20,
+        "organization": 24,
         "one_person": 4,
-        "personal": 28,
-        "hidden": 245,
+        "personal": 29,
+        "hidden": 253,
         "unknown": 0,
         "bot": 1
       }
@@ -594,23 +595,23 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3355,
-    "authors": 127,
-    "new_authors": 100,
+    "commits": 3368,
+    "authors": 128,
+    "new_authors": 101,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 7610,
+    "commits": 7623,
     "commits_by_year": {
       "2024": 1067,
       "2025": 3188,
-      "2026": 3355
+      "2026": 3368
     },
-    "active_days": 767
+    "active_days": 772
   },
   "timezones": {
     "+0000": 81,
-    "+0100": 122,
+    "+0100": 123,
     "+0200": 231,
     "+0300": 35,
     "+0400": 37,
@@ -624,14 +625,14 @@
     "+1200": 3,
     "-0300": 238,
     "-0400": 969,
-    "-0500": 112,
+    "-0500": 115,
     "-0600": 66,
     "-0700": 3840,
-    "-0800": 1532,
+    "-0800": 1541,
     "-1000": 60
   },
   "source_lines": {
-    "added": 2836356,
-    "current": 1254820
+    "added": 2844211,
+    "current": 1262095
   }
 }

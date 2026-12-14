@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:55:54+00:00",
+  "generated_at": "2026-12-14T13:04:39+00:00",
   "name": "Jaeger",
   "report_path": "index.html",
   "first_commit": "2016-04-18 22:22:11",
-  "last_commit": "2026-12-05 21:22:36",
-  "age_days": 3883,
-  "active_days": 2069,
-  "total_commits": 5122,
-  "total_authors": 555,
-  "active_authors_12mo": 149,
-  "commits_last_12mo": 1132,
-  "total_files": 2180,
-  "total_lines": 267404,
-  "lines_added": 735468,
-  "lines_removed": 399160,
+  "last_commit": "2026-12-14 03:29:28",
+  "age_days": 3892,
+  "active_days": 2077,
+  "total_commits": 5184,
+  "total_authors": 564,
+  "active_authors_12mo": 157,
+  "commits_last_12mo": 1194,
+  "total_files": 2162,
+  "total_lines": 269567,
+  "lines_added": 747943,
+  "lines_removed": 409705,
   "total_tags": 122,
   "era": "peak",
   "top_authors": [
     {
       "name": "yurishkuro's AI bot",
-      "commits": 1284
+      "commits": 1310
     },
     {
       "name": "Mend Renovate",
-      "commits": 651
+      "commits": 663
     },
     {
       "name": "Pavol Loffay",
@@ -36,21 +36,39 @@
       "commits": 236
     },
     {
-      "name": "Albert",
-      "commits": 114
+      "name": "Jonah Kowall",
+      "commits": 118
     }
   ],
   "author_commits": {
+    "yurishkuro's AI bot": 1310,
+    "Jonah Kowall": 118,
+    "Danil": 1,
+    "Jaiveer Singh": 1,
+    "harshitagrawal01": 1,
+    "Ritesh Pandit": 2,
+    "Ali Shair": 7,
+    "Anshika gupta": 1,
+    "Jay": 1,
+    "Rudra Dudhat": 3,
+    "Navid Khan (Ali)": 2,
+    "anant": 1,
+    "Mend Renovate": 663,
+    "Kartikupadhyay44": 6,
+    "shantanu singh": 3,
+    "CrimsonOptimal355": 1,
+    "hyp": 1,
+    "Aditya Amol Kuchekar": 1,
+    "bob": 2,
+    "Ayush Kumar": 2,
     "Piyush Sarode": 1,
     "NITISH KUMAR": 1,
-    "Mend Renovate": 651,
     "Aditya Raut": 2,
     "Anish Mehta": 2,
     "Anshul Jain": 1,
     "Sublime monk": 4,
     "TastyHeadphones": 1,
     "Vidhi Singh": 1,
-    "yurishkuro's AI bot": 1284,
     "Saad Shakeel": 2,
     "Parth Kumar Singh": 1,
     "Aranya Dutta": 1,
@@ -76,16 +94,13 @@
     "somaz": 1,
     "Adham Kiwan": 1,
     "Albert": 114,
-    "Jonah Kowall": 113,
     "Animesh Jantwal": 1,
     "Sidharth-Singh10": 1,
-    "Navid Khan (Ali)": 1,
     "Kavya Bhanvadia": 1,
     "MANI": 1,
     "Divyansh Rawat": 8,
     "Timothy48": 1,
     "Chaitanya Deshmukh": 2,
-    "Ritesh Pandit": 1,
     "Shashank Singh": 4,
     "Roshan Singh": 10,
     "Zaid": 13,
@@ -93,17 +108,12 @@
     "Atip Kajitamkul": 3,
     "Ankit Garg": 1,
     "Haris": 2,
-    "shantanu singh": 1,
-    "Ayush Kumar": 1,
     "Rishabh Kumar": 3,
-    "Qingyuan Wang": 1,
-    "Ali Shair": 5,
     "Jay Hemnani": 1,
     "Nehal kanak kuniyil thottathil": 1,
     "stanley": 1,
     "Soumya Raikwar": 21,
     "Pujitha Paladugu": 4,
-    "Rudra Dudhat": 2,
     "pranitaurlam": 1,
     "Padmasri CH": 1,
     "Vic Wen": 2,
@@ -113,7 +123,6 @@
     "Sarva Dubey": 3,
     "Mahad Zaryab": 236,
     "Nora Howard": 8,
-    "Kartikupadhyay44": 5,
     "Prity": 1,
     "govind singh": 2,
     "shayanna": 3,
@@ -608,14 +617,14 @@
     "2023": 495,
     "2024": 788,
     "2025": 813,
-    "2026": 1132
+    "2026": 1194
   },
   "ai_assisted": {
-    "commits": 466,
+    "commits": 499,
     "authored": 66,
     "assistants": {
-      "Claude": 367,
-      "GitHub Copilot": 98,
+      "Claude": 399,
+      "GitHub Copilot": 99,
       "Cursor": 14,
       "Codex": 1
     },
@@ -643,7 +652,7 @@
       "2026-09": 64,
       "2026-10": 56,
       "2026-11": 102,
-      "2026-12": 8
+      "2026-12": 41
     },
     "commits_by_month": {
       "2025-01": 113,
@@ -669,19 +678,19 @@
       "2026-09": 144,
       "2026-10": 95,
       "2026-11": 159,
-      "2026-12": 19
+      "2026-12": 81
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5122,
+    "commits": 5184,
     "by_kind": {
       "organization": 314,
-      "one_person": 338,
-      "personal": 997,
-      "hidden": 1954,
+      "one_person": 343,
+      "personal": 1010,
+      "hidden": 1960,
       "unknown": 0,
-      "bot": 1519
+      "bot": 1557
     },
     "organization_count": 10,
     "last_12mo_from": "2026-01",
@@ -826,24 +835,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 36,
-        "personal": 56,
-        "hidden": 50,
+        "one_person": 41,
+        "personal": 69,
+        "hidden": 56,
         "unknown": 0,
-        "bot": 131
+        "bot": 169
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1115,
-    "authors": 146,
-    "new_authors": 127,
+    "commits": 1177,
+    "authors": 155,
+    "new_authors": 136,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 3603,
+    "commits": 3627,
     "commits_by_year": {
       "2016": 39,
       "2017": 338,
@@ -855,36 +864,36 @@
       "2023": 297,
       "2024": 494,
       "2025": 534,
-      "2026": 640
+      "2026": 664
     },
-    "active_days": 1835
+    "active_days": 1843
   },
   "timezones": {
-    "+0000": 296,
+    "+0000": 308,
     "+0100": 563,
     "+0200": 617,
     "+0300": 96,
     "+0330": 2,
     "+0400": 2,
-    "+0500": 13,
-    "+0530": 672,
+    "+0500": 16,
+    "+0530": 684,
     "+0545": 6,
     "+0600": 1,
     "+0700": 43,
-    "+0800": 141,
+    "+0800": 143,
     "+0900": 23,
     "+1000": 56,
     "+1100": 72,
     "+1300": 4,
     "-0300": 132,
     "-0400": 1417,
-    "-0500": 778,
+    "-0500": 811,
     "-0600": 25,
     "-0700": 95,
     "-0800": 68
   },
   "source_lines": {
-    "added": 577980,
-    "current": 267404
+    "added": 589609,
+    "current": 269567
   }
 }

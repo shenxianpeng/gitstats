@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T07:01:25+00:00",
+  "generated_at": "2026-12-14T13:10:10+00:00",
   "name": "Deno",
   "report_path": "index.html",
   "first_commit": "2018-05-14 03:32:01",
-  "last_commit": "2026-12-04 09:09:01",
-  "age_days": 3127,
-  "active_days": 2809,
-  "total_commits": 17421,
-  "total_authors": 1221,
-  "active_authors_12mo": 181,
-  "commits_last_12mo": 2721,
-  "total_files": 14971,
-  "total_lines": 1701095,
-  "lines_added": 4434694,
-  "lines_removed": 2667433,
-  "total_tags": 284,
+  "last_commit": "2026-12-11 09:01:47",
+  "age_days": 3134,
+  "active_days": 2814,
+  "total_commits": 17433,
+  "total_authors": 1223,
+  "active_authors_12mo": 180,
+  "commits_last_12mo": 2733,
+  "total_files": 14970,
+  "total_lines": 1691494,
+  "lines_added": 4436249,
+  "lines_removed": 2678608,
+  "total_tags": 285,
   "era": "peak",
   "top_authors": [
     {
       "name": "Bartek Iwa\u0144czuk",
-      "commits": 3293
+      "commits": 3300
     },
     {
       "name": "David Sherret",
@@ -41,12 +41,16 @@
     }
   ],
   "author_commits": {
-    "Bartek Iwa\u0144czuk": 3293,
+    "Filip Skokan": 19,
+    "Leo Kettmeir": 372,
+    "Bartek Iwa\u0144czuk": 3300,
+    "denobot": 179,
+    "Shaan Majid": 1,
+    "Azhar": 1,
     "Ikki Nishihara": 2,
     "ismail ramzi": 1,
     "Ian Hickson": 8,
     "Divy": 853,
-    "denobot": 178,
     "David Sherret": 1808,
     "ump45nose": 1,
     "Josh Guyette": 1,
@@ -67,7 +71,6 @@
     "Erik Abele": 1,
     "Pham Manh Luc": 1,
     "Lach": 8,
-    "Leo Kettmeir": 371,
     "Xiangzhe": 1,
     "Tomas Zijdemans": 10,
     "Melbin J Paulose": 1,
@@ -406,7 +409,6 @@
     "Andrew Johnston": 2,
     "muddlebee": 3,
     "Zander Hill": 1,
-    "Filip Skokan": 18,
     "Luca Bruno": 6,
     "Tom Alcorn": 1,
     "safaa-mojahed": 1,
@@ -1272,7 +1274,7 @@
     "2023": 2066,
     "2024": 2462,
     "2025": 1758,
-    "2026": 2721
+    "2026": 2733
   },
   "ai_assisted": {
     "commits": 431,
@@ -1333,17 +1335,17 @@
       "2026-09": 35,
       "2026-10": 24,
       "2026-11": 15,
-      "2026-12": 8
+      "2026-12": 20
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17421,
+    "commits": 17433,
     "by_kind": {
       "organization": 898,
-      "one_person": 3838,
-      "personal": 9180,
-      "hidden": 3475,
+      "one_person": 3839,
+      "personal": 9189,
+      "hidden": 3477,
       "unknown": 0,
       "bot": 30
     },
@@ -1442,9 +1444,9 @@
       },
       "2026-Q4": {
         "organization": 1,
-        "one_person": 5,
-        "personal": 34,
-        "hidden": 6,
+        "one_person": 6,
+        "personal": 43,
+        "hidden": 8,
         "unknown": 0,
         "bot": 1
       }
@@ -1453,13 +1455,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2707,
-    "authors": 175,
-    "new_authors": 132,
+    "commits": 2719,
+    "authors": 178,
+    "new_authors": 134,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 17391,
+    "commits": 17403,
     "commits_by_year": {
       "2018": 1128,
       "2019": 1463,
@@ -1469,20 +1471,20 @@
       "2023": 2061,
       "2024": 2458,
       "2025": 1751,
-      "2026": 2707
+      "2026": 2719
     },
-    "active_days": 2809
+    "active_days": 2814
   },
   "timezones": {
     "+0000": 533,
-    "+0100": 2930,
+    "+0100": 2940,
     "+0200": 3741,
     "+0300": 238,
     "+0330": 9,
     "+0400": 4,
     "+0430": 45,
     "+0500": 4,
-    "+0530": 1008,
+    "+0530": 1009,
     "+0545": 2,
     "+0600": 3,
     "+0700": 147,
@@ -1498,11 +1500,11 @@
     "-0500": 1265,
     "-0600": 233,
     "-0700": 1363,
-    "-0800": 376,
+    "-0800": 377,
     "-1000": 1
   },
   "source_lines": {
-    "added": 4229116,
-    "current": 1701095
+    "added": 4230607,
+    "current": 1691494
   }
 }

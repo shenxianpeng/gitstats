@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:52:45+00:00",
+  "generated_at": "2026-12-14T13:01:28+00:00",
   "name": "Crush",
   "report_path": "index.html",
   "first_commit": "2025-03-21 17:20:28",
-  "last_commit": "2026-12-04 18:49:51",
-  "age_days": 624,
-  "active_days": 546,
-  "total_commits": 4947,
-  "total_authors": 180,
-  "active_authors_12mo": 111,
-  "commits_last_12mo": 2653,
-  "total_files": 1759,
-  "total_lines": 279534,
-  "lines_added": 1743128,
-  "lines_removed": 1456850,
-  "total_tags": 216,
+  "last_commit": "2026-12-14 11:53:50",
+  "age_days": 633,
+  "active_days": 554,
+  "total_commits": 5042,
+  "total_authors": 184,
+  "active_authors_12mo": 114,
+  "commits_last_12mo": 2748,
+  "total_files": 1879,
+  "total_lines": 306097,
+  "lines_added": 1778185,
+  "lines_removed": 1465313,
+  "total_tags": 217,
   "era": "steady",
   "top_authors": [
     {
@@ -25,46 +25,52 @@
     },
     {
       "name": "Andrey Nering",
-      "commits": 771
+      "commits": 777
     },
     {
       "name": "Christian Rocha",
-      "commits": 618
+      "commits": 621
     },
     {
       "name": "Kieran Klukas",
-      "commits": 579
+      "commits": 582
     },
     {
       "name": "Charm",
-      "commits": 502
+      "commits": 512
     }
   ],
   "author_commits": {
-    "Charm": 502,
-    "Andrey Nering": 771,
+    "Joe Stump": 20,
+    "Charm": 512,
+    "Andrey Nering": 777,
+    "Kieran Klukas": 582,
+    "Christian Rocha": 621,
+    "Drew Smirnoff": 288,
+    "Vadim Inshakov": 12,
+    "Gurney Buchanan": 1,
+    "Subhash": 1,
+    "sam0uly": 1,
+    "Samouly\ud83e\uddcb": 3,
+    "G\u00f6tz": 1,
+    "Lars Artmann": 4,
+    "Bruno Krugel": 22,
     "Shunsuke Suzuki": 1,
     "Amolith": 47,
-    "Kieran Klukas": 579,
-    "Drew Smirnoff": 233,
-    "Bruno Krugel": 21,
     "Tai Groot": 41,
     "dmsft": 1,
     "Luxe7": 1,
     "YaooGo": 1,
     "jane michelle arc": 3,
-    "Christian Rocha": 618,
     "KunoDLK": 1,
     "M1xA": 8,
     "Joe (Agent) Stump": 9,
     "Christopher Dancy": 1,
     "namore": 1,
-    "Samouly\ud83e\uddcb": 2,
     "Steven Huang": 3,
     "Ricardo-M-L": 3,
     "gulagala001": 1,
     "Samarth Bhatia": 1,
-    "joestump": 16,
     "moul": 1,
     "Kevin": 1,
     "cloudcodec": 1,
@@ -74,13 +80,11 @@
     "Lee-Si-Yoon": 1,
     "Alex Castillo": 1,
     "jdx": 1,
-    "Lars Artmann": 3,
     "afsuyadi": 3,
     "Dan Xin": 3,
     "Gustave": 8,
     "Yash Raj Pandey": 4,
     "yanyukang2003-ux": 1,
-    "Vadim Inshakov": 5,
     "Teddy Tennant": 1,
     "Ifsin": 1,
     "Jack Leow": 1,
@@ -224,13 +228,13 @@
   },
   "commits_by_year": {
     "2025": 2294,
-    "2026": 2653
+    "2026": 2748
   },
   "ai_assisted": {
-    "commits": 67,
+    "commits": 69,
     "authored": 3,
     "assistants": {
-      "Claude": 54,
+      "Claude": 56,
       "GitHub Copilot": 10,
       "ChatGPT": 2,
       "OpenCode": 1
@@ -259,7 +263,7 @@
       "2026-09": 2,
       "2026-10": 12,
       "2026-11": 6,
-      "2026-12": 1
+      "2026-12": 3
     },
     "commits_by_month": {
       "2025-01": 0,
@@ -282,20 +286,20 @@
       "2026-06": 174,
       "2026-07": 299,
       "2026-08": 121,
-      "2026-09": 207,
+      "2026-09": 211,
       "2026-10": 215,
-      "2026-11": 404,
-      "2026-12": 35
+      "2026-11": 422,
+      "2026-12": 108
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 4947,
+    "commits": 5042,
     "by_kind": {
       "organization": 0,
-      "one_person": 1692,
-      "personal": 1491,
-      "hidden": 1655,
+      "one_person": 1764,
+      "personal": 1502,
+      "hidden": 1667,
       "unknown": 0,
       "bot": 109
     },
@@ -353,17 +357,17 @@
       },
       "2026-Q3": {
         "organization": 0,
-        "one_person": 428,
-        "personal": 26,
+        "one_person": 430,
+        "personal": 28,
         "hidden": 159,
         "unknown": 0,
         "bot": 14
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 542,
-        "personal": 19,
-        "hidden": 91,
+        "one_person": 612,
+        "personal": 28,
+        "hidden": 103,
         "unknown": 0,
         "bot": 2
       }
@@ -372,27 +376,27 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2594,
-    "authors": 109,
-    "new_authors": 94,
+    "commits": 2689,
+    "authors": 113,
+    "new_authors": 98,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 4838,
+    "commits": 4933,
     "commits_by_year": {
       "2025": 2244,
-      "2026": 2594
+      "2026": 2689
     },
-    "active_days": 545
+    "active_days": 553
   },
   "timezones": {
-    "+0000": 171,
-    "+0100": 215,
-    "+0200": 801,
+    "+0000": 174,
+    "+0100": 216,
+    "+0200": 803,
     "+0300": 72,
-    "+0400": 234,
-    "+0500": 5,
-    "+0530": 10,
+    "+0400": 289,
+    "+0500": 12,
+    "+0530": 11,
     "+0600": 1,
     "+0700": 10,
     "+0800": 77,
@@ -401,16 +405,16 @@
     "+1000": 3,
     "+1100": 1,
     "+1200": 1,
-    "-0300": 1483,
+    "-0300": 1490,
     "-0400": 1142,
-    "-0500": 558,
+    "-0500": 577,
     "-0600": 29,
     "-0700": 112,
     "-0800": 10,
     "-1000": 1
   },
   "source_lines": {
-    "added": 507417,
-    "current": 279534
+    "added": 542456,
+    "current": 306097
   }
 }

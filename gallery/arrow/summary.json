@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:56:40+00:00",
+  "generated_at": "2026-12-14T13:05:32+00:00",
   "name": "Apache Arrow",
   "report_path": "index.html",
   "first_commit": "2014-06-03 18:55:41",
-  "last_commit": "2026-12-07 06:47:13",
-  "age_days": 4570,
-  "active_days": 3418,
-  "total_commits": 19627,
-  "total_authors": 1504,
-  "active_authors_12mo": 236,
-  "commits_last_12mo": 1284,
-  "total_files": 5349,
-  "total_lines": 1467783,
-  "lines_added": 4630866,
-  "lines_removed": 3152775,
+  "last_commit": "2026-12-14 12:34:26",
+  "age_days": 4577,
+  "active_days": 3423,
+  "total_commits": 19661,
+  "total_authors": 1507,
+  "active_authors_12mo": 239,
+  "commits_last_12mo": 1318,
+  "total_files": 5373,
+  "total_lines": 1476662,
+  "lines_added": 4641307,
+  "lines_removed": 3154337,
   "total_tags": 49,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Antoine Pitrou",
-      "commits": 1411
+      "commits": 1416
     },
     {
       "name": "Wes McKinney",
@@ -37,37 +37,44 @@
     },
     {
       "name": "Ra\u00fal Cumplido",
-      "commits": 573
+      "commits": 578
     }
   ],
   "author_commits": {
+    "Antoine Pitrou": 1416,
+    "Ra\u00fal Cumplido": 578,
+    "Ivan Chesnov": 7,
+    "Rok Mihevc": 130,
+    "rajbhatt2406-collab": 1,
+    "Alenka Frim": 277,
+    "tadeja": 61,
+    "Stefan Wang": 9,
+    "Nic Crane": 410,
+    "Alina (Xi) Li": 70,
+    "Zehua Zou": 39,
+    "Dewey Dunnington": 149,
+    "Agriya Khetarpal": 3,
+    "Josam Tawadros": 1,
+    "Adam Reeve": 59,
+    "Justin Li": 1,
     "Mike Kruskal": 1,
     "Ayaan": 1,
     "anonymous": 1,
     "Zhang Jiawei": 2,
     "jpatra72": 1,
-    "Zehua Zou": 37,
-    "Ra\u00fal Cumplido": 573,
-    "Alenka Frim": 274,
     "Afonso Oliveira": 1,
-    "Rok Mihevc": 125,
     "Dmitry Chirkov": 10,
     "Ryan Vickramasinghe": 1,
     "Iason Krommydas": 1,
-    "Nic Crane": 408,
     "alytantawyy": 3,
-    "Alina (Xi) Li": 68,
-    "tadeja": 59,
     "Will Hopkins": 1,
     "Tornike Gurgenidze": 1,
     "mwish": 184,
     "contentis": 1,
     "Jonathan Keane": 205,
-    "Adam Reeve": 58,
     "Thunderkeg": 1,
     "NageshPatel978": 1,
     "Eslam Ahmed": 2,
-    "Antoine Pitrou": 1411,
     "Sutou Kouhei": 1981,
     "Atul": 2,
     "Sumedh Pimplikar": 4,
@@ -75,13 +82,10 @@
     "Aaditya Srinivasan": 40,
     "Atharva Potdar": 1,
     "Mrigank Bhatnagar": 2,
-    "Dewey Dunnington": 148,
     "Kriszti\u00e1n Sz\u0171cs": 618,
     "ump45nose": 1,
-    "Stefan Wang": 8,
     "Jun Yao": 1,
     "Gang Wu": 83,
-    "Agriya Khetarpal": 2,
     "Bryce Mecum": 139,
     "Rossi Sun": 94,
     "metsw24-max": 11,
@@ -519,7 +523,6 @@
     "Mike Bostock": 2,
     "Judah Rand": 9,
     "andyfan": 1,
-    "Ivan Chesnov": 6,
     "Tao He": 7,
     "Austin Dickey": 7,
     "Clif Houck": 2,
@@ -1559,14 +1562,14 @@
     "2023": 2227,
     "2024": 1938,
     "2025": 1285,
-    "2026": 1284
+    "2026": 1318
   },
   "ai_assisted": {
-    "commits": 48,
+    "commits": 49,
     "authored": 0,
     "assistants": {
       "GitHub Copilot": 34,
-      "Claude": 13,
+      "Claude": 14,
       "Jules": 1
     },
     "by_month": {
@@ -1593,7 +1596,7 @@
       "2026-09": 10,
       "2026-10": 6,
       "2026-11": 8,
-      "2026-12": 1
+      "2026-12": 2
     },
     "commits_by_month": {
       "2025-01": 95,
@@ -1619,17 +1622,17 @@
       "2026-09": 150,
       "2026-10": 109,
       "2026-11": 124,
-      "2026-12": 24
+      "2026-12": 58
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 19627,
+    "commits": 19661,
     "by_kind": {
       "organization": 5216,
-      "one_person": 3193,
-      "personal": 9112,
-      "hidden": 1518,
+      "one_person": 3204,
+      "personal": 9125,
+      "hidden": 1528,
       "unknown": 15,
       "bot": 573
     },
@@ -2104,9 +2107,9 @@
       },
       "2026-Q4": {
         "organization": 32,
-        "one_person": 30,
-        "personal": 127,
-        "hidden": 57,
+        "one_person": 41,
+        "personal": 140,
+        "hidden": 67,
         "unknown": 0,
         "bot": 11
       }
@@ -2115,13 +2118,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1244,
-    "authors": 229,
-    "new_authors": 164,
+    "commits": 1278,
+    "authors": 233,
+    "new_authors": 167,
     "half_of_commits": 8
   },
   "humans": {
-    "commits": 19054,
+    "commits": 19088,
     "commits_by_year": {
       "2014": 1,
       "2015": 1,
@@ -2135,37 +2138,37 @@
       "2023": 2094,
       "2024": 1604,
       "2025": 1222,
-      "2026": 1244
+      "2026": 1278
     },
-    "active_days": 3410
+    "active_days": 3415
   },
   "timezones": {
-    "+0000": 318,
-    "+0100": 2501,
-    "+0200": 3263,
+    "+0000": 320,
+    "+0100": 2521,
+    "+0200": 3265,
     "+0300": 139,
     "+0330": 23,
     "+0400": 3,
     "+0500": 4,
-    "+0530": 601,
+    "+0530": 603,
     "+0700": 10,
-    "+0800": 736,
+    "+0800": 738,
     "+0900": 2858,
     "+1000": 9,
     "+1100": 17,
     "+1200": 35,
-    "+1300": 26,
+    "+1300": 27,
     "-0300": 176,
     "-0400": 3115,
-    "-0500": 2557,
-    "-0600": 822,
-    "-0700": 1564,
-    "-0800": 737,
+    "-0500": 2558,
+    "-0600": 823,
+    "-0700": 1566,
+    "-0800": 738,
     "-0900": 14,
     "-1000": 99
   },
   "source_lines": {
-    "added": 4391073,
-    "current": 1467783
+    "added": 4401514,
+    "current": 1476662
   }
 }

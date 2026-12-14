@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:54:56+00:00",
+  "generated_at": "2026-12-14T13:03:05+00:00",
   "name": "etcd",
   "report_path": "index.html",
   "first_commit": "2013-06-07 00:43:32",
-  "last_commit": "2026-12-04 12:21:08",
-  "age_days": 4929,
-  "active_days": 4043,
-  "total_commits": 25481,
-  "total_authors": 1162,
-  "active_authors_12mo": 109,
-  "commits_last_12mo": 1298,
-  "total_files": 1518,
-  "total_lines": 242836,
-  "lines_added": 2401334,
-  "lines_removed": 2140873,
+  "last_commit": "2026-12-14 11:59:00",
+  "age_days": 4939,
+  "active_days": 4053,
+  "total_commits": 25522,
+  "total_authors": 1166,
+  "active_authors_12mo": 114,
+  "commits_last_12mo": 1339,
+  "total_files": 1522,
+  "total_lines": 243550,
+  "lines_added": 2402624,
+  "lines_removed": 2141447,
   "total_tags": 101,
   "era": "steady",
   "top_authors": [
@@ -29,7 +29,7 @@
     },
     {
       "name": "Benjamin Wang",
-      "commits": 2336
+      "commits": 2354
     },
     {
       "name": "Marek Siarkowicz",
@@ -41,15 +41,22 @@
     }
   ],
   "author_commits": {
-    "Benjamin Wang": 2336,
-    "Wei Fu": 270,
-    "Gaurav Pande": 1,
+    "Benjamin Wang": 2354,
+    "Kirill Ilin": 2,
+    "Fu Wei": 273,
+    "Ivan Valdes": 410,
+    "Stephen Kitt": 8,
+    "Suhas Reddy": 2,
+    "Chao Chen": 66,
+    "Thomas Jungblut": 27,
+    "Abhishek Sharma": 1,
+    "Gaurav Pande": 2,
+    "Eric Blau": 2,
     "Roland Shoemaker": 1,
     "Marek Siarkowicz": 1925,
     "Nikolaus Schuetz": 1,
-    "Ivan Valdes": 405,
+    "Pruthvi Parmar": 1,
     "Siyuan Zhang": 52,
-    "Eric Blau": 1,
     "xiloss": 5,
     "Gokul Girish": 1,
     "Abhay Khot": 4,
@@ -81,9 +88,9 @@
     "Jefftree": 30,
     "Parman Mohammadalizadeh": 1,
     "Venkat Kooram": 2,
-    "Stephen Kitt": 5,
     "Davanum Srinivas": 22,
     "Nont": 71,
+    "Sebastian Gaiser": 2,
     "Josh Berkus": 2,
     "Alok Kumar Singh": 7,
     "shenmu.wy": 19,
@@ -135,7 +142,6 @@
     "joshjms": 66,
     "Gagan H R": 1,
     "Ey\u00fcp Can Akman": 1,
-    "Thomas Jungblut": 25,
     "Carter McKinnon": 1,
     "Mark Tsai": 1,
     "carsontham": 1,
@@ -213,7 +219,6 @@
     "Xiang Ji": 1,
     "Marcel Franca": 2,
     "Jiayin Mao": 5,
-    "Sebastian Gaiser": 1,
     "Thomas Gosteli": 17,
     "Guo Jix": 1,
     "wodeyoulai": 1,
@@ -261,7 +266,6 @@
     "Cenk Alti": 28,
     "Baek": 3,
     "lubronzhan": 1,
-    "Chao Chen": 65,
     "Edwin Xie": 2,
     "Shim Myeongseob": 1,
     "Will Russell": 1,
@@ -1218,7 +1222,7 @@
     "2023": 1621,
     "2024": 1553,
     "2025": 1899,
-    "2026": 1298
+    "2026": 1339
   },
   "ai_assisted": {
     "commits": 3,
@@ -1275,23 +1279,23 @@
       "2026-07": 138,
       "2026-08": 77,
       "2026-09": 60,
-      "2026-10": 89,
-      "2026-11": 124,
-      "2026-12": 7
+      "2026-10": 92,
+      "2026-11": 126,
+      "2026-12": 43
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 25481,
+    "commits": 25522,
     "by_kind": {
-      "organization": 9920,
-      "one_person": 2422,
-      "personal": 12570,
-      "hidden": 227,
+      "organization": 9935,
+      "one_person": 2421,
+      "personal": 12596,
+      "hidden": 228,
       "unknown": 7,
       "bot": 335
     },
-    "organization_count": 39,
+    "organization_count": 40,
     "last_12mo_from": "2026-01",
     "top": [
       {
@@ -1304,11 +1308,11 @@
       },
       {
         "organization": "google.com",
-        "commits": 3264,
-        "commits_last_12mo": 316,
+        "commits": 3265,
+        "commits_last_12mo": 317,
         "addresses": 36,
         "first_commit": "2014-10-30",
-        "last_commit": "2026-11-29"
+        "last_commit": "2026-12-02"
       },
       {
         "organization": "vmware.com",
@@ -1336,11 +1340,11 @@
       },
       {
         "organization": "redhat.com",
-        "commits": 205,
-        "commits_last_12mo": 5,
+        "commits": 210,
+        "commits_last_12mo": 10,
         "addresses": 22,
         "first_commit": "2015-05-30",
-        "last_commit": "2026-10-08"
+        "last_commit": "2026-12-11"
       },
       {
         "organization": "ntt.co.jp",
@@ -1397,6 +1401,14 @@
         "addresses": 2,
         "first_commit": "2023-12-06",
         "last_commit": "2026-11-24"
+      },
+      {
+        "organization": "nvidia.com",
+        "commits": 9,
+        "commits_last_12mo": 9,
+        "addresses": 2,
+        "first_commit": "2026-08-13",
+        "last_commit": "2026-12-10"
       },
       {
         "organization": "jd.com",
@@ -1657,18 +1669,18 @@
         "bot": 21
       },
       "2026-Q3": {
-        "organization": 14,
-        "one_person": 67,
+        "organization": 22,
+        "one_person": 59,
         "personal": 121,
         "hidden": 44,
         "unknown": 0,
         "bot": 29
       },
       "2026-Q4": {
-        "organization": 27,
-        "one_person": 61,
-        "personal": 103,
-        "hidden": 9,
+        "organization": 34,
+        "one_person": 68,
+        "personal": 129,
+        "hidden": 10,
         "unknown": 0,
         "bot": 20
       }
@@ -1677,13 +1689,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1210,
-    "authors": 106,
-    "new_authors": 80,
+    "commits": 1251,
+    "authors": 112,
+    "new_authors": 84,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 25146,
+    "commits": 25187,
     "commits_by_year": {
       "2013": 1220,
       "2014": 2950,
@@ -1698,20 +1710,20 @@
       "2023": 1545,
       "2024": 1464,
       "2025": 1828,
-      "2026": 1210
+      "2026": 1251
     },
-    "active_days": 4028
+    "active_days": 4038
   },
   "timezones": {
-    "+0000": 1416,
-    "+0100": 2151,
-    "+0200": 2265,
+    "+0000": 1434,
+    "+0100": 2155,
+    "+0200": 2267,
     "+0300": 87,
     "+0330": 7,
     "+0400": 8,
     "+0430": 2,
-    "+0500": 15,
-    "+0530": 357,
+    "+0500": 17,
+    "+0530": 358,
     "+0600": 1,
     "+0700": 20,
     "+0800": 1955,
@@ -1723,14 +1735,14 @@
     "+1300": 127,
     "-0300": 27,
     "-0400": 828,
-    "-0500": 658,
+    "-0500": 664,
     "-0600": 143,
     "-0700": 10249,
-    "-0800": 4514,
+    "-0800": 4522,
     "-1000": 2
   },
   "source_lines": {
-    "added": 930339,
-    "current": 242836
+    "added": 931299,
+    "current": 243550
   }
 }

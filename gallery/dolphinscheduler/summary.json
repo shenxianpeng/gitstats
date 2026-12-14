@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:59:10+00:00",
+  "generated_at": "2026-12-14T13:07:38+00:00",
   "name": "Apache DolphinScheduler",
   "report_path": "index.html",
   "first_commit": "2019-03-01 16:39:25",
-  "last_commit": "2026-12-07 03:17:28",
-  "age_days": 2838,
-  "active_days": 1929,
-  "total_commits": 9149,
-  "total_authors": 677,
-  "active_authors_12mo": 69,
-  "commits_last_12mo": 340,
-  "total_files": 4934,
-  "total_lines": 461632,
-  "lines_added": 1697639,
-  "lines_removed": 1231682,
+  "last_commit": "2026-12-14 03:07:02",
+  "age_days": 2845,
+  "active_days": 1933,
+  "total_commits": 9155,
+  "total_authors": 680,
+  "active_authors_12mo": 72,
+  "commits_last_12mo": 346,
+  "total_files": 4988,
+  "total_lines": 469457,
+  "lines_added": 1711258,
+  "lines_removed": 1237478,
   "total_tags": 8,
   "era": "quiet",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Wenjun",
-      "commits": 544
+      "commits": 546
     },
     {
       "name": "qiaozhanwei",
@@ -41,8 +41,12 @@
     }
   ],
   "author_commits": {
+    "Rose-MYS": 1,
+    "ylwf278": 1,
+    "victor": 1,
+    "Wenjun": 546,
+    "xiangzihao": 311,
     "Jay Choukikar": 3,
-    "Wenjun": 544,
     "AlicY": 2,
     "mengzhe gan": 6,
     "Vivek Yadav": 1,
@@ -61,7 +65,6 @@
     "suyc": 58,
     "wank125": 1,
     "ThreeFire1": 2,
-    "xiangzihao": 310,
     "Yanjun Qiu": 3,
     "huangsheng": 13,
     "chovygo": 3,
@@ -727,7 +730,7 @@
     "2023": 571,
     "2024": 429,
     "2025": 224,
-    "2026": 340
+    "2026": 346
   },
   "ai_assisted": {
     "commits": 1,
@@ -785,17 +788,17 @@
       "2026-09": 26,
       "2026-10": 31,
       "2026-11": 26,
-      "2026-12": 8
+      "2026-12": 14
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9149,
+    "commits": 9155,
     "by_kind": {
-      "organization": 1595,
+      "organization": 1597,
       "one_person": 414,
-      "personal": 5354,
-      "hidden": 1783,
+      "personal": 5356,
+      "hidden": 1785,
       "unknown": 1,
       "bot": 2
     },
@@ -804,11 +807,11 @@
     "top": [
       {
         "organization": "apache.org",
-        "commits": 812,
-        "commits_last_12mo": 97,
+        "commits": 814,
+        "commits_last_12mo": 99,
         "addresses": 18,
         "first_commit": "2020-03-08",
-        "last_commit": "2026-12-04"
+        "last_commit": "2026-12-08"
       },
       {
         "organization": "analysys.com.cn",
@@ -893,10 +896,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 13,
+        "organization": 15,
         "one_person": 4,
-        "personal": 36,
-        "hidden": 12,
+        "personal": 38,
+        "hidden": 14,
         "unknown": 0,
         "bot": 0
       }
@@ -905,13 +908,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 340,
-    "authors": 68,
-    "new_authors": 52,
+    "commits": 346,
+    "authors": 71,
+    "new_authors": 55,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 9147,
+    "commits": 9153,
     "commits_by_year": {
       "2019": 1889,
       "2020": 2359,
@@ -920,9 +923,9 @@
       "2023": 571,
       "2024": 429,
       "2025": 224,
-      "2026": 340
+      "2026": 346
     },
-    "active_days": 1929
+    "active_days": 1933
   },
   "timezones": {
     "+0000": 3,
@@ -933,19 +936,19 @@
     "+0530": 35,
     "+0545": 1,
     "+0700": 3,
-    "+0800": 9014,
+    "+0800": 9019,
     "+0900": 3,
     "+1000": 10,
     "+1100": 1,
     "-0300": 1,
     "-0400": 10,
-    "-0500": 11,
+    "-0500": 12,
     "-0600": 15,
     "-0700": 8,
     "-0800": 2
   },
   "source_lines": {
-    "added": 1837497,
-    "current": 461632
+    "added": 1851116,
+    "current": 469457
   }
 }

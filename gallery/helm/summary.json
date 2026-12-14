@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:54:57+00:00",
+  "generated_at": "2026-12-14T13:03:38+00:00",
   "name": "Helm",
   "report_path": "index.html",
   "first_commit": "2015-11-02 23:52:56",
-  "last_commit": "2026-12-06 21:58:02",
-  "age_days": 4052,
-  "active_days": 2465,
-  "total_commits": 10067,
+  "last_commit": "2026-12-12 13:16:52",
+  "age_days": 4058,
+  "active_days": 2468,
+  "total_commits": 10072,
   "total_authors": 955,
-  "active_authors_12mo": 87,
-  "commits_last_12mo": 807,
+  "active_authors_12mo": 86,
+  "commits_last_12mo": 812,
   "total_files": 2060,
-  "total_lines": 118846,
-  "lines_added": 349336,
-  "lines_removed": 211614,
+  "total_lines": 118969,
+  "lines_added": 349512,
+  "lines_removed": 211668,
   "total_tags": 43,
   "era": "steady",
   "top_authors": [
@@ -41,10 +41,11 @@
     }
   ],
   "author_commits": {
+    "Feruzjon Muyassarov": 2,
+    "Terry Howe": 260,
     "George Jenkins": 316,
     "Andrew Block": 52,
     "Evans Mungai": 106,
-    "Terry Howe": 259,
     "ViktorBystrov72": 2,
     "Weiyi Li": 1,
     "omrimaor-scaleops": 1,
@@ -119,7 +120,6 @@
     "Philipp Born": 1,
     "Jeevan Yewale": 1,
     "Sarfraj Khan": 2,
-    "Feruzjon Muyassarov": 1,
     "Gergely Brautigam": 1,
     "majiayu000": 1,
     "jylenhof": 1,
@@ -1009,7 +1009,7 @@
     "2023": 439,
     "2024": 618,
     "2025": 1342,
-    "2026": 807
+    "2026": 812
   },
   "ai_assisted": {
     "commits": 31,
@@ -1070,19 +1070,19 @@
       "2026-09": 37,
       "2026-10": 26,
       "2026-11": 31,
-      "2026-12": 9
+      "2026-12": 14
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 10067,
+    "commits": 10072,
     "by_kind": {
-      "organization": 3710,
+      "organization": 3711,
       "one_person": 2186,
-      "personal": 2802,
+      "personal": 2803,
       "hidden": 863,
       "unknown": 10,
-      "bot": 496
+      "bot": 499
     },
     "organization_count": 32,
     "last_12mo_from": "2026-01",
@@ -1176,6 +1176,14 @@
         "last_commit": "2026-11-18"
       },
       {
+        "organization": "est.tech",
+        "commits": 14,
+        "commits_last_12mo": 1,
+        "addresses": 3,
+        "first_commit": "2022-10-27",
+        "last_commit": "2026-12-12"
+      },
+      {
         "organization": "huawei.com",
         "commits": 14,
         "commits_last_12mo": 0,
@@ -1198,14 +1206,6 @@
         "addresses": 3,
         "first_commit": "2017-05-10",
         "last_commit": "2018-01-10"
-      },
-      {
-        "organization": "est.tech",
-        "commits": 13,
-        "commits_last_12mo": 0,
-        "addresses": 3,
-        "first_commit": "2022-10-27",
-        "last_commit": "2025-10-22"
       },
       {
         "organization": "vmware.com",
@@ -1402,25 +1402,25 @@
         "bot": 61
       },
       "2026-Q4": {
-        "organization": 1,
+        "organization": 2,
         "one_person": 3,
-        "personal": 26,
+        "personal": 27,
         "hidden": 7,
         "unknown": 0,
-        "bot": 29
+        "bot": 32
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 648,
-    "authors": 77,
+    "commits": 650,
+    "authors": 78,
     "new_authors": 58,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 9571,
+    "commits": 9573,
     "commits_by_year": {
       "2015": 237,
       "2016": 2248,
@@ -1433,14 +1433,14 @@
       "2023": 383,
       "2024": 529,
       "2025": 1218,
-      "2026": 648
+      "2026": 650
     },
-    "active_days": 2383
+    "active_days": 2384
   },
   "timezones": {
     "+0000": 797,
     "+0100": 756,
-    "+0200": 550,
+    "+0200": 551,
     "+0300": 114,
     "+0330": 4,
     "+0400": 3,
@@ -1460,12 +1460,12 @@
     "-0400": 1133,
     "-0500": 768,
     "-0600": 1673,
-    "-0700": 2370,
-    "-0800": 1183,
+    "-0700": 2372,
+    "-0800": 1185,
     "-1000": 1
   },
   "source_lines": {
-    "added": 323240,
-    "current": 118846
+    "added": 323394,
+    "current": 118969
   }
 }

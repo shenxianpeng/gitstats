@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:54:15+00:00",
+  "generated_at": "2026-12-14T13:02:23+00:00",
   "name": "Qwen Code",
   "report_path": "index.html",
   "first_commit": "2025-04-16 04:41:08",
-  "last_commit": "2026-12-07 06:26:49",
-  "age_days": 601,
-  "active_days": 559,
-  "total_commits": 13494,
-  "total_authors": 653,
-  "active_authors_12mo": 351,
-  "commits_last_12mo": 10339,
-  "total_files": 21470,
-  "total_lines": 9184498,
-  "lines_added": 11733059,
-  "lines_removed": 2455025,
+  "last_commit": "2026-12-14 12:52:19",
+  "age_days": 608,
+  "active_days": 566,
+  "total_commits": 14242,
+  "total_authors": 660,
+  "active_authors_12mo": 358,
+  "commits_last_12mo": 11087,
+  "total_files": 23194,
+  "total_lines": 9849425,
+  "lines_added": 12582348,
+  "lines_removed": 2610603,
   "total_tags": 99,
   "era": "steady",
   "top_authors": [
     {
       "name": "Shaojin Wen",
-      "commits": 2086
+      "commits": 2418
     },
     {
       "name": "\u6613\u826f",
-      "commits": 1977
+      "commits": 2144
     },
     {
       "name": "tanzhenxin",
@@ -33,48 +33,59 @@
     },
     {
       "name": "jinye",
-      "commits": 930
+      "commits": 1037
     },
     {
       "name": "qqqys",
-      "commits": 684
+      "commits": 756
     }
   ],
   "author_commits": {
-    "Shaojin Wen": 2086,
-    "qqqys": 684,
+    "callmeYe": 227,
+    "Shaojin Wen": 2418,
+    "\u6613\u826f": 2144,
+    "jinye": 1037,
+    "qqqys": 756,
+    "liuxuely0626": 12,
+    "Lyle": 3,
+    "samuelhsin": 20,
+    "Sumire Studio": 6,
+    "JasonH": 2,
+    "duya-aaa": 1,
+    "JQuery": 1,
+    "Yufeng He": 64,
+    "Bob.qwencode": 74,
+    "Afloat": 31,
+    "rockybot2026": 4,
+    "LIU YUXIN": 1,
+    "SpicyTree": 3,
+    "Gabs Ferreira": 1,
+    "Andrey": 16,
+    "Yogev Heskia": 1,
+    "Hu Zijun": 1,
+    "ChiGao": 162,
+    "Jiankai Xiao": 17,
+    "qwen-code-dev-bot": 299,
+    "Dragon": 155,
     "Heyang Wang": 24,
-    "jinye": 930,
-    "liuxuely0626": 9,
-    "\u6613\u826f": 1977,
-    "Bob.qwencode": 64,
     "Pulkit Chowdry": 2,
-    "Andrey": 13,
     "SaladDay": 1,
     "bluefateludi": 6,
-    "Dragon": 151,
     "Keswyk Cheung": 1,
-    "Jiankai Xiao": 16,
     "iterationjia": 1,
     "dreamWB": 31,
-    "ChiGao": 158,
-    "callmeYe": 203,
     "liuxuezhuo": 3,
     "Jabrail": 16,
     "Hashim Syed": 1,
     "SpecStream": 1,
     "Job Natdhanai": 3,
-    "Yufeng He": 63,
     "LelandJ": 1,
     "chencheng (\u4e91\u8c26)": 18,
     "2SinceJuly": 18,
-    "SpicyTree": 1,
     "Morse": 1,
-    "qwen-code-dev-bot": 298,
     "Sergey Bessonov": 4,
     "Lu Yi": 2,
     "Hu Hongwei": 1,
-    "Lyle": 1,
     "Kun De": 16,
     "Jae Birdsall": 1,
     "now-ing": 9,
@@ -83,7 +94,6 @@
     "XIQI": 9,
     "\u66f9\u6f47\u7f24": 15,
     "Matt Van Horn": 12,
-    "Afloat": 29,
     "LeiZhang": 4,
     "Lucien": 5,
     "Mohammed Alkindi": 3,
@@ -98,7 +108,6 @@
     "Sergei P": 12,
     "zhangxy-zju": 20,
     "Tianyuan": 14,
-    "samuelhsin": 19,
     "ytahdn": 260,
     "\u70fd\u5b81": 9,
     "Oscar": 2,
@@ -119,7 +128,6 @@
     "jianyx1": 5,
     "Fede Kamelhar": 1,
     "Zhu Lei": 6,
-    "Xiaonan Li": 4,
     "Yaroslav Sivakov": 4,
     "Feng": 1,
     "RunMintOn": 1,
@@ -136,7 +144,6 @@
     "ChengFa": 1,
     "\u987e\u76fc": 378,
     "Wayner Barrios": 2,
-    "rockybot2026": 2,
     "Edenman": 29,
     "sxl-lucky7": 2,
     "Barry": 7,
@@ -697,18 +704,19 @@
   },
   "commits_by_year": {
     "2025": 3155,
-    "2026": 10339
+    "2026": 11087
   },
   "ai_assisted": {
-    "commits": 672,
+    "commits": 674,
     "authored": 6,
     "assistants": {
-      "Claude": 528,
+      "Claude": 529,
       "Gemini": 67,
       "Cursor": 40,
       "GitHub Copilot": 25,
-      "Codex": 11,
+      "Codex": 12,
       "Jules": 3,
+      "ChatGPT": 1,
       "Factory Droid": 1,
       "Unnamed assistant": 1
     },
@@ -736,7 +744,7 @@
       "2026-09": 73,
       "2026-10": 20,
       "2026-11": 37,
-      "2026-12": 3
+      "2026-12": 5
     },
     "commits_by_month": {
       "2025-01": 0,
@@ -762,17 +770,17 @@
       "2026-09": 1181,
       "2026-10": 1449,
       "2026-11": 1383,
-      "2026-12": 320
+      "2026-12": 1068
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 13494,
+    "commits": 14242,
     "by_kind": {
-      "organization": 3425,
-      "one_person": 559,
-      "personal": 8145,
-      "hidden": 1243,
+      "organization": 3757,
+      "one_person": 562,
+      "personal": 8544,
+      "hidden": 1257,
       "unknown": 31,
       "bot": 91
     },
@@ -781,11 +789,11 @@
     "top": [
       {
         "organization": "alibaba-inc.com",
-        "commits": 2564,
-        "commits_last_12mo": 2427,
+        "commits": 2896,
+        "commits_last_12mo": 2759,
         "addresses": 21,
         "first_commit": "2025-06-26",
-        "last_commit": "2026-12-07"
+        "last_commit": "2026-12-14"
       },
       {
         "organization": "google.com",
@@ -854,10 +862,10 @@
         "bot": 33
       },
       "2026-Q4": {
-        "organization": 1028,
-        "one_person": 162,
-        "personal": 1816,
-        "hidden": 145,
+        "organization": 1360,
+        "one_person": 165,
+        "personal": 2215,
+        "hidden": 159,
         "unknown": 0,
         "bot": 1
       }
@@ -866,43 +874,43 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 10335,
-    "authors": 347,
-    "new_authors": 327,
+    "commits": 11083,
+    "authors": 354,
+    "new_authors": 334,
     "half_of_commits": 4
   },
   "humans": {
-    "commits": 13403,
+    "commits": 14151,
     "commits_by_year": {
       "2025": 3140,
-      "2026": 10263
+      "2026": 11011
     },
-    "active_days": 559
+    "active_days": 566
   },
   "timezones": {
     "+0000": 2671,
     "+0100": 125,
-    "+0200": 80,
-    "+0300": 81,
+    "+0200": 81,
+    "+0300": 84,
     "+0400": 4,
     "+0500": 14,
     "+0530": 74,
     "+0545": 1,
     "+0600": 1,
     "+0700": 9,
-    "+0800": 8206,
+    "+0800": 8944,
     "+0900": 88,
     "+1000": 17,
-    "+1100": 4,
-    "-0300": 8,
+    "+1100": 6,
+    "-0300": 9,
     "-0400": 408,
     "-0500": 55,
     "-0600": 18,
-    "-0700": 1347,
-    "-0800": 283
+    "-0700": 1348,
+    "-0800": 285
   },
   "source_lines": {
-    "added": 11875005,
-    "current": 9184498
+    "added": 12672601,
+    "current": 9849425
   }
 }

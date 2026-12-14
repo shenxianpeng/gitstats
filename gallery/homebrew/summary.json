@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T07:01:48+00:00",
+  "generated_at": "2026-12-14T13:10:52+00:00",
   "name": "Homebrew",
   "report_path": "index.html",
   "first_commit": "2009-05-20 23:04:11",
-  "last_commit": "2026-12-06 20:47:42",
-  "age_days": 6409,
-  "active_days": 5645,
-  "total_commits": 54476,
-  "total_authors": 1338,
-  "active_authors_12mo": 201,
-  "commits_last_12mo": 6727,
-  "total_files": 3551,
-  "total_lines": 517306,
-  "lines_added": 2059826,
-  "lines_removed": 1482319,
-  "total_tags": 547,
+  "last_commit": "2026-12-14 12:41:05",
+  "age_days": 6417,
+  "active_days": 5653,
+  "total_commits": 54602,
+  "total_authors": 1342,
+  "active_authors_12mo": 204,
+  "commits_last_12mo": 6853,
+  "total_files": 3560,
+  "total_lines": 519833,
+  "lines_added": 2068162,
+  "lines_removed": 1487909,
+  "total_tags": 549,
   "era": "peak",
   "top_authors": [
     {
       "name": "Mike McQuaid",
-      "commits": 15056
+      "commits": 15114
     },
     {
       "name": "BrewTestBot",
-      "commits": 3369
+      "commits": 3371
     },
     {
       "name": "Markus Reiter",
@@ -41,25 +41,30 @@
     }
   ],
   "author_commits": {
-    "Mike McQuaid": 15056,
-    "Harald Nordgren": 294,
-    "Patrick Linnane": 1619,
-    "Douglas Eichelberger": 1056,
+    "Mike McQuaid": 15114,
+    "Harald Nordgren": 313,
+    "Bevan Kay": 329,
+    "hyuraku": 390,
+    "junbaor": 1,
+    "Patrick Linnane": 1624,
+    "BrewTestBot": 3371,
+    "Ruoyu Zhong": 603,
+    "capric98": 1,
+    "Douglas Eichelberger": 1062,
+    "Carlo Cabrera": 1228,
+    "Kensuke Yanase": 1,
+    "Andrew Nesbitt": 120,
+    "Caleb Xu": 91,
+    "DmitriyLewen": 2,
     "Michael Cho": 639,
-    "Andrew Nesbitt": 112,
-    "hyuraku": 382,
-    "Carlo Cabrera": 1227,
     "Muhammed Ali K\u00f6sen": 1,
     "Steve Peters": 77,
     "Daeho Ro": 48,
     "Justin Krehel": 76,
-    "Ruoyu Zhong": 600,
     "aseeb shibin": 1,
     "Jan Schermer": 3,
     "happy-dudu": 1,
     "lingyicute": 3,
-    "BrewTestBot": 3369,
-    "Bevan Kay": 324,
     "Francois-Xavier Coudert": 91,
     "Michka Popoff": 224,
     "Thierry Moisan": 65,
@@ -98,7 +103,6 @@
     "adamv": 1074,
     "Issy Long": 1039,
     "Sakutaro Shiina": 12,
-    "Caleb Xu": 90,
     "Rui Chen": 48,
     "Nick Reilingh": 2,
     "gritse": 2,
@@ -1398,7 +1402,7 @@
     "2023": 4255,
     "2024": 5411,
     "2025": 4570,
-    "2026": 6727
+    "2026": 6853
   },
   "ai_assisted": {
     "commits": 224,
@@ -1458,21 +1462,21 @@
       "2026-07": 971,
       "2026-08": 640,
       "2026-09": 761,
-      "2026-10": 485,
-      "2026-11": 874,
-      "2026-12": 143
+      "2026-10": 486,
+      "2026-11": 875,
+      "2026-12": 267
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 54476,
+    "commits": 54602,
     "by_kind": {
       "organization": 1125,
-      "one_person": 27576,
-      "personal": 16131,
-      "hidden": 7000,
+      "one_person": 27651,
+      "personal": 16165,
+      "hidden": 7012,
       "unknown": 49,
-      "bot": 2595
+      "bot": 2600
     },
     "organization_count": 19,
     "last_12mo_from": "2026-01",
@@ -1689,24 +1693,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 933,
-        "personal": 348,
-        "hidden": 166,
+        "one_person": 1008,
+        "personal": 382,
+        "hidden": 178,
         "unknown": 0,
-        "bot": 55
+        "bot": 60
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 6529,
-    "authors": 194,
-    "new_authors": 128,
+    "commits": 6650,
+    "authors": 198,
+    "new_authors": 132,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 51881,
+    "commits": 52002,
     "commits_by_year": {
       "2009": 617,
       "2010": 567,
@@ -1725,41 +1729,41 @@
       "2023": 4098,
       "2024": 4850,
       "2025": 4188,
-      "2026": 6529
+      "2026": 6650
     },
-    "active_days": 5642
+    "active_days": 5650
   },
   "timezones": {
-    "+0000": 17249,
-    "+0100": 12633,
+    "+0000": 17333,
+    "+0100": 12650,
     "+0200": 3706,
-    "+0300": 297,
+    "+0300": 299,
     "+0330": 1,
     "+0400": 26,
     "+0500": 16,
     "+0530": 840,
     "+0600": 6,
     "+0700": 18,
-    "+0800": 2754,
-    "+0900": 611,
+    "+0800": 2755,
+    "+0900": 619,
     "+0930": 1,
     "+1000": 509,
     "+1030": 3,
-    "+1100": 339,
+    "+1100": 343,
     "+1200": 34,
     "+1300": 16,
     "-0200": 2,
     "-0230": 1,
     "-0300": 89,
     "-0400": 3879,
-    "-0500": 4536,
-    "-0600": 927,
-    "-0700": 3945,
-    "-0800": 2032,
+    "-0500": 4537,
+    "-0600": 928,
+    "-0700": 3946,
+    "-0800": 2039,
     "-1000": 6
   },
   "source_lines": {
-    "added": 1907161,
-    "current": 517306
+    "added": 1915519,
+    "current": 519833
   }
 }

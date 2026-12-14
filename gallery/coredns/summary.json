@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:55:22+00:00",
+  "generated_at": "2026-12-14T13:04:00+00:00",
   "name": "CoreDNS",
   "report_path": "index.html",
   "first_commit": "2016-03-18 20:57:35",
-  "last_commit": "2026-12-07 05:30:31",
-  "age_days": 3916,
-  "active_days": 1703,
-  "total_commits": 5294,
-  "total_authors": 532,
-  "active_authors_12mo": 101,
-  "commits_last_12mo": 756,
-  "total_files": 1086,
-  "total_lines": 154243,
-  "lines_added": 15110397,
-  "lines_removed": 14954940,
+  "last_commit": "2026-12-13 04:02:15",
+  "age_days": 3922,
+  "active_days": 1708,
+  "total_commits": 5315,
+  "total_authors": 538,
+  "active_authors_12mo": 105,
+  "commits_last_12mo": 777,
+  "total_files": 1094,
+  "total_lines": 155856,
+  "lines_added": 15112148,
+  "lines_removed": 14955036,
   "total_tags": 85,
   "era": "peak",
   "top_authors": [
@@ -41,13 +41,22 @@
     }
   ],
   "author_commits": {
+    "BlueT - Matthew Lien - \u7df4\u5586\u660e": 1,
+    "Md. Amdadul Bari Imad": 3,
+    "ump45nose": 19,
+    "Paco Cartones": 8,
+    "baltasarblanco": 10,
+    "bk := os.Getenv(NAME)": 1,
+    "HyeonBin Im": 3,
+    "Dean Chen": 1,
+    "Sina": 2,
+    "Ivan (\uc774\ubc18) Porta": 1,
+    "houyuwushang": 45,
     "Ilya Kulakov": 15,
-    "Md. Amdadul Bari Imad": 2,
     "Simon Vasconcelos Lee": 1,
     "Mich\u00e9e lengronne": 2,
     "Aradhya Jain": 7,
     "yash": 3,
-    "ump45nose": 18,
     "Perfloop Agent": 5,
     "Ben Kochie": 34,
     "Josu\u00e9 Barros": 1,
@@ -57,7 +66,6 @@
     "Yash Singh": 5,
     "Rob Weir": 2,
     "Adham Kiwan": 1,
-    "houyuwushang": 43,
     "Arpit Jain": 1,
     "Louis Opter": 1,
     "Dene Farrell": 1,
@@ -69,7 +77,6 @@
     "Ville Vesilehto": 160,
     "mrchatam": 1,
     "Qingyuan Wang": 1,
-    "baltasarblanco": 9,
     "Pujitha Paladugu": 3,
     "Ahmad Mehrabi": 1,
     "myohannes": 2,
@@ -82,7 +89,6 @@
     "Amila Senadheera": 4,
     "Saleh": 5,
     "Sak\u0131p Han Dursun": 1,
-    "Paco Cartones": 4,
     "sam lockart": 1,
     "Zhao Jianing": 3,
     "Manuel R\u00fcger": 14,
@@ -585,7 +591,7 @@
     "2023": 299,
     "2024": 234,
     "2025": 493,
-    "2026": 756
+    "2026": 777
   },
   "ai_assisted": {
     "commits": 12,
@@ -645,19 +651,19 @@
       "2026-09": 82,
       "2026-10": 75,
       "2026-11": 57,
-      "2026-12": 22
+      "2026-12": 43
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5294,
+    "commits": 5315,
     "by_kind": {
       "organization": 594,
-      "one_person": 1706,
-      "personal": 770,
-      "hidden": 363,
+      "one_person": 1709,
+      "personal": 776,
+      "hidden": 372,
       "unknown": 0,
-      "bot": 1861
+      "bot": 1864
     },
     "organization_count": 12,
     "last_12mo_from": "2026-01",
@@ -818,24 +824,24 @@
       },
       "2026-Q4": {
         "organization": 5,
-        "one_person": 19,
-        "personal": 31,
-        "hidden": 39,
+        "one_person": 22,
+        "personal": 37,
+        "hidden": 48,
         "unknown": 0,
-        "bot": 60
+        "bot": 63
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 406,
-    "authors": 97,
-    "new_authors": 83,
-    "half_of_commits": 4
+    "commits": 424,
+    "authors": 103,
+    "new_authors": 89,
+    "half_of_commits": 5
   },
   "humans": {
-    "commits": 3433,
+    "commits": 3451,
     "commits_by_year": {
       "2016": 480,
       "2017": 509,
@@ -847,39 +853,39 @@
       "2023": 91,
       "2024": 68,
       "2025": 184,
-      "2026": 406
+      "2026": 424
     },
-    "active_days": 1484
+    "active_days": 1489
   },
   "timezones": {
     "+0000": 748,
-    "+0100": 882,
+    "+0100": 886,
     "+0200": 522,
     "+0300": 301,
-    "+0330": 7,
+    "+0330": 9,
     "+0400": 16,
     "+0430": 3,
-    "+0500": 3,
+    "+0500": 4,
     "+0530": 57,
-    "+0600": 3,
+    "+0600": 4,
     "+0700": 20,
-    "+0800": 295,
-    "+0900": 24,
+    "+0800": 299,
+    "+0900": 28,
     "+0930": 1,
     "+1000": 5,
     "+1030": 2,
     "+1100": 2,
     "+1200": 1,
     "+1300": 3,
-    "-0300": 28,
+    "-0300": 30,
     "-0400": 513,
     "-0500": 289,
     "-0600": 29,
     "-0700": 1098,
-    "-0800": 442
+    "-0800": 445
   },
   "source_lines": {
-    "added": 264063,
-    "current": 154243
+    "added": 265768,
+    "current": 155856
   }
 }

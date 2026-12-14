@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:51:08+00:00",
+  "generated_at": "2026-12-14T12:59:39+00:00",
   "name": "pytest",
   "report_path": "index.html",
   "first_commit": "2007-01-24 14:24:01",
-  "last_commit": "2026-12-06 06:40:17",
-  "age_days": 7256,
-  "active_days": 4094,
-  "total_commits": 17983,
-  "total_authors": 1132,
-  "active_authors_12mo": 133,
-  "commits_last_12mo": 865,
-  "total_files": 667,
-  "total_lines": 184602,
-  "lines_added": 619552,
-  "lines_removed": 432758,
+  "last_commit": "2026-12-13 07:19:46",
+  "age_days": 7263,
+  "active_days": 4098,
+  "total_commits": 17994,
+  "total_authors": 1134,
+  "active_authors_12mo": 132,
+  "commits_last_12mo": 876,
+  "total_files": 666,
+  "total_lines": 184582,
+  "lines_added": 619868,
+  "lines_removed": 433094,
   "total_tags": 154,
   "era": "steady",
   "top_authors": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "Ronny Pfannschmidt",
-      "commits": 1332
+      "commits": 1335
     },
     {
       "name": "Daniel Hahler",
@@ -41,9 +41,11 @@
     }
   ],
   "author_commits": {
-    "Ronny Pfannschmidt": 1332,
+    "Pierre Sassoulas": 200,
+    "Ronny Pfannschmidt": 1335,
+    "Toma Ionescu": 2,
+    "noahnu": 1,
     "Claude": 24,
-    "Pierre Sassoulas": 196,
     "Suresh Babu Santhakumar": 2,
     "Mohit-Gaur75": 1,
     "Harp404": 4,
@@ -1194,13 +1196,13 @@
     "2023": 640,
     "2024": 935,
     "2025": 680,
-    "2026": 865
+    "2026": 876
   },
   "ai_assisted": {
-    "commits": 164,
+    "commits": 170,
     "authored": 25,
     "assistants": {
-      "Claude": 150,
+      "Claude": 156,
       "Codex": 9,
       "Cursor": 3,
       "ChatGPT": 2,
@@ -1227,11 +1229,11 @@
       "2026-05": 7,
       "2026-06": 6,
       "2026-07": 38,
-      "2026-08": 36,
+      "2026-08": 37,
       "2026-09": 17,
       "2026-10": 27,
       "2026-11": 30,
-      "2026-12": 1
+      "2026-12": 6
     },
     "commits_by_month": {
       "2025-01": 52,
@@ -1253,23 +1255,23 @@
       "2026-05": 92,
       "2026-06": 90,
       "2026-07": 111,
-      "2026-08": 104,
+      "2026-08": 105,
       "2026-09": 71,
       "2026-10": 94,
-      "2026-11": 78,
-      "2026-12": 4
+      "2026-11": 79,
+      "2026-12": 13
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17983,
+    "commits": 17994,
     "by_kind": {
       "organization": 1028,
-      "one_person": 8356,
-      "personal": 6066,
+      "one_person": 8361,
+      "personal": 6071,
       "hidden": 655,
       "unknown": 1084,
-      "bot": 794
+      "bot": 795
     },
     "organization_count": 21,
     "last_12mo_from": "2026-01",
@@ -1495,31 +1497,31 @@
       "2026-Q3": {
         "organization": 2,
         "one_person": 136,
-        "personal": 81,
+        "personal": 82,
         "hidden": 24,
         "unknown": 0,
         "bot": 43
       },
       "2026-Q4": {
         "organization": 3,
-        "one_person": 61,
-        "personal": 40,
+        "one_person": 66,
+        "personal": 44,
         "hidden": 45,
         "unknown": 0,
-        "bot": 27
+        "bot": 28
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 717,
-    "authors": 129,
-    "new_authors": 109,
+    "commits": 727,
+    "authors": 131,
+    "new_authors": 111,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 17189,
+    "commits": 17199,
     "commits_by_year": {
       "2007": 580,
       "2008": 175,
@@ -1540,14 +1542,14 @@
       "2023": 522,
       "2024": 770,
       "2025": 523,
-      "2026": 717
+      "2026": 727
     },
-    "active_days": 3920
+    "active_days": 3924
   },
   "timezones": {
-    "+0000": 976,
-    "+0100": 3888,
-    "+0200": 5353,
+    "+0000": 977,
+    "+0100": 3896,
+    "+0200": 5354,
     "+0300": 1364,
     "+0330": 19,
     "+0400": 3,
@@ -1566,14 +1568,14 @@
     "-0200": 748,
     "-0300": 3268,
     "-0400": 437,
-    "-0500": 457,
+    "-0500": 458,
     "-0600": 88,
     "-0700": 736,
     "-0800": 236,
     "-1000": 7
   },
   "source_lines": {
-    "added": 652554,
-    "current": 184602
+    "added": 652880,
+    "current": 184582
   }
 }

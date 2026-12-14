@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:52:52+00:00",
+  "generated_at": "2026-12-14T13:01:31+00:00",
   "name": "goose",
   "report_path": "index.html",
   "first_commit": "2024-08-23 23:39:04",
-  "last_commit": "2026-12-04 15:59:19",
-  "age_days": 833,
-  "active_days": 679,
-  "total_commits": 6175,
-  "total_authors": 691,
-  "active_authors_12mo": 432,
-  "commits_last_12mo": 3129,
-  "total_files": 2638,
-  "total_lines": 1113418,
-  "lines_added": 2575502,
-  "lines_removed": 1411582,
-  "total_tags": 96,
+  "last_commit": "2026-12-11 22:58:45",
+  "age_days": 840,
+  "active_days": 684,
+  "total_commits": 6204,
+  "total_authors": 696,
+  "active_authors_12mo": 434,
+  "commits_last_12mo": 3158,
+  "total_files": 2647,
+  "total_lines": 1117634,
+  "lines_added": 2614982,
+  "lines_removed": 1446275,
+  "total_tags": 97,
   "era": "peak",
   "top_authors": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "Douwe Osinga",
-      "commits": 341
+      "commits": 344
     },
     {
       "name": "Alex Hancock",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Jack Amadeo",
-      "commits": 303
+      "commits": 305
     },
     {
       "name": "Michael Neale",
@@ -41,15 +41,25 @@
     }
   ],
   "author_commits": {
+    "filip": 45,
+    "Seydi Charyyev": 30,
+    "Jake Zeng": 4,
+    "Abhijay Jain": 114,
+    "Yixuan Zhong": 5,
+    "Hussein Khazem": 1,
+    "Dwreck": 1,
+    "Douwe Osinga": 344,
+    "Ashwin Goyal": 1,
+    "MSedge": 1,
+    "Jasper": 242,
+    "Jack Amadeo": 305,
+    "tang-ontheway": 4,
     "Michael Neale": 259,
     "Sina": 1,
-    "Abhijay Jain": 109,
-    "Jasper": 239,
     "Travis Johnson": 1,
     "Mathieu Lecarme": 1,
     "Gabriele Belluardo": 1,
     "andrewmadson-pplx": 1,
-    "filip": 43,
     "Freedomn": 1,
     "Will Pfleger": 30,
     "Colin Gauvin": 3,
@@ -62,11 +72,8 @@
     "Willem Ave": 1,
     "Ramit Mitra": 1,
     "Lee-Si-Yoon": 3,
-    "Seydi Charyyev": 29,
     "Bradley Axen": 95,
     "LordMelkor": 3,
-    "Douwe Osinga": 341,
-    "Jack Amadeo": 303,
     "Theofanis Petkos": 5,
     "Eric Curtin": 1,
     "ogormans-deptstack": 1,
@@ -88,7 +95,6 @@
     "Adam Dalloul": 3,
     "Smiral Rashinkar": 2,
     "Haosen Shi": 1,
-    "tang-ontheway": 2,
     "AtePeeringa": 1,
     "tbedor-square2": 1,
     "gcreten": 1,
@@ -105,7 +111,6 @@
     "Salman Mohammed": 83,
     "Tim Mellor": 2,
     "David Hamilton": 1,
-    "Yixuan Zhong": 4,
     "Quan Kaiyi": 1,
     "IToSSc": 1,
     "Abdelrehman Fouad": 1,
@@ -736,13 +741,13 @@
   "commits_by_year": {
     "2024": 187,
     "2025": 2859,
-    "2026": 3129
+    "2026": 3158
   },
   "ai_assisted": {
-    "commits": 311,
+    "commits": 314,
     "authored": 0,
     "assistants": {
-      "Claude": 228,
+      "Claude": 231,
       "GitHub Copilot": 70,
       "Cursor": 8,
       "Amp": 6,
@@ -773,7 +778,7 @@
       "2026-09": 12,
       "2026-10": 19,
       "2026-11": 19,
-      "2026-12": 2
+      "2026-12": 5
     },
     "commits_by_month": {
       "2025-01": 135,
@@ -799,19 +804,19 @@
       "2026-09": 199,
       "2026-10": 152,
       "2026-11": 245,
-      "2026-12": 17
+      "2026-12": 46
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6175,
+    "commits": 6204,
     "by_kind": {
-      "organization": 2277,
-      "one_person": 427,
-      "personal": 1340,
-      "hidden": 1685,
+      "organization": 2282,
+      "one_person": 430,
+      "personal": 1354,
+      "hidden": 1690,
       "unknown": 0,
-      "bot": 446
+      "bot": 448
     },
     "organization_count": 7,
     "last_12mo_from": "2026-01",
@@ -826,11 +831,11 @@
       },
       {
         "organization": "block.xyz",
-        "commits": 1047,
-        "commits_last_12mo": 642,
+        "commits": 1052,
+        "commits_last_12mo": 647,
         "addresses": 10,
         "first_commit": "2025-01-26",
-        "last_commit": "2026-11-19"
+        "last_commit": "2026-12-11"
       },
       {
         "organization": "redhat.com",
@@ -931,43 +936,43 @@
         "bot": 138
       },
       "2026-Q4": {
-        "organization": 165,
-        "one_person": 23,
-        "personal": 86,
-        "hidden": 47,
+        "organization": 170,
+        "one_person": 26,
+        "personal": 100,
+        "hidden": 52,
         "unknown": 0,
-        "bot": 93
+        "bot": 95
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2721,
-    "authors": 423,
-    "new_authors": 369,
+    "commits": 2748,
+    "authors": 428,
+    "new_authors": 374,
     "half_of_commits": 9
   },
   "humans": {
-    "commits": 5729,
+    "commits": 5756,
     "commits_by_year": {
       "2024": 187,
       "2025": 2821,
-      "2026": 2721
+      "2026": 2748
     },
-    "active_days": 676
+    "active_days": 681
   },
   "timezones": {
-    "+0000": 965,
+    "+0000": 992,
     "+0100": 202,
     "+0200": 241,
     "+0300": 35,
     "+0400": 1,
     "+0500": 8,
-    "+0530": 227,
+    "+0530": 228,
     "+0600": 18,
     "+0700": 19,
-    "+0800": 116,
+    "+0800": 117,
     "+0900": 36,
     "+1000": 394,
     "+1100": 221,
@@ -983,7 +988,7 @@
     "-1000": 8
   },
   "source_lines": {
-    "added": 2351805,
-    "current": 1113418
+    "added": 2390694,
+    "current": 1117634
   }
 }

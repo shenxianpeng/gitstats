@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:58:35+00:00",
+  "generated_at": "2026-12-14T13:06:46+00:00",
   "name": "Kubernetes",
   "report_path": "index.html",
   "first_commit": "2014-06-06 23:40:48",
-  "last_commit": "2026-12-06 18:57:13",
-  "age_days": 4566,
-  "active_days": 4521,
-  "total_commits": 144140,
+  "last_commit": "2026-12-09 18:58:13",
+  "age_days": 4569,
+  "active_days": 4525,
+  "total_commits": 144174,
   "total_authors": 4919,
-  "active_authors_12mo": 643,
-  "commits_last_12mo": 9256,
-  "total_files": 32103,
-  "total_lines": 4673451,
-  "lines_added": 28376034,
-  "lines_removed": 20786363,
+  "active_authors_12mo": 638,
+  "commits_last_12mo": 9290,
+  "total_files": 32119,
+  "total_lines": 4674501,
+  "lines_added": 28387898,
+  "lines_removed": 20792943,
   "total_tags": 218,
   "era": "steady",
   "top_authors": [
@@ -33,7 +33,7 @@
     },
     {
       "name": "Davanum Srinivas",
-      "commits": 2406
+      "commits": 2417
     },
     {
       "name": "Jordan Liggitt",
@@ -41,9 +41,13 @@
     }
   ],
   "author_commits": {
-    "Davanum Srinivas": 2406,
+    "Kubernetes Release Robot": 327,
+    "Davanum Srinivas": 2417,
+    "Micah Hausler": 16,
+    "Stephen Kitt": 160,
     "Patrick Ohly": 1634,
-    "Kubernetes Release Robot": 323,
+    "akasakariko": 2,
+    "Dan Winship": 666,
     "Akihiro Suda": 55,
     "Joe Betz": 559,
     "Sabuhi": 1,
@@ -51,7 +55,6 @@
     "carlory": 387,
     "Bryce Palmer": 52,
     "Natasha Sarkar": 206,
-    "Dan Winship": 665,
     "Paco Xu": 456,
     "Agustina Barbetta": 2,
     "Dixita": 94,
@@ -189,7 +192,6 @@
     "Min Jin": 7,
     "Prakash Meena": 1,
     "Mujib": 14,
-    "Stephen Kitt": 156,
     "Jefftree": 413,
     "Bi Ge": 4,
     "ChengHao Yang": 39,
@@ -235,7 +237,6 @@
     "Matteo Pulcini": 3,
     "Marko Mudrini\u0107": 56,
     "Gaurav598": 1,
-    "akasakariko": 1,
     "paniccaaa": 2,
     "supahero1": 1,
     "KayanoLiam": 1,
@@ -520,7 +521,6 @@
     "Afshin Paydar": 1,
     "Nate Bracy": 1,
     "Nick Nikolakakis": 4,
-    "Micah Hausler": 14,
     "Tim Wright": 1,
     "takonomura": 1,
     "Shaanveer Singh": 9,
@@ -4974,7 +4974,7 @@
     "2023": 7533,
     "2024": 7051,
     "2025": 7154,
-    "2026": 9256
+    "2026": 9290
   },
   "ai_assisted": {
     "commits": 10,
@@ -5033,21 +5033,21 @@
       "2026-07": 1133,
       "2026-08": 421,
       "2026-09": 922,
-      "2026-10": 1229,
-      "2026-11": 924,
-      "2026-12": 23
+      "2026-10": 1230,
+      "2026-11": 927,
+      "2026-12": 53
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 144140,
+    "commits": 144174,
     "by_kind": {
-      "organization": 66307,
+      "organization": 66314,
       "one_person": 4978,
-      "personal": 25287,
-      "hidden": 45620,
+      "personal": 25298,
+      "hidden": 45625,
       "unknown": 2,
-      "bot": 1946
+      "bot": 1957
     },
     "organization_count": 156,
     "last_12mo_from": "2026-01",
@@ -5062,11 +5062,11 @@
       },
       {
         "organization": "redhat.com",
-        "commits": 12865,
-        "commits_last_12mo": 532,
+        "commits": 12870,
+        "commits_last_12mo": 537,
         "addresses": 283,
         "first_commit": "2014-06-26",
-        "last_commit": "2026-11-25"
+        "last_commit": "2026-12-04"
       },
       {
         "organization": "intel.com",
@@ -5166,11 +5166,11 @@
       },
       {
         "organization": "amazon.com",
-        "commits": 302,
-        "commits_last_12mo": 24,
+        "commits": 304,
+        "commits_last_12mo": 26,
         "addresses": 49,
         "first_commit": "2017-03-23",
-        "last_commit": "2026-11-17"
+        "last_commit": "2026-12-07"
       },
       {
         "organization": "weave.works",
@@ -6359,25 +6359,25 @@
         "bot": 933
       },
       "2026-Q4": {
-        "organization": 750,
+        "organization": 757,
         "one_person": 54,
-        "personal": 393,
-        "hidden": 69,
+        "personal": 404,
+        "hidden": 74,
         "unknown": 0,
-        "bot": 910
+        "bot": 921
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 7310,
+    "commits": 7333,
     "authors": 625,
     "new_authors": 372,
     "half_of_commits": 17
   },
   "humans": {
-    "commits": 142194,
+    "commits": 142217,
     "commits_by_year": {
       "2014": 4577,
       "2015": 18247,
@@ -6391,13 +6391,13 @@
       "2023": 7533,
       "2024": 7051,
       "2025": 7154,
-      "2026": 7310
+      "2026": 7333
     },
-    "active_days": 4520
+    "active_days": 4524
   },
   "timezones": {
-    "+0000": 9905,
-    "+0100": 8373,
+    "+0000": 9922,
+    "+0100": 8375,
     "+0200": 10872,
     "+0300": 1656,
     "+0330": 23,
@@ -6409,7 +6409,7 @@
     "+0600": 13,
     "+0700": 52,
     "+0800": 12142,
-    "+0900": 1266,
+    "+0900": 1267,
     "+1000": 191,
     "+1100": 84,
     "+1200": 151,
@@ -6417,14 +6417,14 @@
     "-0200": 42,
     "-0300": 256,
     "-0400": 10582,
-    "-0500": 6393,
+    "-0500": 6407,
     "-0600": 571,
     "-0700": 51829,
     "-0800": 25821,
     "-1000": 3
   },
   "source_lines": {
-    "added": 14916079,
-    "current": 4673451
+    "added": 14917947,
+    "current": 4674501
   }
 }

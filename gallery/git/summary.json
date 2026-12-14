@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T07:01:08+00:00",
+  "generated_at": "2026-12-14T13:10:02+00:00",
   "name": "Git",
   "report_path": "index.html",
   "first_commit": "2005-04-07 22:13:13",
-  "last_commit": "2026-12-07 02:15:44",
-  "age_days": 7914,
-  "active_days": 7387,
-  "total_commits": 83240,
-  "total_authors": 2407,
-  "active_authors_12mo": 255,
-  "commits_last_12mo": 3826,
-  "total_files": 4876,
-  "total_lines": 1701385,
-  "lines_added": 3915301,
-  "lines_removed": 2213405,
-  "total_tags": 1018,
+  "last_commit": "2026-12-10 01:45:11",
+  "age_days": 7917,
+  "active_days": 7391,
+  "total_commits": 83264,
+  "total_authors": 2409,
+  "active_authors_12mo": 257,
+  "commits_last_12mo": 3850,
+  "total_files": 4878,
+  "total_lines": 1705070,
+  "lines_added": 3920864,
+  "lines_removed": 2215283,
+  "total_tags": 1019,
   "era": "steady",
   "top_authors": [
     {
       "name": "Junio C Hamano",
-      "commits": 28899
+      "commits": 28908
     },
     {
       "name": "Jeff King",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Johannes Schindelin",
-      "commits": 2590
+      "commits": 2591
     },
     {
       "name": "Patrick Steinhardt",
@@ -41,8 +41,15 @@
     }
   ],
   "author_commits": {
-    "Junio C Hamano": 28899,
+    "Junio C Hamano": 28908,
+    "Johannes Sixt": 618,
+    "Alexander Shopov": 106,
+    "Coline Vitto": 2,
+    "Johannes Schindelin": 2591,
+    "Kaartic Sivaraam": 50,
+    "Aman Ganapathy": 1,
     "Julia Evans": 49,
+    "Tanga Joris": 8,
     "Harald Nordgren": 59,
     "Phillip Wood": 385,
     "Ren\u00e9 Scharfe": 1406,
@@ -52,8 +59,8 @@
     "Dominik Maier": 4,
     "Dirk Gouders": 10,
     "Ravi Mistry": 7,
-    "Tanga Joris": 7,
     "Wonseok Oh": 2,
+    "brian m. carlson": 937,
     "Kasper Lind S\u00f8rensen": 1,
     "Ophir Bleicher": 4,
     "Maik Riechert": 1,
@@ -96,13 +103,11 @@
     "Shashank S Mogaveera": 3,
     "Keryle Fondji": 1,
     "Taylor Blau": 943,
-    "Kaartic Sivaraam": 49,
     "Torsten B\u00f6gershausen": 124,
     "Sami Jawhar": 1,
     "Laveesh Bansal": 1,
     "Mihai Cosma": 2,
     "D. Ben Knoble": 42,
-    "Johannes Schindelin": 2590,
     "tsukasa inoue": 3,
     "Dorine Tipo": 2,
     "Roger Koranteng": 1,
@@ -131,7 +136,7 @@
     "Aleksei Sviridkin": 3,
     "Matthias Goergens": 1,
     "jyotish kumar": 1,
-    "St\u00e9fan Driaan Turvey": 2,
+    "St\u00e9fan Driaan Turvey": 4,
     "Daniel Pereira": 1,
     "Jiang Xin": 853,
     "Arkadii Yakovets": 17,
@@ -155,7 +160,6 @@
     "Ariel Keselman": 1,
     "James Le Cuirot": 1,
     "Ted Nyman": 9,
-    "Johannes Sixt": 614,
     "Siddharth Asthana": 15,
     "Jinbao Chen": 1,
     "Wolfgang Faust": 2,
@@ -175,7 +179,6 @@
     "Eric Ju": 4,
     "Calvin Wan": 26,
     "\u00c9ric NICOLAS": 1,
-    "brian m. carlson": 936,
     "Sahitya Chandra": 2,
     "Travor Liu": 1,
     "Marcelo Machado Lage": 2,
@@ -190,7 +193,6 @@
     "Mike Gilbert": 1,
     "Lumynous": 1,
     "Antonio De Stefani": 1,
-    "Alexander Shopov": 104,
     "Weijie Yuan": 4,
     "Philip Oakley": 100,
     "Koutian Wu": 1,
@@ -2471,7 +2473,7 @@
     "2023": 2835,
     "2024": 3967,
     "2025": 3506,
-    "2026": 3826
+    "2026": 3850
   },
   "ai_assisted": {
     "commits": 128,
@@ -2529,19 +2531,19 @@
       "2026-06": 309,
       "2026-07": 423,
       "2026-08": 280,
-      "2026-09": 279,
+      "2026-09": 282,
       "2026-10": 377,
-      "2026-11": 299,
-      "2026-12": 22
+      "2026-11": 300,
+      "2026-12": 42
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 83240,
+    "commits": 83264,
     "by_kind": {
       "organization": 3935,
-      "one_person": 23048,
-      "personal": 56253,
+      "one_person": 23055,
+      "personal": 56270,
       "hidden": 4,
       "unknown": 0,
       "bot": 0
@@ -3225,16 +3227,16 @@
       },
       "2026-Q3": {
         "organization": 24,
-        "one_person": 366,
-        "personal": 591,
+        "one_person": 367,
+        "personal": 593,
         "hidden": 1,
         "unknown": 0,
         "bot": 0
       },
       "2026-Q4": {
         "organization": 19,
-        "one_person": 217,
-        "personal": 462,
+        "one_person": 223,
+        "personal": 477,
         "hidden": 0,
         "unknown": 0,
         "bot": 0
@@ -3244,13 +3246,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3826,
-    "authors": 253,
-    "new_authors": 167,
+    "commits": 3850,
+    "authors": 255,
+    "new_authors": 169,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 83240,
+    "commits": 83264,
     "commits_by_year": {
       "2005": 3137,
       "2006": 4551,
@@ -3273,23 +3275,23 @@
       "2023": 2835,
       "2024": 3967,
       "2025": 3506,
-      "2026": 3826
+      "2026": 3850
     },
-    "active_days": 7387
+    "active_days": 7391
   },
   "timezones": {
-    "+0000": 7891,
-    "+0100": 9241,
-    "+0200": 11729,
-    "+0300": 579,
+    "+0000": 7894,
+    "+0100": 9246,
+    "+0200": 11731,
+    "+0300": 580,
     "+0400": 259,
     "+0430": 2,
-    "+0530": 870,
+    "+0530": 871,
     "+0545": 18,
     "+0600": 40,
     "+0700": 1569,
     "+0800": 1491,
-    "+0900": 2604,
+    "+0900": 2606,
     "+0930": 1,
     "+1000": 354,
     "+1030": 3,
@@ -3303,11 +3305,11 @@
     "-0500": 4922,
     "-0600": 967,
     "-0700": 22241,
-    "-0800": 11032,
+    "-0800": 11042,
     "-0900": 12
   },
   "source_lines": {
-    "added": 4089797,
-    "current": 1701385
+    "added": 4095360,
+    "current": 1705070
   }
 }

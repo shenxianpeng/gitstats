@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:51:20+00:00",
+  "generated_at": "2026-12-14T12:59:54+00:00",
   "name": "Pydantic",
   "report_path": "index.html",
   "first_commit": "2017-05-03 21:23:41",
-  "last_commit": "2026-12-03 15:30:20",
-  "age_days": 3501,
-  "active_days": 1446,
-  "total_commits": 5997,
-  "total_authors": 824,
-  "active_authors_12mo": 139,
-  "commits_last_12mo": 670,
+  "last_commit": "2026-12-13 18:28:04",
+  "age_days": 3511,
+  "active_days": 1451,
+  "total_commits": 6018,
+  "total_authors": 829,
+  "active_authors_12mo": 143,
+  "commits_last_12mo": 691,
   "total_files": 3591,
-  "total_lines": 318958,
-  "lines_added": 547467,
-  "lines_removed": 221023,
+  "total_lines": 319091,
+  "lines_added": 547929,
+  "lines_removed": 221369,
   "total_tags": 143,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Victorien",
-      "commits": 813
+      "commits": 820
     },
     {
       "name": "Sydney Runkle",
@@ -41,9 +41,15 @@
     }
   ],
   "author_commits": {
+    "Vladislav": 1,
+    "Victorien": 820,
+    "Yanis": 1,
+    "Piyush Kumar Singh": 1,
+    "Ankit Sahoo": 3,
+    "Abhishek Kandel": 1,
+    "Andy Zhang": 3,
     "David Hewitt": 323,
     "Chaudhary_Harsh": 2,
-    "Victorien": 813,
     "Terminal Chai": 1,
     "lifuxiaojiedegou": 1,
     "Chua Yu Jien": 1,
@@ -103,7 +109,6 @@
     "Michael Berdyshev": 2,
     "soma0212": 1,
     "David Montague": 362,
-    "Andy Zhang": 1,
     "Samarth D N": 1,
     "Dhruva Kumar": 2,
     "chinesepowered": 4,
@@ -876,7 +881,7 @@
     "2023": 1775,
     "2024": 1029,
     "2025": 644,
-    "2026": 670
+    "2026": 691
   },
   "ai_assisted": {
     "commits": 4,
@@ -935,19 +940,19 @@
       "2026-09": 64,
       "2026-10": 114,
       "2026-11": 103,
-      "2026-12": 7
+      "2026-12": 28
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5997,
+    "commits": 6018,
     "by_kind": {
-      "organization": 264,
+      "organization": 266,
       "one_person": 1401,
-      "personal": 1198,
-      "hidden": 2509,
+      "personal": 1204,
+      "hidden": 2517,
       "unknown": 0,
-      "bot": 625
+      "bot": 630
     },
     "organization_count": 2,
     "last_12mo_from": "2026-01",
@@ -962,11 +967,11 @@
       },
       {
         "organization": "berkeley.edu",
-        "commits": 2,
-        "commits_last_12mo": 1,
+        "commits": 4,
+        "commits_last_12mo": 3,
         "addresses": 2,
         "first_commit": "2024-08-30",
-        "last_commit": "2026-08-03"
+        "last_commit": "2026-12-08"
       }
     ],
     "quarters": {
@@ -1027,25 +1032,25 @@
         "bot": 29
       },
       "2026-Q4": {
-        "organization": 5,
+        "organization": 7,
         "one_person": 5,
-        "personal": 37,
-        "hidden": 147,
+        "personal": 43,
+        "hidden": 155,
         "unknown": 0,
-        "bot": 30
+        "bot": 35
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 557,
-    "authors": 135,
-    "new_authors": 122,
+    "commits": 573,
+    "authors": 140,
+    "new_authors": 127,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 5372,
+    "commits": 5388,
     "commits_by_year": {
       "2017": 116,
       "2018": 131,
@@ -1056,21 +1061,21 @@
       "2023": 1663,
       "2024": 927,
       "2025": 577,
-      "2026": 557
+      "2026": 573
     },
-    "active_days": 1388
+    "active_days": 1393
   },
   "timezones": {
-    "+0000": 735,
-    "+0100": 1795,
+    "+0000": 737,
+    "+0100": 1807,
     "+0200": 1283,
     "+0300": 162,
     "+0330": 111,
     "+0400": 23,
     "+0430": 1,
     "+0500": 6,
-    "+0530": 58,
-    "+0545": 3,
+    "+0530": 62,
+    "+0545": 4,
     "+0600": 2,
     "+0700": 18,
     "+0800": 95,
@@ -1085,10 +1090,10 @@
     "-0500": 692,
     "-0600": 476,
     "-0700": 171,
-    "-0800": 40
+    "-0800": 42
   },
   "source_lines": {
-    "added": 589260,
-    "current": 318958
+    "added": 589608,
+    "current": 319091
   }
 }

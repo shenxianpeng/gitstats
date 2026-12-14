@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T07:01:46+00:00",
+  "generated_at": "2026-12-14T13:10:39+00:00",
   "name": "nginx",
   "report_path": "index.html",
   "first_commit": "2002-08-06 16:39:45",
-  "last_commit": "2026-11-26 14:05:31",
-  "age_days": 8878,
-  "active_days": 3183,
-  "total_commits": 8827,
-  "total_authors": 149,
+  "last_commit": "2026-12-10 15:14:39",
+  "age_days": 8892,
+  "active_days": 3190,
+  "total_commits": 8840,
+  "total_authors": 150,
   "active_authors_12mo": 49,
-  "commits_last_12mo": 312,
+  "commits_last_12mo": 325,
   "total_files": 544,
-  "total_lines": 307354,
-  "lines_added": 509505,
-  "lines_removed": 201658,
-  "total_tags": 504,
+  "total_lines": 307704,
+  "lines_added": 509949,
+  "lines_removed": 201752,
+  "total_tags": 505,
   "era": "steady",
   "top_authors": [
     {
@@ -29,11 +29,11 @@
     },
     {
       "name": "Sergey Kandaurov",
-      "commits": 769
+      "commits": 773
     },
     {
       "name": "Roman Arutyunyan",
-      "commits": 672
+      "commits": 678
     },
     {
       "name": "Ruslan Ermilov",
@@ -41,13 +41,15 @@
     }
   ],
   "author_commits": {
+    "Sai Krishna Kumar Reddy YADAMAKANTI": 4,
+    "Roman Arutyunyan": 678,
+    "Nitin Swami": 4,
+    "Sergey Kandaurov": 773,
+    "dhivadhiva": 1,
     "Vadim Zhestikov": 37,
     "Anuj": 1,
-    "Nitin Swami": 3,
-    "Sergey Kandaurov": 769,
     "Mark Reidenbach": 1,
     "Aaron Queen": 2,
-    "Roman Arutyunyan": 672,
     "Maxim Dounin": 1710,
     "Aleksei Bavshin": 21,
     "Y.Horie": 2,
@@ -58,7 +60,6 @@
     "Nexory": 1,
     "Andrew Clayton": 33,
     "Konstantin Pavlov": 4,
-    "Sai Krishna Kumar Reddy YADAMAKANTI": 3,
     "Sergey A. Osokin": 2,
     "Evgeny Shirykalov": 2,
     "nishat shabbir": 1,
@@ -216,7 +217,7 @@
     "2023": 186,
     "2024": 136,
     "2025": 164,
-    "2026": 312
+    "2026": 325
   },
   "ai_assisted": {
     "commits": 6,
@@ -272,36 +273,36 @@
       "2026-07": 30,
       "2026-08": 30,
       "2026-09": 44,
-      "2026-10": 32,
-      "2026-11": 23,
-      "2026-12": 0
+      "2026-10": 35,
+      "2026-11": 32,
+      "2026-12": 1
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8827,
+    "commits": 8840,
     "by_kind": {
-      "organization": 3250,
+      "organization": 3262,
       "one_person": 5479,
-      "personal": 88,
+      "personal": 89,
       "hidden": 9,
       "unknown": 1,
       "bot": 0
     },
     "organization_count": 7,
-    "last_12mo_from": "2025-12",
+    "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "nginx.com",
-        "commits": 3045,
+        "commits": 3055,
         "commits_last_12mo": 195,
         "addresses": 13,
         "first_commit": "2011-08-09",
-        "last_commit": "2026-11-24"
+        "last_commit": "2026-12-10"
       },
       {
         "organization": "f5.com",
-        "commits": 106,
+        "commits": 108,
         "commits_last_12mo": 81,
         "addresses": 25,
         "first_commit": "2020-08-28",
@@ -406,9 +407,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 46,
+        "organization": 58,
         "one_person": 4,
-        "personal": 3,
+        "personal": 4,
         "hidden": 2,
         "unknown": 0,
         "bot": 0
@@ -416,15 +417,15 @@
     }
   },
   "people_last_12mo": {
-    "from": "2025-12",
-    "to": "2026-11",
-    "commits": 326,
-    "authors": 50,
-    "new_authors": 37,
+    "from": "2026-01",
+    "to": "2026-12",
+    "commits": 325,
+    "authors": 49,
+    "new_authors": 34,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 8827,
+    "commits": 8840,
     "commits_by_year": {
       "2002": 44,
       "2003": 174,
@@ -450,18 +451,18 @@
       "2023": 186,
       "2024": 136,
       "2025": 164,
-      "2026": 312
+      "2026": 325
     },
-    "active_days": 3183
+    "active_days": 3190
   },
   "timezones": {
-    "+0000": 4586,
+    "+0000": 4589,
     "+0100": 67,
     "+0200": 33,
     "+0300": 2787,
     "+0330": 1,
-    "+0400": 1083,
-    "+0530": 6,
+    "+0400": 1091,
+    "+0530": 8,
     "+0700": 1,
     "+0800": 32,
     "+0900": 19,
@@ -474,7 +475,7 @@
     "-0800": 46
   },
   "source_lines": {
-    "added": 546411,
-    "current": 307354
+    "added": 546855,
+    "current": 307704
   }
 }

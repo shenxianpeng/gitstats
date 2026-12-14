@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T06:57:14+00:00",
+  "generated_at": "2026-12-14T13:06:25+00:00",
   "name": "Vue",
   "report_path": "index.html",
   "first_commit": "2018-09-19 15:35:38",
-  "last_commit": "2026-12-06 00:36:10",
-  "age_days": 3000,
-  "active_days": 1257,
-  "total_commits": 7351,
-  "total_authors": 659,
-  "active_authors_12mo": 115,
-  "commits_last_12mo": 475,
+  "last_commit": "2026-12-10 07:49:22",
+  "age_days": 3004,
+  "active_days": 1260,
+  "total_commits": 7363,
+  "total_authors": 665,
+  "active_authors_12mo": 121,
+  "commits_last_12mo": 487,
   "total_files": 705,
-  "total_lines": 188775,
-  "lines_added": 488125,
-  "lines_removed": 281067,
+  "total_lines": 189737,
+  "lines_added": 489161,
+  "lines_removed": 281141,
   "total_tags": 270,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "edison",
-      "commits": 422
+      "commits": 426
     },
     {
       "name": "Kevin Deng \u4e09\u54b2\u667a\u5b50",
@@ -41,14 +41,20 @@
     }
   ],
   "author_commits": {
-    "edison": 422,
+    "Florent Gallaire": 1,
+    "Valentin": 7,
+    "Ultron": 1,
+    "edison": 426,
+    "Guilherme Moura": 1,
+    "MonchiLin": 1,
+    "Abdul karim mia": 1,
+    "Krishna": 1,
+    "\u00d6nderhan \u0130\u015fleko\u011flu": 14,
     "btea": 27,
     "Ruslana Avramova": 1,
     "Lazizbek Ergashev": 4,
-    "\u00d6nderhan \u0130\u015fleko\u011flu": 13,
     "Merlijn van den Berg": 2,
     "Wei-Lun Li": 1,
-    "Valentin": 6,
     "Shuvro Roy": 1,
     "Mantas Kantautas": 2,
     "Ngo Quoc Viet": 1,
@@ -710,7 +716,7 @@
     "2023": 867,
     "2024": 1027,
     "2025": 372,
-    "2026": 475
+    "2026": 487
   },
   "ai_assisted": {
     "commits": 0,
@@ -766,17 +772,17 @@
       "2026-09": 29,
       "2026-10": 39,
       "2026-11": 75,
-      "2026-12": 39
+      "2026-12": 51
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7351,
+    "commits": 7363,
     "by_kind": {
-      "organization": 272,
+      "organization": 276,
       "one_person": 299,
-      "personal": 5070,
-      "hidden": 582,
+      "personal": 5074,
+      "hidden": 586,
       "unknown": 0,
       "bot": 1128
     },
@@ -785,11 +791,11 @@
     "top": [
       {
         "organization": "vuejs.org",
-        "commits": 266,
-        "commits_last_12mo": 56,
+        "commits": 270,
+        "commits_last_12mo": 60,
         "addresses": 2,
         "first_commit": "2024-06-22",
-        "last_commit": "2026-12-06"
+        "last_commit": "2026-12-10"
       },
       {
         "organization": "bytedance.com",
@@ -858,10 +864,10 @@
         "bot": 27
       },
       "2026-Q4": {
-        "organization": 49,
+        "organization": 53,
         "one_person": 11,
-        "personal": 46,
-        "hidden": 20,
+        "personal": 50,
+        "hidden": 24,
         "unknown": 0,
         "bot": 27
       }
@@ -870,13 +876,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 340,
-    "authors": 110,
-    "new_authors": 84,
+    "commits": 352,
+    "authors": 116,
+    "new_authors": 90,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 6223,
+    "commits": 6235,
     "commits_by_year": {
       "2018": 223,
       "2019": 961,
@@ -886,28 +892,28 @@
       "2023": 786,
       "2024": 831,
       "2025": 243,
-      "2026": 340
+      "2026": 352
     },
-    "active_days": 1125
+    "active_days": 1128
   },
   "timezones": {
     "+0000": 500,
-    "+0100": 264,
+    "+0100": 265,
     "+0200": 195,
-    "+0300": 101,
+    "+0300": 103,
     "+0330": 3,
     "+0400": 6,
     "+0500": 11,
-    "+0530": 38,
+    "+0530": 40,
     "+0600": 5,
     "+0630": 1,
     "+0700": 12,
-    "+0800": 3516,
+    "+0800": 3522,
     "+0900": 61,
     "+1000": 5,
     "+1100": 8,
     "+1300": 2,
-    "-0300": 21,
+    "-0300": 22,
     "-0400": 1902,
     "-0500": 634,
     "-0600": 14,
@@ -915,7 +921,7 @@
     "-0800": 9
   },
   "source_lines": {
-    "added": 352603,
-    "current": 188775
+    "added": 353639,
+    "current": 189737
   }
 }

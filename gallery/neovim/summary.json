@@ -1,62 +1,67 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-07T07:02:12+00:00",
+  "generated_at": "2026-12-14T13:11:31+00:00",
   "name": "Neovim",
   "report_path": "index.html",
   "first_commit": "2014-01-31 13:39:15",
-  "last_commit": "2026-12-07 00:55:39",
-  "age_days": 4693,
-  "active_days": 4542,
-  "total_commits": 38964,
+  "last_commit": "2026-12-14 00:09:39",
+  "age_days": 4700,
+  "active_days": 4550,
+  "total_commits": 39031,
   "total_authors": 1530,
-  "active_authors_12mo": 290,
-  "commits_last_12mo": 4085,
-  "total_files": 3955,
-  "total_lines": 1722448,
-  "lines_added": 3739428,
-  "lines_removed": 1982368,
-  "total_tags": 26,
+  "active_authors_12mo": 287,
+  "commits_last_12mo": 4152,
+  "total_files": 3935,
+  "total_lines": 1713737,
+  "lines_added": 3744946,
+  "lines_removed": 1997440,
+  "total_tags": 28,
   "era": "steady",
   "top_authors": [
     {
       "name": "zeertzjq",
-      "commits": 7258
+      "commits": 7270
     },
     {
       "name": "Justin M. Keyes",
-      "commits": 5208
+      "commits": 5243
     },
     {
       "name": "Jan Edmund Lazo",
-      "commits": 2775
+      "commits": 2778
     },
     {
       "name": "bfredl",
-      "commits": 2487
+      "commits": 2488
     },
     {
       "name": "Christian Clason",
-      "commits": 1651
+      "commits": 1652
     }
   ],
   "author_commits": {
-    "zeertzjq": 7258,
-    "Justin M. Keyes": 5208,
-    "Jan Edmund Lazo": 2775,
-    "Christian Clason": 1651,
+    "Christian Clason": 1652,
+    "Justin M. Keyes": 5243,
+    "zeertzjq": 7270,
+    "Chinmay Dalal": 26,
+    "Rob Pilling": 42,
+    "Riccardo Mazzarini": 18,
+    "Riley Bruins": 116,
+    "glepnir": 358,
+    "Jan Edmund Lazo": 2778,
+    "bfredl": 2488,
+    "Alisue": 5,
     "Volodymyr Chernetskyi": 80,
     "Andrea Covelli": 2,
     "Ben Lu": 1,
     "Viacheslav Azarov": 1,
     "Ayoctl": 2,
-    "glepnir": 356,
     "Manoj Panda": 4,
     "Adam Quinn Snow": 4,
     "Mason Liu": 1,
     "Sean Dewar": 501,
     "Lazizbek Ergashev": 3,
-    "bfredl": 2487,
     "CToID": 1,
     "Barrett Ruth": 133,
     "singhharsh1708": 1,
@@ -67,7 +72,6 @@
     "Oleg Skoromnik": 1,
     "Dan Drennan": 2,
     "Ellison Le\u00e3o": 4,
-    "Chinmay Dalal": 24,
     "Jonas \u00d6rnfelt": 2,
     "akioweh": 1,
     "Andrea Cappuccio": 3,
@@ -128,7 +132,6 @@
     "phanium": 61,
     "woot": 1,
     "Eman Resu": 1,
-    "Rob Pilling": 40,
     "Shantanu Raj": 2,
     "Willaaaaaaa": 7,
     "Yanuo Ma": 2,
@@ -219,7 +222,6 @@
     "Tomas Slusny": 14,
     "Aaron Tinio": 1,
     "Tristan Knight": 35,
-    "Riccardo Mazzarini": 13,
     "Yi Ming": 131,
     "yilisharcs": 6,
     "abdulahmoda": 1,
@@ -299,7 +301,6 @@
     "Andrew Braxton": 4,
     "GX": 1,
     "wjyoung65": 2,
-    "Riley Bruins": 115,
     "Bart\u0142omiej Mary\u0144czak": 4,
     "Rahul Yedida": 2,
     "Tim Pope": 4,
@@ -657,7 +658,6 @@
     "Hongbo Liu": 1,
     "Sanchayan Maity": 4,
     "julio-b": 2,
-    "Alisue": 4,
     "shafouz": 1,
     "Kyuuhachi": 1,
     "Computer2340": 1,
@@ -1585,7 +1585,7 @@
     "2023": 3985,
     "2024": 3283,
     "2025": 3384,
-    "2026": 4085
+    "2026": 4152
   },
   "ai_assisted": {
     "commits": 57,
@@ -1644,19 +1644,19 @@
       "2026-09": 409,
       "2026-10": 276,
       "2026-11": 300,
-      "2026-12": 44
+      "2026-12": 111
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 38964,
+    "commits": 39031,
     "by_kind": {
       "organization": 31,
-      "one_person": 6614,
-      "personal": 30253,
+      "one_person": 6622,
+      "personal": 30310,
       "hidden": 1883,
       "unknown": 17,
-      "bot": 166
+      "bot": 168
     },
     "organization_count": 7,
     "last_12mo_from": "2026-01",
@@ -1777,24 +1777,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 67,
-        "personal": 502,
+        "one_person": 75,
+        "personal": 559,
         "hidden": 37,
         "unknown": 0,
-        "bot": 14
+        "bot": 16
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3979,
-    "authors": 280,
+    "commits": 4044,
+    "authors": 281,
     "new_authors": 198,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 38798,
+    "commits": 38863,
     "commits_by_year": {
       "2014": 2640,
       "2015": 2124,
@@ -1808,13 +1808,13 @@
       "2023": 3971,
       "2024": 3279,
       "2025": 3354,
-      "2026": 3979
+      "2026": 4044
     },
-    "active_days": 4542
+    "active_days": 4550
   },
   "timezones": {
-    "+0000": 1136,
-    "+0100": 6301,
+    "+0000": 1138,
+    "+0100": 6343,
     "+0200": 7789,
     "+0300": 1875,
     "+0330": 2,
@@ -1825,8 +1825,8 @@
     "+0545": 2,
     "+0600": 231,
     "+0700": 109,
-    "+0800": 8418,
-    "+0900": 978,
+    "+0800": 8430,
+    "+0900": 979,
     "+1000": 82,
     "+1100": 23,
     "+1200": 4,
@@ -1835,13 +1835,13 @@
     "-0230": 1,
     "-0300": 1186,
     "-0400": 4945,
-    "-0500": 3181,
+    "-0500": 3190,
     "-0600": 477,
     "-0700": 1290,
-    "-0800": 616
+    "-0800": 617
   },
   "source_lines": {
-    "added": 3708941,
-    "current": 1722448
+    "added": 3715359,
+    "current": 1713737
   }
 }
