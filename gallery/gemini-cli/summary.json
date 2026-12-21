@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:00:26+00:00",
+  "generated_at": "2026-12-21T04:34:22+00:00",
   "name": "Gemini CLI",
   "report_path": "index.html",
   "first_commit": "2025-04-16 04:41:08",
-  "last_commit": "2026-12-13 04:53:21",
-  "age_days": 607,
-  "active_days": 513,
-  "total_commits": 6668,
-  "total_authors": 691,
-  "active_authors_12mo": 348,
-  "commits_last_12mo": 2924,
-  "total_files": 3081,
-  "total_lines": 1672841,
-  "lines_added": 2215907,
-  "lines_removed": 493084,
+  "last_commit": "2026-12-18 22:17:39",
+  "age_days": 612,
+  "active_days": 518,
+  "total_commits": 6685,
+  "total_authors": 693,
+  "active_authors_12mo": 343,
+  "commits_last_12mo": 2941,
+  "total_files": 3087,
+  "total_lines": 1686892,
+  "lines_added": 2230633,
+  "lines_removed": 493759,
   "total_tags": 13,
   "era": "steady",
   "top_authors": [
@@ -41,16 +41,18 @@
     }
   ],
   "author_commits": {
-    "luisfelipe-alt": 33,
-    "jvargassanchez-dot": 27,
-    "duvanka-prasad": 13,
-    "tadipavan": 17,
-    "Diego Godinez": 30,
-    "David Pierce": 52,
+    "luisfelipe-alt": 36,
+    "Diego Godinez": 31,
+    "tadipavan": 18,
+    "duvanka-prasad": 15,
+    "ssabat94": 3,
+    "urielefrenvirtusa": 31,
+    "David Pierce": 53,
+    "Hu Zijun": 1,
+    "gemini-cli-robot": 201,
+    "jvargassanchez-dot": 28,
     "Neal Daftary": 1,
-    "gemini-cli-robot": 198,
     "Arpitha": 1,
-    "urielefrenvirtusa": 30,
     "azarmajd": 1,
     "jesussamuel-byte": 32,
     "villahernandez-coder": 23,
@@ -735,7 +737,7 @@
   },
   "commits_by_year": {
     "2025": 3744,
-    "2026": 2924
+    "2026": 2941
   },
   "ai_assisted": {
     "commits": 275,
@@ -795,17 +797,17 @@
       "2026-09": 62,
       "2026-10": 116,
       "2026-11": 79,
-      "2026-12": 20
+      "2026-12": 37
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6668,
+    "commits": 6685,
     "by_kind": {
-      "organization": 2587,
+      "organization": 2602,
       "one_person": 300,
       "personal": 2238,
-      "hidden": 1525,
+      "hidden": 1527,
       "unknown": 0,
       "bot": 18
     },
@@ -814,11 +816,11 @@
     "top": [
       {
         "organization": "google.com",
-        "commits": 2578,
-        "commits_last_12mo": 1304,
-        "addresses": 115,
+        "commits": 2593,
+        "commits_last_12mo": 1319,
+        "addresses": 116,
         "first_commit": "2025-04-16",
-        "last_commit": "2026-12-13"
+        "last_commit": "2026-12-18"
       },
       {
         "organization": "github.com",
@@ -879,10 +881,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 188,
+        "organization": 203,
         "one_person": 1,
         "personal": 1,
-        "hidden": 25,
+        "hidden": 27,
         "unknown": 0,
         "bot": 0
       }
@@ -891,21 +893,21 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2920,
-    "authors": 336,
-    "new_authors": 281,
+    "commits": 2937,
+    "authors": 338,
+    "new_authors": 283,
     "half_of_commits": 16
   },
   "humans": {
-    "commits": 6650,
+    "commits": 6667,
     "commits_by_year": {
       "2025": 3730,
-      "2026": 2920
+      "2026": 2937
     },
-    "active_days": 513
+    "active_days": 518
   },
   "timezones": {
-    "+0000": 769,
+    "+0000": 785,
     "+0100": 105,
     "+0200": 134,
     "+0300": 17,
@@ -921,14 +923,14 @@
     "+1100": 8,
     "-0300": 14,
     "-0400": 1052,
-    "-0500": 750,
+    "-0500": 751,
     "-0600": 54,
     "-0700": 2299,
     "-0800": 881,
     "-1000": 4
   },
   "source_lines": {
-    "added": 2111040,
-    "current": 1672841
+    "added": 2125757,
+    "current": 1686892
   }
 }

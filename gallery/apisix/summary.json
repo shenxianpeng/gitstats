@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:07:44+00:00",
+  "generated_at": "2026-12-21T04:42:33+00:00",
   "name": "Apache APISIX",
   "report_path": "index.html",
   "first_commit": "2019-04-10 02:02:06",
-  "last_commit": "2026-12-14 09:48:12",
-  "age_days": 2806,
-  "active_days": 1742,
-  "total_commits": 5377,
-  "total_authors": 528,
-  "active_authors_12mo": 66,
-  "commits_last_12mo": 735,
-  "total_files": 2397,
-  "total_lines": 692844,
-  "lines_added": 908666,
-  "lines_removed": 208060,
+  "last_commit": "2026-12-17 16:43:15",
+  "age_days": 2809,
+  "active_days": 1745,
+  "total_commits": 5389,
+  "total_authors": 529,
+  "active_authors_12mo": 67,
+  "commits_last_12mo": 747,
+  "total_files": 2411,
+  "total_lines": 696253,
+  "lines_added": 912393,
+  "lines_removed": 208269,
   "total_tags": 15,
   "era": "steady",
   "top_authors": [
@@ -25,11 +25,11 @@
     },
     {
       "name": "YuanSheng Wang",
-      "commits": 635
+      "commits": 636
     },
     {
       "name": "Shreemaan Abhishek",
-      "commits": 304
+      "commits": 309
     },
     {
       "name": "Ming Wen",
@@ -37,13 +37,15 @@
     },
     {
       "name": "Nic",
-      "commits": 184
+      "commits": 189
     }
   ],
   "author_commits": {
+    "Shreemaan Abhishek": 309,
+    "Nic": 189,
+    "YuanSheng Wang": 636,
+    "Ethan": 1,
     "AlinsRan": 148,
-    "Nic": 184,
-    "Shreemaan Abhishek": 304,
     "Traky Deng": 129,
     "Ming Wen": 250,
     "Zeping Bai": 77,
@@ -85,7 +87,6 @@
     "Jarek Potiuk": 1,
     "litesun": 22,
     "Arpit Jain": 1,
-    "YuanSheng Wang": 635,
     "Yuhan": 1,
     "Sihyeon Jang": 3,
     "yuweizzz": 11,
@@ -578,7 +579,7 @@
     "2023": 495,
     "2024": 231,
     "2025": 288,
-    "2026": 735
+    "2026": 747
   },
   "ai_assisted": {
     "commits": 1,
@@ -636,16 +637,16 @@
       "2026-09": 44,
       "2026-10": 45,
       "2026-11": 84,
-      "2026-12": 40
+      "2026-12": 52
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5377,
+    "commits": 5389,
     "by_kind": {
-      "organization": 529,
+      "organization": 534,
       "one_person": 78,
-      "personal": 3897,
+      "personal": 3904,
       "hidden": 755,
       "unknown": 0,
       "bot": 118
@@ -663,11 +664,11 @@
       },
       {
         "organization": "api7.ai",
-        "commits": 184,
-        "commits_last_12mo": 160,
+        "commits": 189,
+        "commits_last_12mo": 165,
         "addresses": 3,
         "first_commit": "2021-05-06",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-17"
       },
       {
         "organization": "tencent.com",
@@ -736,9 +737,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 61,
+        "organization": 66,
         "one_person": 0,
-        "personal": 89,
+        "personal": 96,
         "hidden": 9,
         "unknown": 0,
         "bot": 10
@@ -748,13 +749,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 712,
-    "authors": 62,
-    "new_authors": 42,
+    "commits": 724,
+    "authors": 63,
+    "new_authors": 43,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 5259,
+    "commits": 5271,
     "commits_by_year": {
       "2019": 753,
       "2020": 858,
@@ -763,9 +764,9 @@
       "2023": 466,
       "2024": 223,
       "2025": 279,
-      "2026": 712
+      "2026": 724
     },
-    "active_days": 1722
+    "active_days": 1725
   },
   "timezones": {
     "+0000": 3,
@@ -774,9 +775,9 @@
     "+0300": 15,
     "+0500": 4,
     "+0530": 305,
-    "+0545": 157,
+    "+0545": 162,
     "+0700": 1,
-    "+0800": 4542,
+    "+0800": 4549,
     "+0900": 26,
     "+1000": 62,
     "+1100": 1,
@@ -787,7 +788,7 @@
     "-0800": 14
   },
   "source_lines": {
-    "added": 882986,
-    "current": 692844
+    "added": 886604,
+    "current": 696253
   }
 }

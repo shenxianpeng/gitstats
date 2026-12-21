@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:11:33+00:00",
+  "generated_at": "2026-12-21T04:45:13+00:00",
   "name": "TypeScript",
   "report_path": "index.html",
   "first_commit": "2014-07-08 00:08:16",
-  "last_commit": "2026-12-11 21:20:02",
-  "age_days": 4540,
-  "active_days": 3962,
-  "total_commits": 39882,
-  "total_authors": 1020,
-  "active_authors_12mo": 152,
-  "commits_last_12mo": 1858,
-  "total_files": 70172,
-  "total_lines": 1461048,
-  "lines_added": 26306860,
-  "lines_removed": 19554766,
-  "total_tags": 17,
+  "last_commit": "2026-12-18 19:32:12",
+  "age_days": 4547,
+  "active_days": 3967,
+  "total_commits": 39897,
+  "total_authors": 1022,
+  "active_authors_12mo": 154,
+  "commits_last_12mo": 1873,
+  "total_files": 70188,
+  "total_lines": 1462089,
+  "lines_added": 26312326,
+  "lines_removed": 19555911,
+  "total_tags": 18,
   "era": "steady",
   "top_authors": [
     {
       "name": "Anders Hejlsberg",
-      "commits": 4138
+      "commits": 4139
     },
     {
       "name": "Sheetal Nandi",
@@ -41,13 +41,18 @@
     }
   ],
   "author_commits": {
-    "Jake Bailey": 1545,
+    "auvred": 16,
+    "Ryan Cavanaugh": 1037,
+    "Jake Bailey": 1548,
+    "Andrew Branch": 909,
+    "Ben Snyder": 1,
+    "Anders Hejlsberg": 4139,
+    "navya9singh": 64,
+    "Viktor Taranenko": 1,
+    "lsh4711": 2,
     "Gabriela Araujo Britto": 297,
-    "Ryan Cavanaugh": 1034,
-    "Andrew Branch": 907,
     "YT": 2,
     "Mateusz Burzy\u0144ski": 598,
-    "Anders Hejlsberg": 4138,
     "benjibun": 1,
     "Wick Studio": 1,
     "Oleksandr Tarasiuk": 598,
@@ -98,7 +103,6 @@
     "Fatih \u00c7ak\u0131r": 1,
     "Trevor Florence": 2,
     "patrick kettner": 1,
-    "auvred": 15,
     "iamawanishmaurya": 1,
     "Maksim Romanov": 1,
     "Chenxu Lu": 1,
@@ -107,7 +111,6 @@
     "soso": 1,
     "Mariana Castro": 1,
     "Butros J. G. Groot": 1,
-    "lsh4711": 1,
     "Eugene Kalinin": 2,
     "Darqula": 1,
     "Christian Vuerings": 1,
@@ -139,7 +142,6 @@
     "Martijn Walraven": 1,
     "Andrew Ghostuhin": 3,
     "Klyne Chrysler": 1,
-    "navya9singh": 62,
     "Jan Sedlo\u0148": 1,
     "vorobev-andrey": 2,
     "Konstantin Ulitin": 1,
@@ -1075,14 +1077,14 @@
     "2023": 1305,
     "2024": 1085,
     "2025": 1465,
-    "2026": 1858
+    "2026": 1873
   },
   "ai_assisted": {
-    "commits": 512,
+    "commits": 518,
     "authored": 363,
     "assistants": {
-      "GitHub Copilot": 502,
-      "Claude": 9,
+      "GitHub Copilot": 507,
+      "Claude": 10,
       "Codex": 1,
       "Cursor": 1
     },
@@ -1110,7 +1112,7 @@
       "2026-09": 22,
       "2026-10": 17,
       "2026-11": 46,
-      "2026-12": 19
+      "2026-12": 25
     },
     "commits_by_month": {
       "2025-01": 104,
@@ -1136,17 +1138,17 @@
       "2026-09": 153,
       "2026-10": 153,
       "2026-11": 182,
-      "2026-12": 65
+      "2026-12": 80
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 39882,
+    "commits": 39897,
     "by_kind": {
-      "organization": 25485,
-      "one_person": 1169,
-      "personal": 5915,
-      "hidden": 7157,
+      "organization": 25486,
+      "one_person": 1170,
+      "personal": 5916,
+      "hidden": 7169,
       "unknown": 10,
       "bot": 146
     },
@@ -1155,11 +1157,11 @@
     "top": [
       {
         "organization": "microsoft.com",
-        "commits": 25169,
-        "commits_last_12mo": 181,
+        "commits": 25170,
+        "commits_last_12mo": 182,
         "addresses": 70,
         "first_commit": "2014-07-08",
-        "last_commit": "2026-12-11"
+        "last_commit": "2026-12-17"
       },
       {
         "organization": "umich.edu",
@@ -1276,10 +1278,10 @@
         "bot": 11
       },
       "2026-Q4": {
-        "organization": 38,
-        "one_person": 3,
-        "personal": 65,
-        "hidden": 280,
+        "organization": 39,
+        "one_person": 4,
+        "personal": 66,
+        "hidden": 292,
         "unknown": 0,
         "bot": 14
       }
@@ -1288,13 +1290,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1806,
-    "authors": 152,
-    "new_authors": 120,
+    "commits": 1821,
+    "authors": 154,
+    "new_authors": 122,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 39736,
+    "commits": 39751,
     "commits_by_year": {
       "2014": 3328,
       "2015": 6550,
@@ -1308,12 +1310,12 @@
       "2023": 1301,
       "2024": 1053,
       "2025": 1409,
-      "2026": 1806
+      "2026": 1821
     },
-    "active_days": 3960
+    "active_days": 3965
   },
   "timezones": {
-    "+0000": 2310,
+    "+0000": 2325,
     "+0100": 848,
     "+0200": 1171,
     "+0300": 803,
@@ -1340,7 +1342,7 @@
     "-1000": 238
   },
   "source_lines": {
-    "added": 27281914,
-    "current": 1461048
+    "added": 27283098,
+    "current": 1462089
   }
 }

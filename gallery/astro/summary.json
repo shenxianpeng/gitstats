@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:07:04+00:00",
+  "generated_at": "2026-12-21T04:41:13+00:00",
   "name": "Astro",
   "report_path": "index.html",
   "first_commit": "2021-03-15 17:22:05",
-  "last_commit": "2026-12-14 12:43:58",
-  "age_days": 2100,
-  "active_days": 1662,
-  "total_commits": 15612,
-  "total_authors": 999,
-  "active_authors_12mo": 188,
-  "commits_last_12mo": 2368,
-  "total_files": 7609,
-  "total_lines": 362947,
-  "lines_added": 1917638,
-  "lines_removed": 1471026,
-  "total_tags": 3594,
+  "last_commit": "2026-12-19 08:47:15",
+  "age_days": 2105,
+  "active_days": 1667,
+  "total_commits": 15660,
+  "total_authors": 1009,
+  "active_authors_12mo": 198,
+  "commits_last_12mo": 2416,
+  "total_files": 7764,
+  "total_lines": 369523,
+  "lines_added": 1927383,
+  "lines_removed": 1473119,
+  "total_tags": 3599,
   "era": "steady",
   "top_authors": [
     {
@@ -41,6 +41,18 @@
     }
   ],
   "author_commits": {
+    "Andrey Amstedy": 1,
+    "SHAKIB MOLLA": 1,
+    "Mdht": 2,
+    "Prakhar Pathak": 1,
+    "James Murty": 2,
+    "Embret Ro\u00e5s": 1,
+    "Abduaziz Umarov": 1,
+    "Manuel Gasparini": 1,
+    "Dan Lapid": 3,
+    "Chuck Reynolds": 1,
+    "Hrishikesh Kokate": 2,
+    "astro-author": 1,
     "Russal Arya": 1,
     "Jean-C\u00e9dric Huet": 1,
     "tikisan_": 1,
@@ -173,7 +185,6 @@
     "Milo": 1,
     "Mathieu Mafille": 1,
     "Peter Philipp": 1,
-    "James Murty": 1,
     "Ciaran Moran": 1,
     "Alejandro Romano": 2,
     "Aral Roca Gomez": 1,
@@ -357,7 +368,6 @@
     "Fran\u00e7ois Violette": 1,
     "Artem Zhirov": 1,
     "Nikola Hristov": 3,
-    "Hrishikesh Kokate": 1,
     "Alex Recuenco": 1,
     "Kevin": 5,
     "Eduardo Cereto Carvalho": 1,
@@ -1047,13 +1057,13 @@
     "2023": 3622,
     "2024": 2797,
     "2025": 1373,
-    "2026": 2368
+    "2026": 2416
   },
   "ai_assisted": {
-    "commits": 36,
+    "commits": 39,
     "authored": 1,
     "assistants": {
-      "Claude": 29,
+      "Claude": 32,
       "GitHub Copilot": 8,
       "Cursor": 1
     },
@@ -1081,7 +1091,7 @@
       "2026-09": 2,
       "2026-10": 6,
       "2026-11": 5,
-      "2026-12": 0
+      "2026-12": 3
     },
     "commits_by_month": {
       "2025-01": 184,
@@ -1107,19 +1117,19 @@
       "2026-09": 182,
       "2026-10": 224,
       "2026-11": 140,
-      "2026-12": 91
+      "2026-12": 139
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 15612,
+    "commits": 15660,
     "by_kind": {
-      "organization": 1435,
-      "one_person": 2302,
-      "personal": 3333,
-      "hidden": 7340,
+      "organization": 1437,
+      "one_person": 2307,
+      "personal": 3337,
+      "hidden": 7346,
       "unknown": 0,
-      "bot": 1202
+      "bot": 1233
     },
     "organization_count": 6,
     "last_12mo_from": "2026-01",
@@ -1134,11 +1144,19 @@
       },
       {
         "organization": "cloudflare.com",
-        "commits": 554,
-        "commits_last_12mo": 551,
-        "addresses": 6,
+        "commits": 555,
+        "commits_last_12mo": 552,
+        "addresses": 7,
         "first_commit": "2022-08-10",
-        "last_commit": "2026-12-11"
+        "last_commit": "2026-12-16"
+      },
+      {
+        "organization": "astro.build",
+        "commits": 6,
+        "commits_last_12mo": 3,
+        "addresses": 3,
+        "first_commit": "2022-06-14",
+        "last_commit": "2026-12-15"
       },
       {
         "organization": "google.com",
@@ -1147,14 +1165,6 @@
         "addresses": 5,
         "first_commit": "2021-06-09",
         "last_commit": "2026-12-01"
-      },
-      {
-        "organization": "astro.build",
-        "commits": 5,
-        "commits_last_12mo": 2,
-        "addresses": 2,
-        "first_commit": "2022-06-14",
-        "last_commit": "2026-04-30"
       },
       {
         "organization": "github.com",
@@ -1231,65 +1241,65 @@
         "bot": 105
       },
       "2026-Q4": {
-        "organization": 70,
-        "one_person": 47,
-        "personal": 23,
-        "hidden": 95,
+        "organization": 72,
+        "one_person": 52,
+        "personal": 27,
+        "hidden": 101,
         "unknown": 0,
-        "bot": 220
+        "bot": 251
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 259,
-    "authors": 187,
-    "new_authors": 173,
-    "half_of_commits": 58
+    "commits": 274,
+    "authors": 198,
+    "new_authors": 183,
+    "half_of_commits": 61
   },
   "humans": {
-    "commits": 14410,
+    "commits": 14427,
     "commits_by_year": {
       "2021": 1837,
       "2022": 3220,
       "2023": 3558,
       "2024": 2566,
       "2025": 1269,
-      "2026": 1960
+      "2026": 1977
     },
-    "active_days": 1645
+    "active_days": 1650
   },
   "timezones": {
-    "+0000": 3684,
-    "+0100": 1806,
-    "+0200": 1635,
-    "+0300": 99,
+    "+0000": 3685,
+    "+0100": 1827,
+    "+0200": 1637,
+    "+0300": 100,
     "+0330": 4,
     "+0400": 7,
     "+0500": 17,
-    "+0530": 169,
+    "+0530": 171,
     "+0545": 1,
-    "+0600": 20,
+    "+0600": 21,
     "+0630": 4,
     "+0700": 62,
     "+0800": 997,
     "+0900": 183,
     "+1000": 140,
     "+1030": 1,
-    "+1100": 21,
+    "+1100": 22,
     "+1200": 8,
     "+1300": 12,
     "-0300": 437,
     "-0400": 1928,
-    "-0500": 1333,
+    "-0500": 1350,
     "-0600": 400,
-    "-0700": 1929,
-    "-0800": 714,
+    "-0700": 1930,
+    "-0800": 715,
     "-1000": 1
   },
   "source_lines": {
-    "added": 1313572,
-    "current": 362947
+    "added": 1320790,
+    "current": 369523
   }
 }

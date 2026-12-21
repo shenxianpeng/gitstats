@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:02:07+00:00",
+  "generated_at": "2026-12-21T04:36:10+00:00",
   "name": "Ollama",
   "report_path": "index.html",
   "first_commit": "2023-06-22 16:45:31",
-  "last_commit": "2026-12-13 19:51:42",
-  "age_days": 1271,
-  "active_days": 1068,
-  "total_commits": 6125,
-  "total_authors": 631,
-  "active_authors_12mo": 86,
-  "commits_last_12mo": 1215,
-  "total_files": 1958,
-  "total_lines": 590773,
-  "lines_added": 2406088,
-  "lines_removed": 1262269,
-  "total_tags": 688,
+  "last_commit": "2026-12-19 07:55:59",
+  "age_days": 1276,
+  "active_days": 1074,
+  "total_commits": 6182,
+  "total_authors": 636,
+  "active_authors_12mo": 90,
+  "commits_last_12mo": 1272,
+  "total_files": 2058,
+  "total_lines": 611824,
+  "lines_added": 2435436,
+  "lines_removed": 1269088,
+  "total_tags": 700,
   "era": "steady",
   "top_authors": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "Daniel Hiltgen",
-      "commits": 1108
+      "commits": 1121
     },
     {
       "name": "Jeffrey Morgan",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Bruce MacDonald",
-      "commits": 365
+      "commits": 366
     },
     {
       "name": "Jesse Gross",
@@ -41,18 +41,24 @@
     }
   ],
   "author_commits": {
-    "Patrick Devine": 235,
-    "Daniel Hiltgen": 1108,
-    "Anna Rahn": 28,
+    "Patrick Devine": 242,
+    "Gaurav Jain": 29,
+    "Bruce MacDonald": 366,
+    "Daniel Hiltgen": 1121,
+    "anne lim": 36,
+    "Eva H": 129,
+    "Devon Rifkin": 113,
+    "Anna Rahn": 29,
+    "jayd609": 1,
+    "\u7a0b\u5e8f\u5458\u6f9c\u6865-Luca": 1,
+    "Sampson Yu": 1,
+    "Kai Hoang": 1,
     "anra8571": 7,
     "james LI": 1,
-    "Gaurav Jain": 20,
-    "anne lim": 21,
-    "Eva H": 126,
+    "Prafful Gupta": 3,
     "Sarah Wu": 2,
     "Solomon Wakhungu": 1,
     "Parth Sareen": 254,
-    "Bruce MacDonald": 365,
     "Mert Kaya": 2,
     "Jeffrey Morgan": 934,
     "Anne": 8,
@@ -63,7 +69,6 @@
     "liangliang205": 1,
     "Marlon Ferreira": 1,
     "SynapShift": 1,
-    "Devon Rifkin": 112,
     "Willie Tran": 2,
     "Gigrise": 1,
     "Aniket Kumar": 1,
@@ -677,13 +682,13 @@
     "2023": 1681,
     "2024": 2083,
     "2025": 1146,
-    "2026": 1215
+    "2026": 1272
   },
   "ai_assisted": {
-    "commits": 21,
+    "commits": 29,
     "authored": 0,
     "assistants": {
-      "Claude": 20,
+      "Claude": 28,
       "GitHub Copilot": 1
     },
     "by_month": {
@@ -710,7 +715,7 @@
       "2026-09": 0,
       "2026-10": 0,
       "2026-11": 5,
-      "2026-12": 13
+      "2026-12": 21
     },
     "commits_by_month": {
       "2025-01": 41,
@@ -736,17 +741,17 @@
       "2026-09": 109,
       "2026-10": 154,
       "2026-11": 65,
-      "2026-12": 96
+      "2026-12": 153
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6125,
+    "commits": 6182,
     "by_kind": {
-      "organization": 1017,
-      "one_person": 652,
-      "personal": 3037,
-      "hidden": 1392,
+      "organization": 1033,
+      "one_person": 653,
+      "personal": 3057,
+      "hidden": 1412,
       "unknown": 26,
       "bot": 1
     },
@@ -755,11 +760,11 @@
     "top": [
       {
         "organization": "ollama.com",
-        "commits": 816,
-        "commits_last_12mo": 284,
+        "commits": 832,
+        "commits_last_12mo": 300,
         "addresses": 7,
         "first_commit": "2023-11-08",
-        "last_commit": "2026-12-13"
+        "last_commit": "2026-12-19"
       },
       {
         "organization": "infrahq.com",
@@ -852,10 +857,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 77,
-        "one_person": 11,
-        "personal": 38,
-        "hidden": 167,
+        "organization": 93,
+        "one_person": 12,
+        "personal": 58,
+        "hidden": 187,
         "unknown": 21,
         "bot": 1
       }
@@ -864,35 +869,35 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1214,
-    "authors": 84,
-    "new_authors": 66,
+    "commits": 1271,
+    "authors": 89,
+    "new_authors": 71,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 6124,
+    "commits": 6181,
     "commits_by_year": {
       "2023": 1681,
       "2024": 2083,
       "2025": 1146,
-      "2026": 1214
+      "2026": 1271
     },
-    "active_days": 1068
+    "active_days": 1074
   },
   "timezones": {
     "+0000": 48,
-    "+0100": 160,
+    "+0100": 161,
     "+0200": 128,
     "+0300": 31,
     "+0330": 3,
     "+0400": 4,
     "+0500": 2,
-    "+0530": 59,
+    "+0530": 62,
     "+0545": 2,
     "+0600": 2,
     "+0630": 1,
-    "+0700": 25,
-    "+0800": 131,
+    "+0700": 26,
+    "+0800": 132,
     "+0900": 24,
     "+1000": 16,
     "+1100": 9,
@@ -901,14 +906,14 @@
     "-0300": 35,
     "-0330": 1,
     "-0400": 650,
-    "-0500": 320,
+    "-0500": 323,
     "-0600": 35,
-    "-0700": 3153,
-    "-0800": 1279,
+    "-0700": 3154,
+    "-0800": 1326,
     "-1000": 3
   },
   "source_lines": {
-    "added": 1649904,
-    "current": 590773
+    "added": 1677774,
+    "current": 611824
   }
 }

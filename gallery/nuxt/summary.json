@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:06:44+00:00",
+  "generated_at": "2026-12-21T04:41:04+00:00",
   "name": "Nuxt",
   "report_path": "index.html",
   "first_commit": "2016-10-26 11:18:47",
-  "last_commit": "2026-12-14 12:23:17",
-  "age_days": 3702,
-  "active_days": 2673,
-  "total_commits": 16499,
-  "total_authors": 1328,
-  "active_authors_12mo": 204,
-  "commits_last_12mo": 2087,
-  "total_files": 3236,
-  "total_lines": 259757,
-  "lines_added": 1165596,
-  "lines_removed": 857180,
-  "total_tags": 269,
-  "era": "steady",
+  "last_commit": "2026-12-20 22:46:31",
+  "age_days": 3708,
+  "active_days": 2678,
+  "total_commits": 16572,
+  "total_authors": 1330,
+  "active_authors_12mo": 200,
+  "commits_last_12mo": 2160,
+  "total_files": 3304,
+  "total_lines": 271919,
+  "lines_added": 1183872,
+  "lines_removed": 862820,
+  "total_tags": 270,
+  "era": "peak",
   "top_authors": [
     {
       "name": "Daniel Roe",
-      "commits": 4203
+      "commits": 4255
     },
     {
       "name": "Pooya Parsa",
@@ -41,8 +41,14 @@
     }
   ],
   "author_commits": {
-    "Daniel Roe": 4203,
-    "Damian G\u0142owala": 98,
+    "Daniel Roe": 4255,
+    "Hugo": 9,
+    "Damian G\u0142owala": 109,
+    "DieLenol": 1,
+    "Hazymoon": 2,
+    "Max": 77,
+    "Devanaboyina Charan Chaitanya": 1,
+    "Joaqu\u00edn S\u00e1nchez": 13,
     "Tobias Diez": 16,
     "Hook": 1,
     "Malachi": 1,
@@ -58,7 +64,6 @@
     "lutejka": 2,
     "Danil": 1,
     "Leo Chiu": 1,
-    "Max": 74,
     "Bobbie Goede": 41,
     "Shravan": 1,
     "okxint": 2,
@@ -78,7 +83,6 @@
     "Bochkarev Ivan": 22,
     "abeer0": 62,
     "Jacob Slunga": 1,
-    "Hazymoon": 1,
     "btea": 3,
     "sakaintp": 1,
     "Edmund Hung": 1,
@@ -94,7 +98,6 @@
     "Maksim Zhukau": 1,
     "Gareth": 4,
     "Baptiste Leproux": 4,
-    "Hugo": 8,
     "Yunus Ozen": 1,
     "Vladislav": 1,
     "Kazbek Askarov": 2,
@@ -313,7 +316,6 @@
     "Rohan Dhimal": 1,
     "Daniel Kelly": 7,
     "Jeffrey van den Hondel": 1,
-    "Joaqu\u00edn S\u00e1nchez": 12,
     "IlyaL": 1,
     "Ben McCann": 1,
     "Alexandru Ungureanu": 2,
@@ -1381,7 +1383,7 @@
     "2023": 2123,
     "2024": 1825,
     "2025": 1398,
-    "2026": 2087
+    "2026": 2160
   },
   "ai_assisted": {
     "commits": 33,
@@ -1441,19 +1443,19 @@
       "2026-09": 215,
       "2026-10": 220,
       "2026-11": 393,
-      "2026-12": 162
+      "2026-12": 235
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 16499,
+    "commits": 16572,
     "by_kind": {
       "organization": 220,
-      "one_person": 7304,
-      "personal": 4907,
-      "hidden": 982,
+      "one_person": 7357,
+      "personal": 4923,
+      "hidden": 984,
       "unknown": 0,
-      "bot": 3086
+      "bot": 3088
     },
     "organization_count": 3,
     "last_12mo_from": "2026-01",
@@ -1542,24 +1544,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 580,
-        "personal": 115,
-        "hidden": 46,
+        "one_person": 633,
+        "personal": 131,
+        "hidden": 48,
         "unknown": 0,
-        "bot": 34
+        "bot": 36
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1867,
-    "authors": 189,
-    "new_authors": 134,
+    "commits": 1938,
+    "authors": 192,
+    "new_authors": 136,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 13413,
+    "commits": 13484,
     "commits_by_year": {
       "2016": 353,
       "2017": 1647,
@@ -1571,12 +1573,12 @@
       "2023": 1558,
       "2024": 1218,
       "2025": 1062,
-      "2026": 1867
+      "2026": 1938
     },
-    "active_days": 2500
+    "active_days": 2505
   },
   "timezones": {
-    "+0000": 3307,
+    "+0000": 3380,
     "+0100": 5773,
     "+0200": 3315,
     "+0300": 301,
@@ -1604,7 +1606,7 @@
     "-0800": 133
   },
   "source_lines": {
-    "added": 775847,
-    "current": 259757
+    "added": 791954,
+    "current": 271919
   }
 }

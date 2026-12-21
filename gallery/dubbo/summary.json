@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:07:27+00:00",
+  "generated_at": "2026-12-21T04:41:18+00:00",
   "name": "Apache Dubbo",
   "report_path": "index.html",
   "first_commit": "2011-10-20 15:04:29",
-  "last_commit": "2026-12-14 09:40:06",
-  "age_days": 5534,
-  "active_days": 2098,
-  "total_commits": 8988,
+  "last_commit": "2026-12-20 05:53:19",
+  "age_days": 5540,
+  "active_days": 2103,
+  "total_commits": 8997,
   "total_authors": 709,
-  "active_authors_12mo": 71,
-  "commits_last_12mo": 296,
-  "total_files": 5232,
-  "total_lines": 624031,
-  "lines_added": 1443498,
-  "lines_removed": 819096,
+  "active_authors_12mo": 69,
+  "commits_last_12mo": 305,
+  "total_files": 5235,
+  "total_lines": 624624,
+  "lines_added": 1444128,
+  "lines_removed": 819133,
   "total_tags": 74,
   "era": "steady",
   "top_authors": [
@@ -41,6 +41,9 @@
     }
   ],
   "author_commits": {
+    "earthchen": 80,
+    "CCCLL": 11,
+    "Raman Katiyar": 3,
     "Daya raj Yedla": 1,
     "digyear": 1,
     "Ken Liu": 1154,
@@ -49,16 +52,13 @@
     "wangentong": 1,
     "zulkair326": 1,
     "sen": 1,
-    "Raman Katiyar": 1,
     "Evan Rusackas": 1,
     "\u8463\u827a\u5bbd": 1,
     "LHY_CODE": 1,
     "mingjie": 1,
-    "CCCLL": 10,
     "Yi Ling": 1,
     "Rainly": 1,
     "Sahaj Dubey": 1,
-    "earthchen": 74,
     "TINGyu123644": 1,
     "Yukina": 23,
     "Dejan Stojadinovi\u0107": 1,
@@ -767,7 +767,7 @@
     "2023": 1468,
     "2024": 720,
     "2025": 456,
-    "2026": 296
+    "2026": 305
   },
   "ai_assisted": {
     "commits": 12,
@@ -828,16 +828,16 @@
       "2026-09": 10,
       "2026-10": 17,
       "2026-11": 34,
-      "2026-12": 28
+      "2026-12": 37
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8988,
+    "commits": 8997,
     "by_kind": {
-      "organization": 243,
+      "organization": 249,
       "one_person": 161,
-      "personal": 5300,
+      "personal": 5303,
       "hidden": 756,
       "unknown": 1424,
       "bot": 1104
@@ -855,11 +855,11 @@
       },
       {
         "organization": "apache.org",
-        "commits": 97,
-        "commits_last_12mo": 15,
+        "commits": 103,
+        "commits_last_12mo": 21,
         "addresses": 14,
         "first_commit": "2018-06-29",
-        "last_commit": "2026-12-04"
+        "last_commit": "2026-12-20"
       },
       {
         "organization": "xiaomi.com",
@@ -936,9 +936,9 @@
         "bot": 12
       },
       "2026-Q4": {
-        "organization": 8,
+        "organization": 14,
         "one_person": 2,
-        "personal": 51,
+        "personal": 54,
         "hidden": 18,
         "unknown": 0,
         "bot": 0
@@ -948,13 +948,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 148,
+    "commits": 157,
     "authors": 68,
     "new_authors": 60,
     "half_of_commits": 8
   },
   "humans": {
-    "commits": 7884,
+    "commits": 7893,
     "commits_by_year": {
       "2011": 565,
       "2012": 1200,
@@ -971,9 +971,9 @@
       "2023": 1047,
       "2024": 415,
       "2025": 233,
-      "2026": 148
+      "2026": 157
     },
-    "active_days": 2034
+    "active_days": 2039
   },
   "timezones": {
     "+0000": 1423,
@@ -981,9 +981,9 @@
     "+0200": 12,
     "+0300": 9,
     "+0400": 1,
-    "+0530": 26,
+    "+0530": 28,
     "+0600": 1,
-    "+0800": 7339,
+    "+0800": 7346,
     "+0900": 5,
     "-0300": 11,
     "-0400": 6,
@@ -993,7 +993,7 @@
     "-0800": 11
   },
   "source_lines": {
-    "added": 1635547,
-    "current": 624031
+    "added": 1636177,
+    "current": 624624
   }
 }

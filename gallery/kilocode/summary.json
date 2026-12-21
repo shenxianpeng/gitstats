@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:02:32+00:00",
+  "generated_at": "2026-12-21T04:35:47+00:00",
   "name": "Kilo Code",
   "report_path": "index.html",
   "first_commit": "2025-03-21 17:20:28",
-  "last_commit": "2026-12-14 11:07:44",
-  "age_days": 633,
-  "active_days": 615,
-  "total_commits": 34827,
-  "total_authors": 1209,
-  "active_authors_12mo": 867,
-  "commits_last_12mo": 27908,
-  "total_files": 11296,
-  "total_lines": 1807308,
-  "lines_added": 4491092,
-  "lines_removed": 2438469,
-  "total_tags": 274,
+  "last_commit": "2026-12-20 22:08:32",
+  "age_days": 640,
+  "active_days": 621,
+  "total_commits": 35151,
+  "total_authors": 1210,
+  "active_authors_12mo": 844,
+  "commits_last_12mo": 28232,
+  "total_files": 11316,
+  "total_lines": 1822613,
+  "lines_added": 4526574,
+  "lines_removed": 2458115,
+  "total_tags": 284,
   "era": "steady",
   "top_authors": [
     {
       "name": "Marius",
-      "commits": 4410
+      "commits": 4412
     },
     {
       "name": "Kirill Kalishev",
-      "commits": 3071
+      "commits": 3205
     },
     {
       "name": "Adam",
@@ -41,23 +41,24 @@
     }
   ],
   "author_commits": {
-    "Marius": 4410,
-    "Igor \u0160\u0107eki\u0107": 865,
-    "Mihaela Stoica": 17,
+    "Kirill Kalishev": 3205,
+    "Christiaan Arnoldus": 487,
+    "Mihaela Stoica": 18,
+    "Fabio Pliger": 1,
+    "Igor \u0160\u0107eki\u0107": 885,
+    "Evgeny Shurakov": 102,
+    "Kyle Kelley": 6,
+    "Andrea Giammarchi": 290,
+    "Marius": 4412,
+    "Alex Gold": 171,
     "Joshua Lambert": 308,
     "Josh Lambert": 412,
-    "Evgeny Shurakov": 101,
-    "Kirill Kalishev": 3071,
-    "Andrea Giammarchi": 287,
-    "Christiaan Arnoldus": 486,
     "Anil Kulkarni": 14,
     "R\u00f4mulo Rosa Furtado": 3,
     "rrosa": 7,
     "Yash Kakade": 4,
-    "Kyle Kelley": 2,
     "owenprice-anaconda": 6,
     "Bruno Agat\u00e3o": 295,
-    "Alex Gold": 166,
     "Zeke Fralish": 50,
     "Jeremy Odell": 2,
     "gil-kilo": 3,
@@ -1253,7 +1254,7 @@
   },
   "commits_by_year": {
     "2025": 6919,
-    "2026": 27908
+    "2026": 28232
   },
   "ai_assisted": {
     "commits": 176,
@@ -1317,30 +1318,30 @@
       "2026-09": 2287,
       "2026-10": 1141,
       "2026-11": 616,
-      "2026-12": 187
+      "2026-12": 511
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 34827,
+    "commits": 35151,
     "by_kind": {
-      "organization": 12179,
+      "organization": 12321,
       "one_person": 3082,
-      "personal": 9467,
-      "hidden": 5559,
+      "personal": 9495,
+      "hidden": 5561,
       "unknown": 56,
-      "bot": 4484
+      "bot": 4636
     },
     "organization_count": 11,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "kilocode.ai",
-        "commits": 9696,
-        "commits_last_12mo": 9617,
+        "commits": 9798,
+        "commits_last_12mo": 9719,
         "addresses": 15,
         "first_commit": "2025-08-27",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-20"
       },
       {
         "organization": "sst.dev",
@@ -1352,11 +1353,11 @@
       },
       {
         "organization": "anaconda.com",
-        "commits": 750,
-        "commits_last_12mo": 750,
+        "commits": 790,
+        "commits_last_12mo": 790,
         "addresses": 11,
         "first_commit": "2026-07-21",
-        "last_commit": "2026-12-11"
+        "last_commit": "2026-12-20"
       },
       {
         "organization": "anoma.ly",
@@ -1481,35 +1482,35 @@
         "bot": 763
       },
       "2026-Q4": {
-        "organization": 785,
+        "organization": 927,
         "one_person": 18,
-        "personal": 724,
-        "hidden": 218,
+        "personal": 752,
+        "hidden": 220,
         "unknown": 18,
-        "bot": 181
+        "bot": 333
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 24461,
-    "authors": 786,
-    "new_authors": 688,
+    "commits": 24633,
+    "authors": 787,
+    "new_authors": 689,
     "half_of_commits": 6
   },
   "humans": {
-    "commits": 30343,
+    "commits": 30515,
     "commits_by_year": {
       "2025": 6174,
-      "2026": 24169
+      "2026": 24341
     },
-    "active_days": 614
+    "active_days": 620
   },
   "timezones": {
-    "+0000": 5880,
-    "+0100": 3747,
-    "+0200": 7571,
+    "+0000": 6032,
+    "+0100": 3774,
+    "+0200": 7572,
     "+0300": 669,
     "+0330": 26,
     "+0400": 10,
@@ -1526,14 +1527,14 @@
     "+1300": 2,
     "-0300": 1066,
     "-0400": 7413,
-    "-0500": 3646,
-    "-0600": 2288,
+    "-0500": 3785,
+    "-0600": 2289,
     "-0700": 426,
-    "-0800": 163,
+    "-0800": 167,
     "-1000": 4
   },
   "source_lines": {
-    "added": 6841957,
-    "current": 1807308
+    "added": 6878728,
+    "current": 1822613
   }
 }

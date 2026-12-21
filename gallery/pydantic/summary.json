@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T12:59:54+00:00",
+  "generated_at": "2026-12-21T04:33:11+00:00",
   "name": "Pydantic",
   "report_path": "index.html",
   "first_commit": "2017-05-03 21:23:41",
-  "last_commit": "2026-12-13 18:28:04",
-  "age_days": 3511,
-  "active_days": 1451,
-  "total_commits": 6018,
-  "total_authors": 829,
-  "active_authors_12mo": 143,
-  "commits_last_12mo": 691,
-  "total_files": 3591,
-  "total_lines": 319091,
-  "lines_added": 547929,
-  "lines_removed": 221369,
+  "last_commit": "2026-12-18 14:59:32",
+  "age_days": 3516,
+  "active_days": 1454,
+  "total_commits": 6030,
+  "total_authors": 832,
+  "active_authors_12mo": 146,
+  "commits_last_12mo": 703,
+  "total_files": 3594,
+  "total_lines": 319475,
+  "lines_added": 548345,
+  "lines_removed": 221401,
   "total_tags": 143,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Victorien",
-      "commits": 820
+      "commits": 827
     },
     {
       "name": "Sydney Runkle",
@@ -41,9 +41,13 @@
     }
   ],
   "author_commits": {
+    "Victorien": 827,
+    "Alphan \u00d6zcan": 1,
+    "Yanis": 2,
+    "Sergey": 2,
+    "Alind Sharma": 1,
+    "stzifkas": 1,
     "Vladislav": 1,
-    "Victorien": 820,
-    "Yanis": 1,
     "Piyush Kumar Singh": 1,
     "Ankit Sahoo": 3,
     "Abhishek Kandel": 1,
@@ -324,7 +328,6 @@
     "Alessandro Miola": 3,
     "DimaCybr": 1,
     "Marc Abramowitz": 1,
-    "Sergey": 1,
     "Nicolas Wicht": 2,
     "Marcin Sobczyk": 1,
     "Maximilian Fellhuber": 1,
@@ -881,7 +884,7 @@
     "2023": 1775,
     "2024": 1029,
     "2025": 644,
-    "2026": 691
+    "2026": 703
   },
   "ai_assisted": {
     "commits": 4,
@@ -940,17 +943,17 @@
       "2026-09": 64,
       "2026-10": 114,
       "2026-11": 103,
-      "2026-12": 28
+      "2026-12": 40
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6018,
+    "commits": 6030,
     "by_kind": {
       "organization": 266,
       "one_person": 1401,
-      "personal": 1204,
-      "hidden": 2517,
+      "personal": 1206,
+      "hidden": 2527,
       "unknown": 0,
       "bot": 630
     },
@@ -1034,8 +1037,8 @@
       "2026-Q4": {
         "organization": 7,
         "one_person": 5,
-        "personal": 43,
-        "hidden": 155,
+        "personal": 45,
+        "hidden": 165,
         "unknown": 0,
         "bot": 35
       }
@@ -1044,13 +1047,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 573,
-    "authors": 140,
-    "new_authors": 127,
+    "commits": 585,
+    "authors": 144,
+    "new_authors": 130,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 5388,
+    "commits": 5400,
     "commits_by_year": {
       "2017": 116,
       "2018": 131,
@@ -1061,20 +1064,20 @@
       "2023": 1663,
       "2024": 927,
       "2025": 577,
-      "2026": 573
+      "2026": 585
     },
-    "active_days": 1393
+    "active_days": 1396
   },
   "timezones": {
     "+0000": 737,
-    "+0100": 1807,
-    "+0200": 1283,
-    "+0300": 162,
+    "+0100": 1815,
+    "+0200": 1285,
+    "+0300": 163,
     "+0330": 111,
     "+0400": 23,
     "+0430": 1,
     "+0500": 6,
-    "+0530": 62,
+    "+0530": 63,
     "+0545": 4,
     "+0600": 2,
     "+0700": 18,
@@ -1093,7 +1096,7 @@
     "-0800": 42
   },
   "source_lines": {
-    "added": 589608,
-    "current": 319091
+    "added": 590024,
+    "current": 319475
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:06:39+00:00",
+  "generated_at": "2026-12-21T04:40:49+00:00",
   "name": "Svelte",
   "report_path": "index.html",
   "first_commit": "2016-11-16 00:33:17",
-  "last_commit": "2026-12-14 10:53:28",
-  "age_days": 3681,
-  "active_days": 2154,
-  "total_commits": 11664,
-  "total_authors": 999,
-  "active_authors_12mo": 179,
-  "commits_last_12mo": 869,
-  "total_files": 10483,
-  "total_lines": 326435,
-  "lines_added": 1082799,
-  "lines_removed": 751878,
-  "total_tags": 1025,
+  "last_commit": "2026-12-20 22:04:32",
+  "age_days": 3687,
+  "active_days": 2160,
+  "total_commits": 11774,
+  "total_authors": 1018,
+  "active_authors_12mo": 198,
+  "commits_last_12mo": 979,
+  "total_files": 10794,
+  "total_lines": 335446,
+  "lines_added": 1097429,
+  "lines_removed": 757195,
+  "total_tags": 1028,
   "era": "steady",
   "top_authors": [
     {
       "name": "Rich Harris",
-      "commits": 5315
+      "commits": 5351
     },
     {
       "name": "Conduitry",
@@ -41,10 +41,37 @@
     }
   ],
   "author_commits": {
-    "Rich Harris": 5315,
+    "Ross": 3,
+    "Rich Harris": 5351,
+    "Husni Ramdani": 3,
+    "Nic Polumeyv": 41,
+    "Belal Embaby": 1,
+    "Yuichiro Yamashita": 86,
+    "Twiink": 1,
+    "David Kube\u0161": 1,
+    "Matheus Medeiros Gentil": 1,
+    "Panda Xiong": 5,
+    "IcyJerry": 2,
+    "Oikantik Basu": 1,
+    "Logan Besecker": 1,
+    "Minh Vu": 2,
+    "Akhmad Hafidz Ardianto": 1,
+    "Florent Gallaire": 8,
+    "Asuka": 1,
+    "GENG YUE": 1,
+    "Tee Ming": 20,
+    "Alind Sharma": 1,
+    "Aniruddh Vijayvargia": 1,
+    "Fatih \u00c7ak\u0131r": 3,
+    "Rhys": 1,
+    "Maksym Lyskov": 1,
+    "Stanislav Khromov": 2,
+    "Krish Garg": 1,
+    "Maurici Abad": 1,
+    "Akshat Bhaskar": 1,
+    "Siddhant Prasad": 1,
     "Simon H": 773,
     "Benjamin Kincses": 3,
-    "IcyJerry": 1,
     "Mathias Picker": 25,
     "Serghei": 3,
     "YouKnowChatta": 1,
@@ -63,19 +90,15 @@
     "Peng": 1,
     "Utkarsh Gual": 1,
     "Jungzl": 2,
-    "Florent Gallaire": 6,
     "Ngo Quoc Viet": 1,
     "JY Wey": 4,
     "kayokoi Zhang": 1,
     "kdelay": 2,
-    "Fatih \u00c7ak\u0131r": 2,
     "Raphael Fakhri": 2,
-    "Nic Polumeyv": 38,
     "aegis": 1,
     "Karan Mahato": 1,
     "Manish": 1,
     "Divyanshu Singh": 1,
-    "Panda Xiong": 4,
     "Anastasiia Baboshina": 1,
     "Firat Ciftci": 2,
     "Paolo Ricciuti": 261,
@@ -86,13 +109,10 @@
     "\ud669\uc9c0\ud6c8(Jihoon Hwang)": 1,
     "Andreas Hald": 1,
     "Awss": 1,
-    "Stanislav Khromov": 1,
-    "Tee Ming": 15,
     "Elliott Johnson": 43,
     "vdassios": 1,
     "Scott Wu": 10,
     "Ragib MRB": 1,
-    "Yuichiro Yamashita": 85,
     "Muh Ezha Syafaat": 1,
     "Junpei Zhang": 2,
     "Abderrahmane Messaadi": 1,
@@ -110,7 +130,6 @@
     "nimbly1": 1,
     "Satvik Mishra": 1,
     "cui fliter": 1,
-    "Minh Vu": 1,
     "waltu": 1,
     "Mariana Castro": 1,
     "Kunpeng Xie": 1,
@@ -1052,14 +1071,15 @@
     "2023": 860,
     "2024": 2054,
     "2025": 955,
-    "2026": 869
+    "2026": 979
   },
   "ai_assisted": {
-    "commits": 30,
+    "commits": 40,
     "authored": 1,
     "assistants": {
-      "Claude": 24,
-      "GitHub Copilot": 4,
+      "Claude": 31,
+      "GitHub Copilot": 5,
+      "Amp": 2,
       "Codex": 2
     },
     "by_month": {
@@ -1086,7 +1106,7 @@
       "2026-09": 1,
       "2026-10": 0,
       "2026-11": 3,
-      "2026-12": 4
+      "2026-12": 14
     },
     "commits_by_month": {
       "2025-01": 114,
@@ -1112,30 +1132,30 @@
       "2026-09": 32,
       "2026-10": 40,
       "2026-11": 97,
-      "2026-12": 108
+      "2026-12": 218
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 11664,
+    "commits": 11774,
     "by_kind": {
-      "organization": 1008,
-      "one_person": 1339,
-      "personal": 6038,
-      "hidden": 2518,
+      "organization": 1044,
+      "one_person": 1340,
+      "personal": 6055,
+      "hidden": 2539,
       "unknown": 16,
-      "bot": 745
+      "bot": 780
     },
     "organization_count": 1,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "vercel.com",
-        "commits": 1008,
-        "commits_last_12mo": 208,
+        "commits": 1044,
+        "commits_last_12mo": 244,
         "addresses": 2,
         "first_commit": "2023-03-28",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-20"
       }
     ],
     "quarters": {
@@ -1196,25 +1216,25 @@
         "bot": 22
       },
       "2026-Q4": {
-        "organization": 58,
-        "one_person": 18,
-        "personal": 72,
-        "hidden": 49,
+        "organization": 94,
+        "one_person": 19,
+        "personal": 89,
+        "hidden": 70,
         "unknown": 0,
-        "bot": 48
+        "bot": 83
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 736,
-    "authors": 178,
-    "new_authors": 150,
+    "commits": 811,
+    "authors": 197,
+    "new_authors": 169,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 10919,
+    "commits": 10994,
     "commits_by_year": {
       "2016": 408,
       "2017": 1558,
@@ -1226,42 +1246,42 @@
       "2023": 814,
       "2024": 1732,
       "2025": 736,
-      "2026": 736
+      "2026": 811
     },
-    "active_days": 2125
+    "active_days": 2131
   },
   "timezones": {
-    "+0000": 392,
-    "+0100": 1212,
-    "+0200": 1195,
-    "+0300": 169,
+    "+0000": 393,
+    "+0100": 1217,
+    "+0200": 1200,
+    "+0300": 170,
     "+0330": 8,
     "+0400": 5,
     "+0430": 2,
     "+0500": 9,
-    "+0530": 212,
+    "+0530": 217,
     "+0545": 64,
     "+0600": 5,
-    "+0700": 55,
-    "+0800": 475,
-    "+0900": 165,
+    "+0700": 56,
+    "+0800": 484,
+    "+0900": 170,
     "+1000": 26,
     "+1030": 1,
-    "+1100": 13,
+    "+1100": 14,
     "+1200": 6,
     "+1300": 3,
     "-0200": 4,
     "-0230": 1,
     "-0300": 82,
     "-0400": 4344,
-    "-0500": 2403,
+    "-0500": 2478,
     "-0600": 108,
     "-0700": 546,
-    "-0800": 145,
+    "-0800": 147,
     "-1000": 14
   },
   "source_lines": {
-    "added": 872627,
-    "current": 326435
+    "added": 886730,
+    "current": 335446
   }
 }

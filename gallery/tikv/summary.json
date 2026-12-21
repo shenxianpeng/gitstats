@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:04:36+00:00",
+  "generated_at": "2026-12-21T04:38:59+00:00",
   "name": "TiKV",
   "report_path": "index.html",
   "first_commit": "2016-01-07 05:02:04",
-  "last_commit": "2026-12-11 04:29:55",
-  "age_days": 3991,
-  "active_days": 2620,
-  "total_commits": 8568,
-  "total_authors": 478,
+  "last_commit": "2026-12-18 02:58:16",
+  "age_days": 3998,
+  "active_days": 2623,
+  "total_commits": 8571,
+  "total_authors": 479,
   "active_authors_12mo": 69,
-  "commits_last_12mo": 217,
+  "commits_last_12mo": 220,
   "total_files": 1557,
-  "total_lines": 852015,
-  "lines_added": 1616398,
-  "lines_removed": 754120,
+  "total_lines": 852200,
+  "lines_added": 1616786,
+  "lines_removed": 754323,
   "total_tags": 47,
   "era": "quiet",
   "top_authors": [
@@ -29,7 +29,7 @@
     },
     {
       "name": "Neil Shen",
-      "commits": 504
+      "commits": 505
     },
     {
       "name": "disksing",
@@ -41,6 +41,9 @@
     }
   ],
   "author_commits": {
+    "Juncen Yu": 6,
+    "Neil Shen": 505,
+    "Sanket Patel": 1,
     "Sanket Kedia": 3,
     "Ziqian Qin": 49,
     "Jiong": 2,
@@ -52,13 +55,11 @@
     "Ti Chi Robot": 22,
     "mittalrishabh": 15,
     "Asish": 1,
-    "Juncen Yu": 5,
     "lhy1024": 45,
     "Madhav Ramesh": 3,
     "Bisheng Huang": 35,
     "Pujitha Paladugu": 1,
     "Ray Yan": 1,
-    "Neil Shen": 504,
     "YangKeao": 28,
     "Vlad Dmitriev": 5,
     "Dongpo Liu": 10,
@@ -531,7 +532,7 @@
     "2023": 642,
     "2024": 509,
     "2025": 253,
-    "2026": 217
+    "2026": 220
   },
   "ai_assisted": {
     "commits": 4,
@@ -590,16 +591,16 @@
       "2026-09": 12,
       "2026-10": 19,
       "2026-11": 15,
-      "2026-12": 8
+      "2026-12": 11
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8568,
+    "commits": 8571,
     "by_kind": {
-      "organization": 1004,
+      "organization": 1005,
       "one_person": 744,
-      "personal": 5356,
+      "personal": 5358,
       "hidden": 1411,
       "unknown": 4,
       "bot": 49
@@ -609,11 +610,11 @@
     "top": [
       {
         "organization": "pingcap.com",
-        "commits": 945,
-        "commits_last_12mo": 14,
+        "commits": 946,
+        "commits_last_12mo": 15,
         "addresses": 38,
         "first_commit": "2016-05-24",
-        "last_commit": "2026-11-06"
+        "last_commit": "2026-12-18"
       },
       {
         "organization": "hoverbear.org",
@@ -698,9 +699,9 @@
         "bot": 2
       },
       "2026-Q4": {
-        "organization": 1,
+        "organization": 2,
         "one_person": 2,
-        "personal": 34,
+        "personal": 36,
         "hidden": 4,
         "unknown": 0,
         "bot": 1
@@ -710,13 +711,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 217,
-    "authors": 68,
-    "new_authors": 30,
+    "commits": 220,
+    "authors": 69,
+    "new_authors": 31,
     "half_of_commits": 11
   },
   "humans": {
-    "commits": 8519,
+    "commits": 8522,
     "commits_by_year": {
       "2016": 1887,
       "2017": 703,
@@ -728,18 +729,18 @@
       "2023": 642,
       "2024": 501,
       "2025": 247,
-      "2026": 209
+      "2026": 212
     },
-    "active_days": 2611
+    "active_days": 2614
   },
   "timezones": {
     "+0000": 9,
     "+0100": 32,
     "+0200": 39,
     "+0300": 5,
-    "+0530": 27,
+    "+0530": 28,
     "+0700": 4,
-    "+0800": 7699,
+    "+0800": 7701,
     "+0900": 26,
     "+1000": 1,
     "+1200": 27,
@@ -752,7 +753,7 @@
     "-0800": 107
   },
   "source_lines": {
-    "added": 1599840,
-    "current": 852015
+    "added": 1600228,
+    "current": 852200
   }
 }

@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:10:36+00:00",
+  "generated_at": "2026-12-21T04:44:58+00:00",
   "name": "curl",
   "report_path": "index.html",
   "first_commit": "1999-12-29 14:20:26",
-  "last_commit": "2026-12-14 10:52:51",
-  "age_days": 9847,
-  "active_days": 7864,
-  "total_commits": 40816,
-  "total_authors": 1600,
-  "active_authors_12mo": 241,
-  "commits_last_12mo": 3367,
-  "total_files": 4698,
-  "total_lines": 649087,
-  "lines_added": 1990743,
-  "lines_removed": 1342970,
+  "last_commit": "2026-12-19 22:32:40",
+  "age_days": 9853,
+  "active_days": 7869,
+  "total_commits": 40912,
+  "total_authors": 1613,
+  "active_authors_12mo": 252,
+  "commits_last_12mo": 3463,
+  "total_files": 4766,
+  "total_lines": 657764,
+  "lines_added": 2002016,
+  "lines_removed": 1345566,
   "total_tags": 218,
   "era": "surge",
   "top_authors": [
     {
       "name": "Daniel Stenberg",
-      "commits": 20893
+      "commits": 20923
     },
     {
       "name": "Viktor Szakats",
-      "commits": 3696
+      "commits": 3708
     },
     {
       "name": "Yang Tse",
@@ -41,13 +41,31 @@
     }
   ],
   "author_commits": {
-    "Daniel Stenberg": 20893,
-    "Stefan Eissing": 1343,
-    "Viktor Szakats": 3696,
-    "Guido Iaquinti": 7,
-    "Graham Campbell": 17,
-    "Christian Sagstetter": 18,
-    "Zheng Yu": 15,
+    "hongheng": 1,
+    "Christian Sagstetter": 22,
+    "Victor Hugo": 3,
+    "Hugo Almeida": 25,
+    "Daniel McCarney": 43,
+    "Daniel Stenberg": 20923,
+    "Yibo Liu": 1,
+    "Hammadh7": 1,
+    "Stefan Eissing": 1353,
+    "Scorpion": 11,
+    "Graham Campbell": 21,
+    "PohpeDJH": 1,
+    "Viktor Szakats": 3708,
+    "Guido Iaquinti": 12,
+    "Vamsi Krishna": 1,
+    "Michael Sadkov": 1,
+    "0x5t4l1n": 1,
+    "Martin Mirchev": 12,
+    "Zheng Yu": 16,
+    "Mike Kruskal": 1,
+    "Richard Simmons": 1,
+    "Wu Mochen": 1,
+    "Nikhil": 1,
+    "\u1d04\u029c\u0280\u026as\u1d1b\u1d0f\u1d18\u029c\u1d07\u0280 \u1d0d\u1d07\u0274\u0262": 1,
+    "Enfilade": 1,
     "Nikhil Bharti": 1,
     "Ion Bazan": 1,
     "AYMENJD": 1,
@@ -65,11 +83,9 @@
     "Perfloop Agent": 4,
     "Appdev14": 1,
     "Jay Satiro": 800,
-    "Hugo Almeida": 23,
     "Ilia Alshanetsky": 2,
     "Harry Sintonen": 39,
     "zibuyu": 1,
-    "Scorpion": 8,
     "Aditya Merchant": 1,
     "Cameron Sparks": 11,
     "Appla": 1,
@@ -98,7 +114,6 @@
     "Josue Barros": 4,
     "joe sakkaan": 1,
     "Arian Pashae": 1,
-    "Martin Mirchev": 11,
     "farisbasha": 1,
     "Sergey Markelov": 12,
     "Akshit Chhabra": 1,
@@ -118,7 +133,6 @@
     "Michiel van Slobbe": 8,
     "RubenPari": 1,
     "Armaan Sandhu": 4,
-    "Victor Hugo": 2,
     "Stefan Reinauer": 1,
     "heppycat": 1,
     "Mohammadreza Khellat": 1,
@@ -126,7 +140,6 @@
     "akasakariko": 1,
     "Martin Vlach": 3,
     "Treston Cuzzort": 3,
-    "Daniel McCarney": 35,
     "akashdeshmukh-git": 3,
     "Derek Martin": 1,
     "matty69v": 3,
@@ -1670,7 +1683,7 @@
     "2023": 1905,
     "2024": 2436,
     "2025": 3477,
-    "2026": 3367
+    "2026": 3463
   },
   "ai_assisted": {
     "commits": 3,
@@ -1729,31 +1742,31 @@
       "2026-08": 259,
       "2026-09": 359,
       "2026-10": 375,
-      "2026-11": 311,
-      "2026-12": 162
+      "2026-11": 313,
+      "2026-12": 256
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 40816,
+    "commits": 40912,
     "by_kind": {
-      "organization": 22173,
-      "one_person": 10390,
-      "personal": 7507,
-      "hidden": 350,
+      "organization": 22208,
+      "one_person": 10426,
+      "personal": 7523,
+      "hidden": 357,
       "unknown": 61,
-      "bot": 335
+      "bot": 337
     },
-    "organization_count": 55,
+    "organization_count": 56,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "haxx.se",
-        "commits": 20925,
-        "commits_last_12mo": 948,
+        "commits": 20955,
+        "commits_last_12mo": 978,
         "addresses": 3,
         "first_commit": "1999-12-29",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-19"
       },
       {
         "organization": "teamviewer.com",
@@ -1781,11 +1794,11 @@
       },
       {
         "organization": "google.com",
-        "commits": 62,
-        "commits_last_12mo": 3,
-        "addresses": 18,
+        "commits": 63,
+        "commits_last_12mo": 4,
+        "addresses": 19,
         "first_commit": "2007-09-28",
-        "last_commit": "2026-11-21"
+        "last_commit": "2026-12-16"
       },
       {
         "organization": "ibm.com",
@@ -2010,6 +2023,14 @@
         "addresses": 4,
         "first_commit": "2012-07-21",
         "last_commit": "2024-01-05"
+      },
+      {
+        "organization": "netflix.com",
+        "commits": 4,
+        "commits_last_12mo": 1,
+        "addresses": 2,
+        "first_commit": "2017-08-15",
+        "last_commit": "2026-11-25"
       },
       {
         "organization": "overkiz.com",
@@ -2246,25 +2267,25 @@
         "bot": 34
       },
       "2026-Q4": {
-        "organization": 207,
-        "one_person": 428,
-        "personal": 127,
-        "hidden": 52,
+        "organization": 239,
+        "one_person": 467,
+        "personal": 143,
+        "hidden": 59,
         "unknown": 1,
-        "bot": 33
+        "bot": 35
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3243,
-    "authors": 237,
-    "new_authors": 193,
+    "commits": 3337,
+    "authors": 250,
+    "new_authors": 206,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 40481,
+    "commits": 40575,
     "commits_by_year": {
       "1999": 1,
       "2000": 710,
@@ -2293,44 +2314,44 @@
       "2023": 1905,
       "2024": 2354,
       "2025": 3348,
-      "2026": 3243
+      "2026": 3337
     },
-    "active_days": 7860
+    "active_days": 7865
   },
   "timezones": {
-    "+0000": 14912,
-    "+0100": 9528,
+    "+0000": 14929,
+    "+0100": 9585,
     "+0200": 13015,
     "+0300": 318,
     "+0330": 9,
     "+0400": 25,
     "+0430": 1,
     "+0500": 29,
-    "+0530": 72,
+    "+0530": 74,
     "+0545": 1,
     "+0600": 2,
     "+0700": 20,
-    "+0800": 196,
+    "+0800": 198,
     "+0900": 173,
     "+0930": 1,
     "+1000": 43,
     "+1030": 2,
-    "+1100": 25,
+    "+1100": 28,
     "+1200": 2,
     "+1300": 10,
     "-0200": 3,
     "-0230": 4,
-    "-0300": 41,
+    "-0300": 42,
     "-0330": 1,
     "-0400": 751,
-    "-0500": 526,
+    "-0500": 537,
     "-0600": 108,
     "-0700": 747,
-    "-0800": 250,
+    "-0800": 253,
     "-1000": 1
   },
   "source_lines": {
-    "added": 1976988,
-    "current": 649087
+    "added": 1988261,
+    "current": 657764
   }
 }

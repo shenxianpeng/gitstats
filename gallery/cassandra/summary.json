@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:05:32+00:00",
+  "generated_at": "2026-12-21T04:40:13+00:00",
   "name": "Apache Cassandra",
   "report_path": "index.html",
   "first_commit": "2009-03-02 07:57:22",
-  "last_commit": "2026-12-11 22:17:35",
-  "age_days": 6494,
-  "active_days": 4910,
-  "total_commits": 32734,
-  "total_authors": 593,
-  "active_authors_12mo": 86,
-  "commits_last_12mo": 1141,
-  "total_files": 8879,
-  "total_lines": 2031537,
-  "lines_added": 3733061,
-  "lines_removed": 1679099,
+  "last_commit": "2026-12-19 18:29:47",
+  "age_days": 6502,
+  "active_days": 4917,
+  "total_commits": 32784,
+  "total_authors": 594,
+  "active_authors_12mo": 84,
+  "commits_last_12mo": 1191,
+  "total_files": 8931,
+  "total_lines": 2051332,
+  "lines_added": 3755618,
+  "lines_removed": 1681861,
   "total_tags": 250,
   "era": "steady",
   "top_authors": [
@@ -41,16 +41,21 @@
     }
   ],
   "author_commits": {
+    "Dmitry Konstantinov": 250,
+    "Jon Haddad": 38,
+    "Bernardo Botella": 29,
+    "Mikhail Chernyakov": 1,
+    "Francisco Guerrero": 128,
+    "Alan Wang": 15,
+    "David Capwell": 363,
+    "Paulo Motta": 243,
+    "Jeremiah Jordan": 41,
+    "Yuqi Yan": 11,
     "Caleb Rackliffe": 304,
-    "Dmitry Konstantinov": 242,
     "Jon Meredith": 124,
     "Minal Kyada": 7,
     "Sam Tunnicliffe": 634,
     "C. Scott Andreas": 4,
-    "Bernardo Botella": 28,
-    "Francisco Guerrero": 119,
-    "David Capwell": 361,
-    "Jeremiah Jordan": 27,
     "Brandon Williams": 3048,
     "Lukasz Antoniak": 6,
     "Aparna Naik": 4,
@@ -58,7 +63,6 @@
     "Arvind Kandpal": 27,
     "Perfloop Agent": 1,
     "Rishabh Saraswat": 4,
-    "Alan Wang": 13,
     "Benedict Elliott Smith": 810,
     "tommy stendahl": 9,
     "nivy": 13,
@@ -67,7 +71,6 @@
     "mck": 1034,
     "Patrick McFadin": 17,
     "Dipankar Achinta": 1,
-    "Yuqi Yan": 6,
     "Galarcel": 2,
     "Pranav Chaurasia": 2,
     "Maxim Muzafarov": 53,
@@ -81,7 +84,6 @@
     "Pranav Shenoy": 4,
     "bharathbikkavolu": 1,
     "Johnny Miller": 3,
-    "Jon Haddad": 35,
     "Bohdan Siryk": 1,
     "Piotr Ko\u0142aczkowski": 5,
     "nvharikrishna": 20,
@@ -130,7 +132,6 @@
     "Josh McNeil": 1,
     "finalchild": 1,
     "John Lu": 1,
-    "Paulo Motta": 238,
     "jkonisa": 11,
     "ssekaran": 1,
     "Ekaterina Dimitrova": 365,
@@ -653,13 +654,13 @@
     "2023": 1367,
     "2024": 945,
     "2025": 1008,
-    "2026": 1141
+    "2026": 1191
   },
   "ai_assisted": {
-    "commits": 29,
+    "commits": 30,
     "authored": 0,
     "assistants": {
-      "Claude": 26,
+      "Claude": 27,
       "Codex": 1,
       "GitHub Copilot": 1,
       "Unnamed assistant": 1
@@ -688,7 +689,7 @@
       "2026-09": 9,
       "2026-10": 2,
       "2026-11": 2,
-      "2026-12": 2
+      "2026-12": 3
     },
     "commits_by_month": {
       "2025-01": 137,
@@ -714,16 +715,16 @@
       "2026-09": 125,
       "2026-10": 153,
       "2026-11": 123,
-      "2026-12": 50
+      "2026-12": 100
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 32734,
+    "commits": 32784,
     "by_kind": {
-      "organization": 25589,
-      "one_person": 2505,
-      "personal": 4534,
+      "organization": 25619,
+      "one_person": 2509,
+      "personal": 4550,
       "hidden": 85,
       "unknown": 21,
       "bot": 0
@@ -733,11 +734,11 @@
     "top": [
       {
         "organization": "apache.org",
-        "commits": 20437,
-        "commits_last_12mo": 706,
+        "commits": 20467,
+        "commits_last_12mo": 736,
         "addresses": 58,
         "first_commit": "2009-03-02",
-        "last_commit": "2026-12-10"
+        "last_commit": "2026-12-17"
       },
       {
         "organization": "datastax.com",
@@ -1022,9 +1023,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 195,
-        "one_person": 13,
-        "personal": 118,
+        "organization": 225,
+        "one_person": 17,
+        "personal": 134,
         "hidden": 0,
         "unknown": 0,
         "bot": 0
@@ -1034,13 +1035,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1141,
-    "authors": 83,
-    "new_authors": 32,
-    "half_of_commits": 3
+    "commits": 1191,
+    "authors": 84,
+    "new_authors": 33,
+    "half_of_commits": 4
   },
   "humans": {
-    "commits": 32734,
+    "commits": 32784,
     "commits_by_year": {
       "2009": 1025,
       "2010": 1862,
@@ -1059,13 +1060,13 @@
       "2023": 1367,
       "2024": 945,
       "2025": 1008,
-      "2026": 1141
+      "2026": 1191
     },
-    "active_days": 4910
+    "active_days": 4917
   },
   "timezones": {
-    "+0000": 6834,
-    "+0100": 5065,
+    "+0000": 6842,
+    "+0100": 5067,
     "+0200": 4839,
     "+0300": 1404,
     "+0400": 24,
@@ -1082,13 +1083,13 @@
     "-0200": 56,
     "-0300": 86,
     "-0400": 2113,
-    "-0500": 6313,
-    "-0600": 2453,
+    "-0500": 6318,
+    "-0600": 2472,
     "-0700": 1804,
-    "-0800": 911
+    "-0800": 927
   },
   "source_lines": {
-    "added": 3848936,
-    "current": 2031537
+    "added": 3880501,
+    "current": 2051332
   }
 }

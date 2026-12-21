@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:03:36+00:00",
+  "generated_at": "2026-12-21T04:37:32+00:00",
   "name": "containerd",
   "report_path": "index.html",
   "first_commit": "2015-11-05 23:29:53",
-  "last_commit": "2026-12-13 18:23:14",
-  "age_days": 4056,
-  "active_days": 3193,
-  "total_commits": 17766,
-  "total_authors": 825,
-  "active_authors_12mo": 137,
-  "commits_last_12mo": 1705,
-  "total_files": 6809,
-  "total_lines": 367399,
-  "lines_added": 4108347,
-  "lines_removed": 2284678,
+  "last_commit": "2026-12-20 02:56:19",
+  "age_days": 4063,
+  "active_days": 3200,
+  "total_commits": 17881,
+  "total_authors": 829,
+  "active_authors_12mo": 138,
+  "commits_last_12mo": 1820,
+  "total_files": 6839,
+  "total_lines": 376437,
+  "lines_added": 4128418,
+  "lines_removed": 2289644,
   "total_tags": 132,
   "era": "steady",
   "top_authors": [
     {
       "name": "Derek McGowan",
-      "commits": 2177
+      "commits": 2182
     },
     {
       "name": "Michael Crosby",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Phil Estes",
-      "commits": 1602
+      "commits": 1603
     },
     {
       "name": "Lantao Liu",
@@ -37,17 +37,25 @@
     },
     {
       "name": "Maksym Pavlenko",
-      "commits": 1305
+      "commits": 1347
     }
   ],
   "author_commits": {
-    "Maksym Pavlenko": 1305,
-    "Wei Fu": 795,
-    "Samuel Karp": 466,
-    "Derek McGowan": 2177,
-    "Akihiro Suda": 1056,
+    "Maksym Pavlenko": 1347,
+    "Akihiro Suda": 1074,
+    "ningmingxiao": 43,
+    "Samuel Karp": 475,
+    "Akhil Mohan": 86,
+    "Kazuyoshi Kato": 322,
+    "Wei Fu": 796,
+    "Chris Henzie": 42,
+    "Derek McGowan": 2182,
+    "Jules Denardou": 1,
+    "Phil Estes": 1603,
+    "Simon Zhou": 1,
+    "Gyuhwan Kim": 1,
     "Mike Brown": 459,
-    "Phil Estes": 1602,
+    "Gang Li": 1,
     "Sebastiaan van Stijn": 775,
     "Michael Zappa": 11,
     "Krisztian Litkey": 42,
@@ -65,10 +73,8 @@
     "Srinivas Chippagiri": 1,
     "ninglinLiu": 1,
     "Pawe\u0142 Gronowski": 50,
-    "Chris Henzie": 37,
     "Andrii Herasymchuk": 2,
     "Morhaf Kourbaj": 1,
-    "ningmingxiao": 42,
     "David Scott": 1,
     "Craig Gumbley": 2,
     "Davanum Srinivas": 101,
@@ -96,7 +102,6 @@
     "Philip Laine": 4,
     "Gao Xiang": 34,
     "Harsh Rawat": 3,
-    "Akhil Mohan": 85,
     "Chris Ayoub": 3,
     "Oleh Konko": 2,
     "Bing Hongtao": 6,
@@ -175,7 +180,6 @@
     "Adrien Delorme": 18,
     "Yohei Yamamoto": 1,
     "Manuel de Brito Fontes": 1,
-    "Kazuyoshi Kato": 313,
     "Anuj Singh": 1,
     "Chris Henderson": 1,
     "Youfu Zhang": 1,
@@ -879,17 +883,17 @@
     "2023": 1659,
     "2024": 1433,
     "2025": 1366,
-    "2026": 1705
+    "2026": 1820
   },
   "ai_assisted": {
-    "commits": 51,
+    "commits": 79,
     "authored": 0,
     "assistants": {
-      "Claude": 40,
-      "Codex": 5,
+      "Claude": 66,
+      "Codex": 7,
+      "ChatGPT": 5,
       "Gemini": 5,
       "OpenCode": 5,
-      "ChatGPT": 4,
       "GitHub Copilot": 2,
       "Cursor": 1
     },
@@ -913,11 +917,11 @@
       "2026-05": 3,
       "2026-06": 3,
       "2026-07": 7,
-      "2026-08": 4,
+      "2026-08": 5,
       "2026-09": 3,
-      "2026-10": 8,
-      "2026-11": 14,
-      "2026-12": 1
+      "2026-10": 10,
+      "2026-11": 18,
+      "2026-12": 22
     },
     "commits_by_month": {
       "2025-01": 95,
@@ -939,42 +943,42 @@
       "2026-05": 97,
       "2026-06": 124,
       "2026-07": 144,
-      "2026-08": 185,
-      "2026-09": 186,
-      "2026-10": 136,
-      "2026-11": 135,
-      "2026-12": 31
+      "2026-08": 186,
+      "2026-09": 193,
+      "2026-10": 138,
+      "2026-11": 146,
+      "2026-12": 125
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 17766,
+    "commits": 17881,
     "by_kind": {
-      "organization": 4763,
-      "one_person": 3892,
-      "personal": 8510,
-      "hidden": 51,
+      "organization": 4784,
+      "one_person": 3906,
+      "personal": 8570,
+      "hidden": 52,
       "unknown": 2,
-      "bot": 548
+      "bot": 567
     },
     "organization_count": 46,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "google.com",
-        "commits": 1612,
-        "commits_last_12mo": 11,
-        "addresses": 31,
+        "commits": 1613,
+        "commits_last_12mo": 12,
+        "addresses": 32,
         "first_commit": "2016-01-20",
-        "last_commit": "2026-07-08"
+        "last_commit": "2026-12-03"
       },
       {
         "organization": "ntt.co.jp",
-        "commits": 1081,
-        "commits_last_12mo": 67,
+        "commits": 1099,
+        "commits_last_12mo": 85,
         "addresses": 2,
         "first_commit": "2015-12-25",
-        "last_commit": "2026-12-11"
+        "last_commit": "2026-12-19"
       },
       {
         "organization": "ibm.com",
@@ -1002,11 +1006,11 @@
       },
       {
         "organization": "zte.com.cn",
-        "commits": 138,
-        "commits_last_12mo": 10,
+        "commits": 139,
+        "commits_last_12mo": 11,
         "addresses": 9,
         "first_commit": "2016-12-21",
-        "last_commit": "2026-11-06"
+        "last_commit": "2026-12-18"
       },
       {
         "organization": "cloudbasesolutions.com",
@@ -1097,20 +1101,20 @@
         "last_commit": "2026-05-27"
       },
       {
+        "organization": "datadoghq.com",
+        "commits": 14,
+        "commits_last_12mo": 1,
+        "addresses": 6,
+        "first_commit": "2018-08-27",
+        "last_commit": "2026-12-14"
+      },
+      {
         "organization": "harmonycloud.cn",
         "commits": 14,
         "commits_last_12mo": 0,
         "addresses": 3,
         "first_commit": "2017-01-19",
         "last_commit": "2017-07-19"
-      },
-      {
-        "organization": "datadoghq.com",
-        "commits": 13,
-        "commits_last_12mo": 0,
-        "addresses": 5,
-        "first_commit": "2018-08-27",
-        "last_commit": "2025-09-15"
       },
       {
         "organization": "zju.edu.cn",
@@ -1380,32 +1384,32 @@
       },
       "2026-Q3": {
         "organization": 62,
-        "one_person": 206,
-        "personal": 202,
+        "one_person": 209,
+        "personal": 207,
         "hidden": 4,
         "unknown": 0,
         "bot": 41
       },
       "2026-Q4": {
-        "organization": 37,
-        "one_person": 80,
-        "personal": 144,
-        "hidden": 5,
+        "organization": 58,
+        "one_person": 91,
+        "personal": 199,
+        "hidden": 6,
         "unknown": 0,
-        "bot": 36
+        "bot": 55
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1542,
-    "authors": 131,
-    "new_authors": 84,
+    "commits": 1638,
+    "authors": 135,
+    "new_authors": 88,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 17218,
+    "commits": 17314,
     "commits_by_year": {
       "2015": 151,
       "2016": 589,
@@ -1418,34 +1422,34 @@
       "2023": 1629,
       "2024": 1279,
       "2025": 1165,
-      "2026": 1542
+      "2026": 1638
     },
-    "active_days": 3175
+    "active_days": 3182
   },
   "timezones": {
-    "+0000": 3748,
-    "+0100": 582,
+    "+0000": 3813,
+    "+0100": 583,
     "+0200": 905,
     "+0300": 156,
     "+0330": 2,
     "+0400": 3,
-    "+0530": 165,
+    "+0530": 166,
     "+0700": 4,
-    "+0800": 1493,
-    "+0900": 804,
+    "+0800": 1494,
+    "+0900": 821,
     "+1000": 27,
     "+1100": 45,
     "+1200": 2,
     "-0300": 30,
     "-0400": 1725,
-    "-0500": 1228,
+    "-0500": 1229,
     "-0600": 162,
-    "-0700": 4393,
-    "-0800": 2289,
+    "-0700": 4402,
+    "-0800": 2309,
     "-0900": 3
   },
   "source_lines": {
-    "added": 743044,
-    "current": 367399
+    "added": 754168,
+    "current": 376437
   }
 }

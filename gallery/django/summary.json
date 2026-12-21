@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T12:59:46+00:00",
+  "generated_at": "2026-12-21T04:33:33+00:00",
   "name": "Django",
   "report_path": "index.html",
   "first_commit": "2005-07-13 01:25:57",
-  "last_commit": "2026-12-12 14:53:47",
-  "age_days": 7823,
-  "active_days": 6709,
-  "total_commits": 35199,
-  "total_authors": 3209,
-  "active_authors_12mo": 233,
-  "commits_last_12mo": 972,
+  "last_commit": "2026-12-17 11:27:47",
+  "age_days": 7828,
+  "active_days": 6712,
+  "total_commits": 35209,
+  "total_authors": 3212,
+  "active_authors_12mo": 232,
+  "commits_last_12mo": 982,
   "total_files": 7109,
-  "total_lines": 1097453,
-  "lines_added": 3428484,
-  "lines_removed": 2300513,
+  "total_lines": 1097535,
+  "lines_added": 3429120,
+  "lines_removed": 2300978,
   "total_tags": 8,
   "era": "steady",
   "top_authors": [
@@ -41,10 +41,16 @@
     }
   ],
   "author_commits": {
+    "Sarah Boyce": 224,
+    "Garv Kaushik": 1,
+    "thomasmns": 1,
+    "Jacob Walls": 470,
+    "viralpraxis": 2,
+    "Carlton Gibson": 331,
+    "utsav-pal": 2,
     "Abhijeet Bharti": 1,
     "Mariano Baragiola": 7,
     "Pranjul": 1,
-    "Jacob Walls": 467,
     "Ben Cardy": 2,
     "Annabelle Wiegart": 6,
     "Kgian": 1,
@@ -63,7 +69,6 @@
     "Philip S\u00f8rensen": 3,
     "James Beard": 2,
     "Mariusz Felisiak": 1699,
-    "Sarah Boyce": 223,
     "Jake Howard": 32,
     "GiannopoulosKonstantinos": 1,
     "Mike Edmunds": 101,
@@ -103,7 +108,6 @@
     "Michiel W. Beijen": 6,
     "Yarchik": 1,
     "\u041b\u0435\u0432 \u0417\u043b\u043e\u0431\u0438\u043d": 3,
-    "Carlton Gibson": 330,
     "Jacob Rief": 8,
     "Gerry Mcbride": 1,
     "Sanskar Kharya": 1,
@@ -140,7 +144,6 @@
     "Dave Gaeddert": 1,
     "Denny Biasiolli": 3,
     "Tyler Russin": 1,
-    "viralpraxis": 1,
     "Nguy\u1ec5n Anh B\u00ecnh": 1,
     "Karan Suthar": 1,
     "Jens Spanier": 1,
@@ -3273,7 +3276,7 @@
     "2023": 955,
     "2024": 939,
     "2025": 955,
-    "2026": 972
+    "2026": 982
   },
   "ai_assisted": {
     "commits": 0,
@@ -3329,17 +3332,17 @@
       "2026-09": 64,
       "2026-10": 103,
       "2026-11": 63,
-      "2026-12": 27
+      "2026-12": 37
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 35199,
+    "commits": 35209,
     "by_kind": {
       "organization": 926,
-      "one_person": 13570,
-      "personal": 19467,
-      "hidden": 1197,
+      "one_person": 13571,
+      "personal": 19474,
+      "hidden": 1199,
       "unknown": 39,
       "bot": 0
     },
@@ -3934,9 +3937,9 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 18,
-        "personal": 128,
-        "hidden": 47,
+        "one_person": 19,
+        "personal": 135,
+        "hidden": 49,
         "unknown": 0,
         "bot": 0
       }
@@ -3945,13 +3948,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 972,
-    "authors": 225,
-    "new_authors": 158,
+    "commits": 982,
+    "authors": 228,
+    "new_authors": 161,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 35199,
+    "commits": 35209,
     "commits_by_year": {
       "2005": 1277,
       "2006": 1320,
@@ -3974,20 +3977,20 @@
       "2023": 955,
       "2024": 939,
       "2025": 955,
-      "2026": 972
+      "2026": 982
     },
-    "active_days": 6709
+    "active_days": 6712
   },
   "timezones": {
-    "+0000": 12867,
-    "+0100": 5149,
+    "+0000": 12868,
+    "+0100": 5152,
     "+0200": 5247,
     "+0300": 723,
     "+0330": 29,
     "+0400": 32,
     "+0430": 29,
     "+0500": 419,
-    "+0530": 608,
+    "+0530": 610,
     "+0545": 4,
     "+0600": 56,
     "+0700": 246,
@@ -4004,14 +4007,14 @@
     "-0300": 706,
     "-0400": 3576,
     "-0430": 4,
-    "-0500": 2306,
+    "-0500": 2310,
     "-0600": 275,
     "-0700": 1536,
     "-0800": 525,
     "-1000": 3
   },
   "source_lines": {
-    "added": 3392733,
-    "current": 1097453
+    "added": 3393094,
+    "current": 1097535
   }
 }

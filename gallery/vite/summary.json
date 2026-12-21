@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:06:31+00:00",
+  "generated_at": "2026-12-21T04:41:07+00:00",
   "name": "Vite",
   "report_path": "index.html",
   "first_commit": "2020-04-20 08:00:10",
-  "last_commit": "2026-12-14 09:45:52",
-  "age_days": 2430,
-  "active_days": 1793,
-  "total_commits": 10037,
-  "total_authors": 1351,
-  "active_authors_12mo": 226,
-  "commits_last_12mo": 1233,
-  "total_files": 3038,
-  "total_lines": 158526,
-  "lines_added": 611287,
-  "lines_removed": 434917,
-  "total_tags": 920,
+  "last_commit": "2026-12-21 03:12:52",
+  "age_days": 2436,
+  "active_days": 1798,
+  "total_commits": 10063,
+  "total_authors": 1354,
+  "active_authors_12mo": 227,
+  "commits_last_12mo": 1259,
+  "total_files": 3063,
+  "total_lines": 162652,
+  "lines_added": 616477,
+  "lines_removed": 436356,
+  "total_tags": 921,
   "era": "steady",
   "top_authors": [
     {
       "name": "\u7fe0",
-      "commits": 2034
+      "commits": 2042
     },
     {
       "name": "Evan You",
@@ -37,17 +37,22 @@
     },
     {
       "name": "btea",
-      "commits": 248
+      "commits": 257
     }
   ],
   "author_commits": {
-    "\u7fe0": 2034,
+    "okxint": 1,
+    "btea": 257,
+    "Purnendu Rai": 1,
+    "DieLenol": 1,
+    "\u7fe0": 2042,
+    "Jerry Zhao": 107,
+    "Aaron Anish Thadathil": 2,
+    "Nic Polumeyv": 2,
     "YT": 3,
-    "btea": 248,
     "Kaveen": 1,
     "James Anderson": 4,
     "Dhruv": 7,
-    "Jerry Zhao": 106,
     "Abdellatif Anaflous": 2,
     "Mateo Zalabardo": 2,
     "Yunfei He": 17,
@@ -72,7 +77,6 @@
     "Guy Bedford": 2,
     "Steve Matney": 1,
     "Singmin": 1,
-    "Aaron Anish Thadathil": 1,
     "Aritro Saha": 1,
     "Mandy Hegarty": 1,
     "Aaron Reisman": 1,
@@ -144,7 +148,6 @@
     "Recoordinate": 1,
     "yoominho": 1,
     "ForgottenR": 1,
-    "Nic Polumeyv": 1,
     "Franck Chan": 1,
     "Day": 15,
     "amir-rezaei": 1,
@@ -1400,7 +1403,7 @@
     "2023": 1231,
     "2024": 1045,
     "2025": 1388,
-    "2026": 1233
+    "2026": 1259
   },
   "ai_assisted": {
     "commits": 68,
@@ -1462,19 +1465,19 @@
       "2026-09": 80,
       "2026-10": 128,
       "2026-11": 135,
-      "2026-12": 50
+      "2026-12": 76
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 10037,
+    "commits": 10063,
     "by_kind": {
       "organization": 61,
-      "one_person": 2030,
-      "personal": 5781,
-      "hidden": 1626,
+      "one_person": 2037,
+      "personal": 5794,
+      "hidden": 1629,
       "unknown": 1,
-      "bot": 538
+      "bot": 541
     },
     "organization_count": 4,
     "last_12mo_from": "2026-01",
@@ -1571,24 +1574,24 @@
       },
       "2026-Q4": {
         "organization": 6,
-        "one_person": 101,
-        "personal": 131,
-        "hidden": 24,
+        "one_person": 108,
+        "personal": 144,
+        "hidden": 27,
         "unknown": 0,
-        "bot": 51
+        "bot": 54
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1066,
-    "authors": 224,
-    "new_authors": 180,
+    "commits": 1089,
+    "authors": 227,
+    "new_authors": 183,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 9499,
+    "commits": 9522,
     "commits_by_year": {
       "2020": 1289,
       "2021": 2163,
@@ -1596,9 +1599,9 @@
       "2023": 1165,
       "2024": 963,
       "2025": 1275,
-      "2026": 1066
+      "2026": 1089
     },
-    "active_days": 1775
+    "active_days": 1780
   },
   "timezones": {
     "+0000": 91,
@@ -1609,13 +1612,13 @@
     "+0400": 7,
     "+0430": 5,
     "+0500": 12,
-    "+0530": 66,
+    "+0530": 69,
     "+0545": 5,
     "+0600": 33,
     "+0630": 30,
     "+0700": 35,
-    "+0800": 2548,
-    "+0900": 2560,
+    "+0800": 2559,
+    "+0900": 2571,
     "+0930": 1,
     "+1000": 21,
     "+1030": 1,
@@ -1624,14 +1627,14 @@
     "+1300": 5,
     "-0300": 33,
     "-0400": 1044,
-    "-0500": 1115,
+    "-0500": 1116,
     "-0600": 46,
     "-0700": 152,
     "-0800": 84,
     "-1000": 2
   },
   "source_lines": {
-    "added": 401019,
-    "current": 158526
+    "added": 405858,
+    "current": 162652
   }
 }

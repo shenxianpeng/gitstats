@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:09:08+00:00",
+  "generated_at": "2026-12-21T04:43:49+00:00",
   "name": "PaddlePaddle",
   "report_path": "index.html",
   "first_commit": "2016-08-29 14:32:53",
-  "last_commit": "2026-12-14 12:38:22",
-  "age_days": 3759,
-  "active_days": 3339,
-  "total_commits": 58275,
+  "last_commit": "2026-12-18 12:57:03",
+  "age_days": 3763,
+  "active_days": 3343,
+  "total_commits": 58288,
   "total_authors": 1237,
-  "active_authors_12mo": 149,
-  "commits_last_12mo": 1474,
-  "total_files": 15656,
-  "total_lines": 3632453,
-  "lines_added": 7872330,
-  "lines_removed": 4239250,
+  "active_authors_12mo": 144,
+  "commits_last_12mo": 1487,
+  "total_files": 15662,
+  "total_lines": 3635912,
+  "lines_added": 7877286,
+  "lines_removed": 4240747,
   "total_tags": 12,
   "era": "quiet",
   "top_authors": [
@@ -41,30 +41,32 @@
     }
   ],
   "author_commits": {
+    "tianlef": 10,
+    "Gu Shiwei": 185,
+    "LiYuRio": 146,
+    "sneaxiy": 863,
+    "AlAuAu": 17,
+    "Kafka-Hatsune": 3,
+    "LxG_01": 7,
+    "Ray961123": 10,
+    "Wang Shigure": 10,
+    "xiaoguoguo626807": 322,
     "xingmingyyj": 80,
-    "sneaxiy": 862,
-    "AlAuAu": 16,
-    "Ray961123": 9,
     "wanghuancoder": 634,
     "Chen Zhiyang": 134,
-    "LiYuRio": 145,
     "ZhenxingLi": 88,
     "liuhao2638": 18,
     "omoYang": 37,
     "Xiangrui Yu": 19,
     "SUN Dong": 141,
-    "LxG_01": 5,
     "liym27": 211,
     "Difer": 56,
     "zhengshengning": 112,
     "Haze188 \u704f\u5586": 10,
-    "Wang Shigure": 8,
     "Liumengyuan": 5,
-    "Kafka-Hatsune": 1,
     "yuweivvv": 1,
     "liuruyan": 157,
     "feixi": 44,
-    "Gu Shiwei": 184,
     "Paddle-bot": 1,
     "YUNSHEN XIE": 147,
     "wangbingguang": 3,
@@ -97,7 +99,6 @@
     "Eddie-Wang": 69,
     "baoqiwen": 25,
     "Zhaowu Pan": 59,
-    "tianlef": 9,
     "Leo Guo": 49,
     "sevenan2": 5,
     "Rainchar9119": 2,
@@ -233,7 +234,6 @@
     "qw86972190": 1,
     "Bvicii": 10,
     "xxiu1": 1,
-    "xiaoguoguo626807": 321,
     "\u5468\u5468\u5468": 106,
     "MayYouBeProsperous": 8,
     "Fang Chengjie": 4,
@@ -1290,7 +1290,7 @@
     "2023": 6440,
     "2024": 6646,
     "2025": 4381,
-    "2026": 1474
+    "2026": 1487
   },
   "ai_assisted": {
     "commits": 159,
@@ -1351,17 +1351,17 @@
       "2026-09": 47,
       "2026-10": 47,
       "2026-11": 41,
-      "2026-12": 23
+      "2026-12": 36
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 58275,
+    "commits": 58288,
     "by_kind": {
-      "organization": 23095,
+      "organization": 23096,
       "one_person": 532,
-      "personal": 18173,
-      "hidden": 16338,
+      "personal": 18176,
+      "hidden": 16347,
       "unknown": 135,
       "bot": 2
     },
@@ -1370,11 +1370,11 @@
     "top": [
       {
         "organization": "baidu.com",
-        "commits": 21196,
-        "commits_last_12mo": 213,
+        "commits": 21197,
+        "commits_last_12mo": 214,
         "addresses": 186,
         "first_commit": "2016-08-31",
-        "last_commit": "2026-12-11"
+        "last_commit": "2026-12-17"
       },
       {
         "organization": "intel.com",
@@ -1515,10 +1515,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 36,
+        "organization": 37,
         "one_person": 0,
-        "personal": 14,
-        "hidden": 60,
+        "personal": 17,
+        "hidden": 69,
         "unknown": 0,
         "bot": 1
       }
@@ -1527,13 +1527,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1474,
-    "authors": 135,
+    "commits": 1487,
+    "authors": 136,
     "new_authors": 46,
-    "half_of_commits": 8
+    "half_of_commits": 9
   },
   "humans": {
-    "commits": 58273,
+    "commits": 58286,
     "commits_by_year": {
       "2016": 1423,
       "2017": 9090,
@@ -1545,9 +1545,9 @@
       "2023": 6440,
       "2024": 6646,
       "2025": 4381,
-      "2026": 1473
+      "2026": 1486
     },
-    "active_days": 3339
+    "active_days": 3343
   },
   "timezones": {
     "+0000": 2308,
@@ -1559,7 +1559,7 @@
     "+0530": 21,
     "+0600": 1,
     "+0700": 1,
-    "+0800": 50457,
+    "+0800": 50470,
     "+0900": 6,
     "+1400": 9,
     "-0400": 100,
@@ -1569,7 +1569,7 @@
     "-0800": 937
   },
   "source_lines": {
-    "added": 8085409,
-    "current": 3632453
+    "added": 8090365,
+    "current": 3635912
   }
 }

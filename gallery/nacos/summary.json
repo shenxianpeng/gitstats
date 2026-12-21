@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:07:56+00:00",
+  "generated_at": "2026-12-21T04:42:15+00:00",
   "name": "Nacos",
   "report_path": "index.html",
   "first_commit": "2018-07-20 16:27:23",
-  "last_commit": "2026-12-14 07:02:20",
-  "age_days": 3069,
-  "active_days": 1612,
-  "total_commits": 6425,
-  "total_authors": 555,
-  "active_authors_12mo": 96,
-  "commits_last_12mo": 804,
-  "total_files": 7414,
-  "total_lines": 1297594,
-  "lines_added": 2589538,
-  "lines_removed": 1259106,
+  "last_commit": "2026-12-18 09:03:13",
+  "age_days": 3073,
+  "active_days": 1614,
+  "total_commits": 6430,
+  "total_authors": 558,
+  "active_authors_12mo": 97,
+  "commits_last_12mo": 809,
+  "total_files": 7422,
+  "total_lines": 1300872,
+  "lines_added": 2593574,
+  "lines_removed": 1259864,
   "total_tags": 69,
   "era": "steady",
   "top_authors": [
@@ -41,9 +41,13 @@
     }
   ],
   "author_commits": {
+    "chenruoyu0319": 1,
+    "FatOnionLee": 2,
+    "neoLsH": 13,
+    "Vaibhav Lachhwani": 1,
+    "link_TvT": 1,
     "kanliyong": 2,
     "\u6768\u7fca SionYang": 1185,
-    "neoLsH": 12,
     "yellowsand1": 2,
     "Hengqian Ling": 6,
     "hexsmith0214": 8,
@@ -110,7 +114,6 @@
     "MurphyYi": 1,
     "YingHao Wu": 2,
     "PIGCLOUD": 3,
-    "FatOnionLee": 1,
     "Lichenkang": 4,
     "Eric Wang": 19,
     "Wenzhi Sun": 1,
@@ -606,14 +609,14 @@
     "2023": 396,
     "2024": 337,
     "2025": 398,
-    "2026": 804
+    "2026": 809
   },
   "ai_assisted": {
-    "commits": 338,
+    "commits": 340,
     "authored": 0,
     "assistants": {
       "Claude": 264,
-      "Codex": 78,
+      "Codex": 80,
       "ChatGPT": 8,
       "Kiro": 5,
       "Cursor": 3,
@@ -644,7 +647,7 @@
       "2026-09": 23,
       "2026-10": 20,
       "2026-11": 33,
-      "2026-12": 6
+      "2026-12": 8
     },
     "commits_by_month": {
       "2025-01": 55,
@@ -670,17 +673,17 @@
       "2026-09": 35,
       "2026-10": 29,
       "2026-11": 48,
-      "2026-12": 19
+      "2026-12": 24
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6425,
+    "commits": 6430,
     "by_kind": {
-      "organization": 1253,
+      "organization": 1254,
       "one_person": 371,
-      "personal": 3928,
-      "hidden": 838,
+      "personal": 3929,
+      "hidden": 841,
       "unknown": 13,
       "bot": 22
     },
@@ -689,11 +692,11 @@
     "top": [
       {
         "organization": "alibaba-inc.com",
-        "commits": 1134,
-        "commits_last_12mo": 389,
+        "commits": 1135,
+        "commits_last_12mo": 390,
         "addresses": 22,
         "first_commit": "2018-07-20",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-18"
       },
       {
         "organization": "apache.org",
@@ -786,10 +789,10 @@
         "bot": 2
       },
       "2026-Q4": {
-        "organization": 34,
+        "organization": 35,
         "one_person": 2,
-        "personal": 33,
-        "hidden": 27,
+        "personal": 34,
+        "hidden": 30,
         "unknown": 0,
         "bot": 0
       }
@@ -798,13 +801,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 799,
-    "authors": 93,
-    "new_authors": 73,
+    "commits": 804,
+    "authors": 96,
+    "new_authors": 76,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 6403,
+    "commits": 6408,
     "commits_by_year": {
       "2018": 700,
       "2019": 1338,
@@ -814,9 +817,9 @@
       "2023": 394,
       "2024": 332,
       "2025": 396,
-      "2026": 799
+      "2026": 804
     },
-    "active_days": 1610
+    "active_days": 1612
   },
   "timezones": {
     "+0000": 7,
@@ -824,8 +827,8 @@
     "+0200": 5,
     "+0300": 10,
     "+0400": 4,
-    "+0530": 2,
-    "+0800": 6339,
+    "+0530": 3,
+    "+0800": 6343,
     "+0900": 3,
     "-0400": 1,
     "-0500": 34,
@@ -833,7 +836,7 @@
     "-0700": 4
   },
   "source_lines": {
-    "added": 3627508,
-    "current": 1297594
+    "added": 3631544,
+    "current": 1300872
   }
 }

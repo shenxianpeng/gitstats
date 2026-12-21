@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:07:51+00:00",
+  "generated_at": "2026-12-21T04:42:10+00:00",
   "name": "Apache ShardingSphere",
   "report_path": "index.html",
   "first_commit": "2016-01-18 12:49:26",
-  "last_commit": "2026-12-14 11:38:23",
-  "age_days": 3983,
-  "active_days": 3467,
-  "total_commits": 50250,
+  "last_commit": "2026-12-20 13:00:03",
+  "age_days": 3990,
+  "active_days": 3471,
+  "total_commits": 50260,
   "total_authors": 751,
-  "active_authors_12mo": 72,
-  "commits_last_12mo": 2538,
+  "active_authors_12mo": 70,
+  "commits_last_12mo": 2548,
   "total_files": 17508,
-  "total_lines": 1510405,
-  "lines_added": 4858392,
-  "lines_removed": 3347245,
+  "total_lines": 1510881,
+  "lines_added": 4859039,
+  "lines_removed": 3347416,
   "total_tags": 37,
   "era": "steady",
   "top_authors": [
     {
       "name": "Liang Zhang",
-      "commits": 18968
+      "commits": 18976
     },
     {
       "name": "Juan Pan(Trista)",
@@ -41,7 +41,9 @@
     }
   ],
   "author_commits": {
-    "Liang Zhang": 18968,
+    "Liang Zhang": 18976,
+    "Raigor": 506,
+    "ZhangCheng": 549,
     "Hongsheng Zhong": 741,
     "Divyansh Yadav": 7,
     "lliyuu520": 1,
@@ -61,10 +63,8 @@
     "Ayush Kulshreshtha": 1,
     "Sharang Gupta": 1,
     "Gimin Kim": 7,
-    "ZhangCheng": 548,
     "Reassoonn": 2,
     "ZIHAN DAI": 14,
-    "Raigor": 505,
     "Mohd Irshad": 1,
     "jingouzhui": 1,
     "Claire": 73,
@@ -804,7 +804,7 @@
     "2023": 4028,
     "2024": 3620,
     "2025": 2956,
-    "2026": 2538
+    "2026": 2548
   },
   "ai_assisted": {
     "commits": 66,
@@ -865,16 +865,16 @@
       "2026-09": 298,
       "2026-10": 295,
       "2026-11": 103,
-      "2026-12": 44
+      "2026-12": 54
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 50250,
+    "commits": 50260,
     "by_kind": {
-      "organization": 15946,
+      "organization": 15955,
       "one_person": 528,
-      "personal": 30581,
+      "personal": 30582,
       "hidden": 3103,
       "unknown": 71,
       "bot": 21
@@ -884,11 +884,11 @@
     "top": [
       {
         "organization": "apache.org",
-        "commits": 15481,
-        "commits_last_12mo": 1890,
+        "commits": 15490,
+        "commits_last_12mo": 1899,
         "addresses": 21,
         "first_commit": "2018-03-02",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-20"
       },
       {
         "organization": "huobi.com",
@@ -989,9 +989,9 @@
         "bot": 4
       },
       "2026-Q4": {
-        "organization": 339,
+        "organization": 348,
         "one_person": 2,
-        "personal": 32,
+        "personal": 33,
         "hidden": 69,
         "unknown": 0,
         "bot": 0
@@ -1001,13 +1001,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2532,
+    "commits": 2542,
     "authors": 70,
     "new_authors": 53,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 50229,
+    "commits": 50239,
     "commits_by_year": {
       "2016": 399,
       "2017": 2025,
@@ -1019,9 +1019,9 @@
       "2023": 4025,
       "2024": 3617,
       "2025": 2953,
-      "2026": 2532
+      "2026": 2542
     },
-    "active_days": 3467
+    "active_days": 3471
   },
   "timezones": {
     "+0000": 15,
@@ -1032,7 +1032,7 @@
     "+0530": 487,
     "+0600": 1,
     "+0700": 50,
-    "+0800": 48899,
+    "+0800": 48909,
     "+0900": 111,
     "+1000": 8,
     "+1100": 7,
@@ -1046,7 +1046,7 @@
     "-0800": 14
   },
   "source_lines": {
-    "added": 6524150,
-    "current": 1510405
+    "added": 6524797,
+    "current": 1510881
   }
 }

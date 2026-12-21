@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:10:50+00:00",
+  "generated_at": "2026-12-21T04:44:52+00:00",
   "name": "Redis",
   "report_path": "index.html",
   "first_commit": "2009-03-22 09:30:00",
-  "last_commit": "2026-12-14 06:18:54",
-  "age_days": 6476,
-  "active_days": 3880,
-  "total_commits": 13507,
-  "total_authors": 922,
-  "active_authors_12mo": 133,
-  "commits_last_12mo": 651,
-  "total_files": 1962,
-  "total_lines": 688779,
-  "lines_added": 1081754,
-  "lines_removed": 392823,
+  "last_commit": "2026-12-18 02:04:11",
+  "age_days": 6480,
+  "active_days": 3883,
+  "total_commits": 13522,
+  "total_authors": 924,
+  "active_authors_12mo": 132,
+  "commits_last_12mo": 666,
+  "total_files": 1963,
+  "total_lines": 689350,
+  "lines_added": 1082404,
+  "lines_removed": 392903,
   "total_tags": 28,
   "era": "steady",
   "top_authors": [
@@ -41,20 +41,24 @@
     }
   ],
   "author_commits": {
-    "Yuan Wang": 68,
+    "Yuan Wang": 72,
+    "xhon-pelushi": 1,
+    "Martin Dimitrov": 6,
+    "yash": 3,
+    "Moti Cohen": 110,
+    "Artem Vladimirov": 1,
+    "Vitah Lin": 99,
+    "Omer Shadmi": 12,
+    "Ozan Tezcan": 107,
+    "Ronen Kalish": 10,
     "Lazizbek Ergashev": 10,
-    "Ronen Kalish": 9,
-    "Vitah Lin": 97,
     "debing.sun": 166,
     "Mincho Paskalev": 47,
-    "Ozan Tezcan": 105,
     "Sergei Georgiev": 45,
     "Stav-Levi": 24,
-    "Moti Cohen": 109,
     "Marcin Po\u017aniak": 3,
     "kayokoi Zhang": 1,
     "David Dougherty": 3,
-    "yash": 2,
     "Oran Agra": 580,
     "RoyBenMoshe": 5,
     "guybe7": 159,
@@ -64,7 +68,6 @@
     "PavlNekrasov": 2,
     "0z5a": 1,
     "gildaf": 3,
-    "Omer Shadmi": 11,
     "Alon Rolnik": 3,
     "Tom Gabsow": 29,
     "Filipe Oliveira (Redis)": 60,
@@ -158,7 +161,6 @@
     "judeng": 23,
     "Guy Korland": 24,
     "Varun Chawla": 2,
-    "Martin Dimitrov": 5,
     "udi-speedb": 2,
     "Ali-Akber Saifee": 4,
     "TheBitBrine": 1,
@@ -982,14 +984,14 @@
     "2023": 453,
     "2024": 321,
     "2025": 549,
-    "2026": 651
+    "2026": 666
   },
   "ai_assisted": {
-    "commits": 75,
+    "commits": 77,
     "authored": 0,
     "assistants": {
-      "Claude": 66,
-      "GitHub Copilot": 10,
+      "Claude": 67,
+      "GitHub Copilot": 11,
       "Cursor": 1
     },
     "by_month": {
@@ -1016,7 +1018,7 @@
       "2026-09": 5,
       "2026-10": 21,
       "2026-11": 21,
-      "2026-12": 5
+      "2026-12": 7
     },
     "commits_by_month": {
       "2025-01": 34,
@@ -1042,17 +1044,17 @@
       "2026-09": 45,
       "2026-10": 74,
       "2026-11": 89,
-      "2026-12": 25
+      "2026-12": 40
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 13507,
+    "commits": 13522,
     "by_kind": {
-      "organization": 1955,
-      "one_person": 636,
-      "personal": 10331,
-      "hidden": 559,
+      "organization": 1960,
+      "one_person": 637,
+      "personal": 10338,
+      "hidden": 561,
       "unknown": 5,
       "bot": 21
     },
@@ -1061,11 +1063,11 @@
     "top": [
       {
         "organization": "redis.com",
-        "commits": 1393,
-        "commits_last_12mo": 162,
+        "commits": 1398,
+        "commits_last_12mo": 167,
         "addresses": 49,
         "first_commit": "2015-03-31",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-18"
       },
       {
         "organization": "alibaba-inc.com",
@@ -1230,10 +1232,10 @@
         "bot": 1
       },
       "2026-Q4": {
-        "organization": 57,
-        "one_person": 5,
-        "personal": 96,
-        "hidden": 24,
+        "organization": 62,
+        "one_person": 6,
+        "personal": 103,
+        "hidden": 26,
         "unknown": 0,
         "bot": 6
       }
@@ -1242,13 +1244,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 642,
-    "authors": 128,
-    "new_authors": 92,
+    "commits": 657,
+    "authors": 130,
+    "new_authors": 94,
     "half_of_commits": 9
   },
   "humans": {
-    "commits": 13486,
+    "commits": 13501,
     "commits_by_year": {
       "2009": 435,
       "2010": 1057,
@@ -1267,23 +1269,23 @@
       "2023": 450,
       "2024": 319,
       "2025": 549,
-      "2026": 642
+      "2026": 657
     },
-    "active_days": 3876
+    "active_days": 3879
   },
   "timezones": {
     "+0000": 152,
     "+0100": 3795,
-    "+0200": 5091,
-    "+0300": 1167,
+    "+0200": 5094,
+    "+0300": 1170,
     "+0330": 3,
     "+0400": 9,
     "+0430": 1,
     "+0500": 11,
-    "+0530": 79,
+    "+0530": 80,
     "+0600": 1,
     "+0700": 17,
-    "+0800": 1898,
+    "+0800": 1904,
     "+0900": 91,
     "+1000": 6,
     "+1100": 13,
@@ -1292,13 +1294,13 @@
     "-0200": 1,
     "-0300": 42,
     "-0400": 276,
-    "-0500": 313,
+    "-0500": 314,
     "-0600": 15,
-    "-0700": 329,
+    "-0700": 330,
     "-0800": 195
   },
   "source_lines": {
-    "added": 1200796,
-    "current": 688779
+    "added": 1201446,
+    "current": 689350
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:13:08+00:00",
+  "generated_at": "2026-12-21T04:47:24+00:00",
   "name": "PostgreSQL",
   "report_path": "index.html",
   "first_commit": "1996-07-09 06:22:35",
-  "last_commit": "2026-12-14 12:42:35",
-  "age_days": 11116,
-  "active_days": 10304,
-  "total_commits": 66301,
+  "last_commit": "2026-12-21 03:41:59",
+  "age_days": 11122,
+  "active_days": 10311,
+  "total_commits": 66360,
   "total_authors": 58,
   "active_authors_12mo": 30,
-  "commits_last_12mo": 3322,
-  "total_files": 7774,
-  "total_lines": 4276039,
-  "lines_added": 13977922,
-  "lines_removed": 9551580,
+  "commits_last_12mo": 3381,
+  "total_files": 7777,
+  "total_lines": 4280584,
+  "lines_added": 13985682,
+  "lines_removed": 9554796,
   "total_tags": 103,
   "era": "peak",
   "top_authors": [
     {
       "name": "Tom Lane",
-      "commits": 16981
+      "commits": 16983
     },
     {
       "name": "Bruce Momjian",
@@ -29,11 +29,11 @@
     },
     {
       "name": "Peter Eisentraut",
-      "commits": 6645
+      "commits": 6653
     },
     {
       "name": "Michael Paquier",
-      "commits": 2721
+      "commits": 2730
     },
     {
       "name": "Robert Haas",
@@ -41,33 +41,33 @@
     }
   ],
   "author_commits": {
+    "Michael Paquier": 2730,
+    "Fujii Masao": 931,
+    "Peter Eisentraut": 6653,
+    "Tom Lane": 16983,
+    "Daniel Gustafsson": 566,
+    "Peter Geoghegan": 551,
+    "Amit Kapila": 748,
+    "Richard Guo": 193,
+    "Heikki Linnakangas": 2004,
+    "Melanie Plageman": 160,
+    "Nathan Bossart": 539,
+    "Andres Freund": 1580,
+    "Masahiko Sawada": 230,
+    "Dean Rasheed": 188,
+    "Etsuro Fujita": 154,
+    "Noah Misch": 564,
     "\u00c1lvaro Herrera": 2256,
-    "Amit Kapila": 744,
-    "Michael Paquier": 2721,
-    "Peter Geoghegan": 548,
-    "Peter Eisentraut": 6645,
     "Alexander Korotkov": 540,
-    "Melanie Plageman": 159,
-    "Nathan Bossart": 532,
-    "Fujii Masao": 927,
     "John Naylor": 210,
-    "Masahiko Sawada": 227,
-    "Andres Freund": 1579,
-    "Richard Guo": 191,
-    "Heikki Linnakangas": 1995,
     "Tomas Vondra": 384,
-    "Dean Rasheed": 186,
-    "Etsuro Fujita": 153,
-    "Tom Lane": 16981,
     "Bruce Momjian": 14117,
     "Jacob Champion": 77,
-    "Daniel Gustafsson": 564,
     "Amit Langote": 166,
     "David Rowley": 645,
     "Andrew Dunstan": 1017,
     "Jeff Davis": 444,
     "Robert Haas": 2643,
-    "Noah Misch": 563,
     "Tatsuo Ishii": 456,
     "Thomas Munro": 642,
     "Joe Conway": 127,
@@ -131,7 +131,7 @@
     "2023": 2209,
     "2024": 2722,
     "2025": 2816,
-    "2026": 3322
+    "2026": 3381
   },
   "ai_assisted": {
     "commits": 2,
@@ -189,16 +189,16 @@
       "2026-09": 282,
       "2026-10": 294,
       "2026-11": 370,
-      "2026-12": 127
+      "2026-12": 186
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 66301,
+    "commits": 66360,
     "by_kind": {
-      "organization": 10543,
-      "one_person": 48476,
-      "personal": 7282,
+      "organization": 10566,
+      "one_person": 48500,
+      "personal": 7294,
       "hidden": 0,
       "unknown": 0,
       "bot": 0
@@ -208,11 +208,11 @@
     "top": [
       {
         "organization": "postgresql.org",
-        "commits": 10543,
-        "commits_last_12mo": 1471,
+        "commits": 10566,
+        "commits_last_12mo": 1494,
         "addresses": 21,
         "first_commit": "1998-01-15",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-21"
       }
     ],
     "quarters": {
@@ -273,9 +273,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 380,
-        "one_person": 321,
-        "personal": 90,
+        "organization": 403,
+        "one_person": 345,
+        "personal": 102,
         "hidden": 0,
         "unknown": 0,
         "bot": 0
@@ -285,13 +285,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3322,
+    "commits": 3381,
     "authors": 30,
     "new_authors": 0,
     "half_of_commits": 6
   },
   "humans": {
-    "commits": 66301,
+    "commits": 66360,
     "commits_by_year": {
       "1996": 876,
       "1997": 1698,
@@ -323,20 +323,20 @@
       "2023": 2209,
       "2024": 2722,
       "2025": 2816,
-      "2026": 3322
+      "2026": 3381
     },
-    "active_days": 10304
+    "active_days": 10311
   },
   "timezones": {
-    "+0000": 30871,
-    "+0100": 2498,
-    "+0200": 3888,
+    "+0000": 30873,
+    "+0100": 2508,
+    "+0200": 3897,
     "+0300": 1797,
     "+0400": 3,
-    "+0530": 725,
+    "+0530": 729,
     "+0700": 182,
     "+0800": 6,
-    "+0900": 4302,
+    "+0900": 4318,
     "+0930": 2,
     "+1030": 10,
     "+1100": 8,
@@ -345,13 +345,13 @@
     "-0200": 2,
     "-0300": 937,
     "-0400": 10926,
-    "-0500": 5905,
-    "-0600": 175,
+    "-0500": 5912,
+    "-0600": 182,
     "-0700": 1886,
-    "-0800": 894
+    "-0800": 898
   },
   "source_lines": {
-    "added": 13101596,
-    "current": 4276039
+    "added": 13109356,
+    "current": 4280584
   }
 }

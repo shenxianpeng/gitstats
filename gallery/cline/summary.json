@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:01:12+00:00",
+  "generated_at": "2026-12-21T04:35:04+00:00",
   "name": "Cline",
   "report_path": "index.html",
   "first_commit": "2024-07-06 00:51:41",
-  "last_commit": "2026-12-13 10:31:19",
-  "age_days": 891,
-  "active_days": 773,
-  "total_commits": 7811,
+  "last_commit": "2026-12-16 19:26:01",
+  "age_days": 894,
+  "active_days": 774,
+  "total_commits": 7819,
   "total_authors": 354,
   "active_authors_12mo": 131,
-  "commits_last_12mo": 3408,
-  "total_files": 4560,
-  "total_lines": 1262095,
-  "lines_added": 2958494,
-  "lines_removed": 1654784,
-  "total_tags": 795,
+  "commits_last_12mo": 3416,
+  "total_files": 4585,
+  "total_lines": 1282411,
+  "lines_added": 3027340,
+  "lines_removed": 1703313,
+  "total_tags": 805,
   "era": "peak",
   "top_authors": [
     {
       "name": "Saoud Rizwan",
-      "commits": 3653
+      "commits": 3660
     },
     {
       "name": "celestial-vault",
@@ -41,7 +41,8 @@
     }
   ],
   "author_commits": {
-    "Saoud Rizwan": 3653,
+    "Saoud Rizwan": 3660,
+    "Max": 107,
     "John Simone": 8,
     "mk": 1,
     "James Arlen": 7,
@@ -55,7 +56,6 @@
     "Nagizaaz Shaik": 1,
     "Aditya Batra": 1,
     "zhengqiuyang": 1,
-    "Max": 106,
     "Etisha Garg": 6,
     "coby-mckinney": 1,
     "Hugo": 1,
@@ -399,13 +399,13 @@
   "commits_by_year": {
     "2024": 1067,
     "2025": 3336,
-    "2026": 3408
+    "2026": 3416
   },
   "ai_assisted": {
-    "commits": 170,
+    "commits": 172,
     "authored": 0,
     "assistants": {
-      "Claude": 74,
+      "Claude": 76,
       "Cursor": 50,
       "GitHub Copilot": 47
     },
@@ -433,7 +433,7 @@
       "2026-09": 26,
       "2026-10": 9,
       "2026-11": 1,
-      "2026-12": 1
+      "2026-12": 3
     },
     "commits_by_month": {
       "2025-01": 288,
@@ -459,17 +459,17 @@
       "2026-09": 323,
       "2026-10": 227,
       "2026-11": 70,
-      "2026-12": 14
+      "2026-12": 22
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 7811,
+    "commits": 7819,
     "by_kind": {
       "organization": 922,
       "one_person": 257,
-      "personal": 1230,
-      "hidden": 5214,
+      "personal": 1231,
+      "hidden": 5221,
       "unknown": 0,
       "bot": 188
     },
@@ -585,8 +585,8 @@
       "2026-Q4": {
         "organization": 24,
         "one_person": 4,
-        "personal": 29,
-        "hidden": 253,
+        "personal": 30,
+        "hidden": 260,
         "unknown": 0,
         "bot": 1
       }
@@ -595,19 +595,19 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3368,
+    "commits": 3376,
     "authors": 128,
     "new_authors": 101,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 7623,
+    "commits": 7631,
     "commits_by_year": {
       "2024": 1067,
       "2025": 3188,
-      "2026": 3368
+      "2026": 3376
     },
-    "active_days": 772
+    "active_days": 773
   },
   "timezones": {
     "+0000": 81,
@@ -628,11 +628,11 @@
     "-0500": 115,
     "-0600": 66,
     "-0700": 3840,
-    "-0800": 1541,
+    "-0800": 1549,
     "-1000": 60
   },
   "source_lines": {
-    "added": 2844211,
-    "current": 1262095
+    "added": 2913047,
+    "current": 1282411
   }
 }

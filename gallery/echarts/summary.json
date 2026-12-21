@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-14T13:08:24+00:00",
+  "generated_at": "2026-12-21T04:42:23+00:00",
   "name": "Apache ECharts",
   "report_path": "index.html",
   "first_commit": "2013-05-31 09:45:54",
-  "last_commit": "2026-12-10 10:52:54",
-  "age_days": 4942,
-  "active_days": 2708,
-  "total_commits": 10469,
-  "total_authors": 348,
-  "active_authors_12mo": 37,
-  "commits_last_12mo": 244,
-  "total_files": 2197,
-  "total_lines": 865704,
-  "lines_added": 4243490,
-  "lines_removed": 3328265,
+  "last_commit": "2026-12-15 19:12:25",
+  "age_days": 4947,
+  "active_days": 2711,
+  "total_commits": 10477,
+  "total_authors": 352,
+  "active_authors_12mo": 38,
+  "commits_last_12mo": 252,
+  "total_files": 2199,
+  "total_lines": 865926,
+  "lines_added": 4243723,
+  "lines_removed": 3328276,
   "total_tags": 156,
   "era": "steady",
   "top_authors": [
@@ -37,11 +37,15 @@
     },
     {
       "name": "Zhongxiang Wang",
-      "commits": 696
+      "commits": 700
     }
   ],
   "author_commits": {
-    "Zhongxiang Wang": 696,
+    "Zhongxiang Wang": 700,
+    "notwonjang": 1,
+    "Rageni Jeevan Abhi": 1,
+    "BRRK-1312": 1,
+    "karn-cyber": 1,
     "sushuang": 2600,
     "Santhosh-x23": 1,
     "anlonely": 1,
@@ -404,13 +408,13 @@
     "2023": 232,
     "2024": 384,
     "2025": 541,
-    "2026": 244
+    "2026": 252
   },
   "ai_assisted": {
-    "commits": 3,
+    "commits": 5,
     "authored": 0,
     "assistants": {
-      "Claude": 2,
+      "Claude": 4,
       "ChatGPT": 1,
       "Codex": 1
     },
@@ -438,7 +442,7 @@
       "2026-09": 0,
       "2026-10": 0,
       "2026-11": 1,
-      "2026-12": 1
+      "2026-12": 3
     },
     "commits_by_month": {
       "2025-01": 28,
@@ -464,17 +468,17 @@
       "2026-09": 21,
       "2026-10": 6,
       "2026-11": 10,
-      "2026-12": 28
+      "2026-12": 36
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 10469,
+    "commits": 10477,
     "by_kind": {
       "organization": 112,
-      "one_person": 846,
-      "personal": 9355,
-      "hidden": 93,
+      "one_person": 850,
+      "personal": 9357,
+      "hidden": 95,
       "unknown": 16,
       "bot": 47
     },
@@ -581,9 +585,9 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 15,
-        "personal": 20,
-        "hidden": 6,
+        "one_person": 19,
+        "personal": 22,
+        "hidden": 8,
         "unknown": 0,
         "bot": 3
       }
@@ -592,13 +596,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 225,
-    "authors": 34,
-    "new_authors": 29,
-    "half_of_commits": 1
+    "commits": 233,
+    "authors": 38,
+    "new_authors": 33,
+    "half_of_commits": 2
   },
   "humans": {
-    "commits": 10422,
+    "commits": 10430,
     "commits_by_year": {
       "2013": 308,
       "2014": 979,
@@ -613,21 +617,21 @@
       "2023": 227,
       "2024": 381,
       "2025": 530,
-      "2026": 225
+      "2026": 233
     },
-    "active_days": 2690
+    "active_days": 2693
   },
   "timezones": {
-    "+0000": 73,
-    "+0100": 51,
+    "+0000": 74,
+    "+0100": 52,
     "+0200": 76,
     "+0300": 44,
     "+0500": 3,
-    "+0530": 42,
+    "+0530": 43,
     "+0600": 2,
     "+0700": 10,
-    "+0800": 10087,
-    "+0900": 15,
+    "+0800": 10091,
+    "+0900": 16,
     "+1000": 2,
     "+1300": 1,
     "-0300": 8,
@@ -638,7 +642,7 @@
     "-0800": 8
   },
   "source_lines": {
-    "added": 4835333,
-    "current": 865704
+    "added": 4835566,
+    "current": 865926
   }
 }
