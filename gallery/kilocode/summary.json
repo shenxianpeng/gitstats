@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:35:47+00:00",
+  "generated_at": "2026-12-28T05:17:11+00:00",
   "name": "Kilo Code",
   "report_path": "index.html",
   "first_commit": "2025-03-21 17:20:28",
-  "last_commit": "2026-12-20 22:08:32",
-  "age_days": 640,
-  "active_days": 621,
-  "total_commits": 35151,
+  "last_commit": "2026-12-27 23:12:36",
+  "age_days": 647,
+  "active_days": 627,
+  "total_commits": 35343,
   "total_authors": 1210,
-  "active_authors_12mo": 844,
-  "commits_last_12mo": 28232,
-  "total_files": 11316,
-  "total_lines": 1822613,
-  "lines_added": 4526574,
-  "lines_removed": 2458115,
-  "total_tags": 284,
+  "active_authors_12mo": 812,
+  "commits_last_12mo": 28424,
+  "total_files": 11431,
+  "total_lines": 1860230,
+  "lines_added": 4573458,
+  "lines_removed": 2467000,
+  "total_tags": 295,
   "era": "steady",
   "top_authors": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "Kirill Kalishev",
-      "commits": 3205
+      "commits": 3258
     },
     {
       "name": "Adam",
@@ -41,14 +41,14 @@
     }
   ],
   "author_commits": {
-    "Kirill Kalishev": 3205,
+    "Kirill Kalishev": 3258,
+    "Igor \u0160\u0107eki\u0107": 898,
+    "Andrea Giammarchi": 300,
     "Christiaan Arnoldus": 487,
     "Mihaela Stoica": 18,
     "Fabio Pliger": 1,
-    "Igor \u0160\u0107eki\u0107": 885,
     "Evgeny Shurakov": 102,
     "Kyle Kelley": 6,
-    "Andrea Giammarchi": 290,
     "Marius": 4412,
     "Alex Gold": 171,
     "Joshua Lambert": 308,
@@ -1254,7 +1254,7 @@
   },
   "commits_by_year": {
     "2025": 6919,
-    "2026": 28232
+    "2026": 28424
   },
   "ai_assisted": {
     "commits": 176,
@@ -1318,30 +1318,30 @@
       "2026-09": 2287,
       "2026-10": 1141,
       "2026-11": 616,
-      "2026-12": 511
+      "2026-12": 703
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 35151,
+    "commits": 35343,
     "by_kind": {
-      "organization": 12321,
+      "organization": 12374,
       "one_person": 3082,
-      "personal": 9495,
+      "personal": 9518,
       "hidden": 5561,
       "unknown": 56,
-      "bot": 4636
+      "bot": 4752
     },
     "organization_count": 11,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "kilocode.ai",
-        "commits": 9798,
-        "commits_last_12mo": 9719,
+        "commits": 9819,
+        "commits_last_12mo": 9740,
         "addresses": 15,
         "first_commit": "2025-08-27",
-        "last_commit": "2026-12-20"
+        "last_commit": "2026-12-22"
       },
       {
         "organization": "sst.dev",
@@ -1353,11 +1353,11 @@
       },
       {
         "organization": "anaconda.com",
-        "commits": 790,
-        "commits_last_12mo": 790,
+        "commits": 822,
+        "commits_last_12mo": 822,
         "addresses": 11,
         "first_commit": "2026-07-21",
-        "last_commit": "2026-12-20"
+        "last_commit": "2026-12-27"
       },
       {
         "organization": "anoma.ly",
@@ -1482,34 +1482,34 @@
         "bot": 763
       },
       "2026-Q4": {
-        "organization": 927,
+        "organization": 980,
         "one_person": 18,
-        "personal": 752,
+        "personal": 775,
         "hidden": 220,
         "unknown": 18,
-        "bot": 333
+        "bot": 449
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 24633,
+    "commits": 24709,
     "authors": 787,
     "new_authors": 689,
     "half_of_commits": 6
   },
   "humans": {
-    "commits": 30515,
+    "commits": 30591,
     "commits_by_year": {
       "2025": 6174,
-      "2026": 24341
+      "2026": 24417
     },
-    "active_days": 620
+    "active_days": 626
   },
   "timezones": {
-    "+0000": 6032,
-    "+0100": 3774,
+    "+0000": 6146,
+    "+0100": 3797,
     "+0200": 7572,
     "+0300": 669,
     "+0330": 26,
@@ -1527,14 +1527,14 @@
     "+1300": 2,
     "-0300": 1066,
     "-0400": 7413,
-    "-0500": 3785,
+    "-0500": 3840,
     "-0600": 2289,
     "-0700": 426,
     "-0800": 167,
     "-1000": 4
   },
   "source_lines": {
-    "added": 6878728,
-    "current": 1822613
+    "added": 6925758,
+    "current": 1860230
   }
 }

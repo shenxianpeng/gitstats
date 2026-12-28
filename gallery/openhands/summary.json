@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:35:11+00:00",
+  "generated_at": "2026-12-28T05:15:49+00:00",
   "name": "OpenHands",
   "report_path": "index.html",
   "first_commit": "2024-03-13 03:36:30",
-  "last_commit": "2026-12-21 00:00:28",
-  "age_days": 1013,
-  "active_days": 964,
-  "total_commits": 9593,
-  "total_authors": 606,
+  "last_commit": "2026-12-27 12:01:36",
+  "age_days": 1020,
+  "active_days": 970,
+  "total_commits": 9651,
+  "total_authors": 609,
   "active_authors_12mo": 218,
-  "commits_last_12mo": 3808,
-  "total_files": 3188,
-  "total_lines": 691681,
-  "lines_added": 2446614,
-  "lines_removed": 1731408,
-  "total_tags": 129,
+  "commits_last_12mo": 3866,
+  "total_files": 3201,
+  "total_lines": 703007,
+  "lines_added": 2460696,
+  "lines_removed": 1734161,
+  "total_tags": 132,
   "era": "peak",
   "top_authors": [
     {
       "name": "Engel Nyst",
-      "commits": 773
+      "commits": 782
     },
     {
       "name": "Hiep",
@@ -41,15 +41,19 @@
     }
   ],
   "author_commits": {
+    "Engel Nyst": 782,
+    "Arindham Srinivasan": 1,
+    "Sandiyo Christan": 1,
+    "John-Mason P. Shackelford": 51,
+    "Yaze Li": 6,
+    "reedhopkins-openhands": 1,
+    "Vasco Schiavo": 146,
+    "Rohit Malhotra": 548,
     "Hiep": 746,
-    "Engel Nyst": 773,
-    "Vasco Schiavo": 145,
-    "Rohit Malhotra": 547,
     "Rajiv Shah": 5,
     "Graham Neubig": 521,
     "\ud83d\udc3e smolpaws": 42,
     "Devin": 25,
-    "John-Mason P. Shackelford": 37,
     "liamcuster": 2,
     "Cocoyu": 1,
     "AbhisekOmkar": 3,
@@ -73,7 +77,6 @@
     "Berat \u00d6lmez": 1,
     "Fahim": 1,
     "Liang Xu": 10,
-    "SaltGardenia": 4,
     "Irhas Abdul Rosyid": 3,
     "Kailasnath T": 1,
     "dylan": 3,
@@ -651,14 +654,14 @@
   "commits_by_year": {
     "2024": 2995,
     "2025": 2790,
-    "2026": 3808
+    "2026": 3866
   },
   "ai_assisted": {
-    "commits": 2797,
+    "commits": 2823,
     "authored": 17,
     "assistants": {
-      "OpenHands": 2497,
-      "Claude": 294,
+      "OpenHands": 2512,
+      "Claude": 309,
       "Cursor": 38,
       "Codex": 7,
       "GitHub Copilot": 5,
@@ -690,7 +693,7 @@
       "2026-09": 161,
       "2026-10": 161,
       "2026-11": 147,
-      "2026-12": 86
+      "2026-12": 112
     },
     "commits_by_month": {
       "2025-01": 298,
@@ -716,30 +719,30 @@
       "2026-09": 250,
       "2026-10": 454,
       "2026-11": 469,
-      "2026-12": 297
+      "2026-12": 355
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9593,
+    "commits": 9651,
     "by_kind": {
-      "organization": 1044,
+      "organization": 1045,
       "one_person": 1188,
-      "personal": 3601,
-      "hidden": 2346,
+      "personal": 3628,
+      "hidden": 2348,
       "unknown": 0,
-      "bot": 1414
+      "bot": 1442
     },
     "organization_count": 1,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "openhands.dev",
-        "commits": 1044,
-        "commits_last_12mo": 517,
-        "addresses": 11,
+        "commits": 1045,
+        "commits_last_12mo": 518,
+        "addresses": 12,
         "first_commit": "2024-08-28",
-        "last_commit": "2026-12-03"
+        "last_commit": "2026-12-21"
       }
     ],
     "quarters": {
@@ -800,58 +803,58 @@
         "bot": 88
       },
       "2026-Q4": {
-        "organization": 112,
+        "organization": 113,
         "one_person": 46,
-        "personal": 585,
-        "hidden": 173,
+        "personal": 612,
+        "hidden": 175,
         "unknown": 0,
-        "bot": 304
+        "bot": 332
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 3318,
-    "authors": 208,
-    "new_authors": 181,
+    "commits": 3348,
+    "authors": 211,
+    "new_authors": 184,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 8179,
+    "commits": 8209,
     "commits_by_year": {
       "2024": 2270,
       "2025": 2591,
-      "2026": 3318
+      "2026": 3348
     },
-    "active_days": 963
+    "active_days": 968
   },
   "timezones": {
-    "+0000": 465,
-    "+0100": 589,
+    "+0000": 467,
+    "+0100": 599,
     "+0200": 1100,
     "+0300": 107,
     "+0330": 5,
     "+0400": 388,
     "+0500": 3,
-    "+0530": 258,
+    "+0530": 260,
     "+0545": 5,
     "+0600": 1,
     "+0700": 833,
-    "+0800": 784,
+    "+0800": 786,
     "+0900": 54,
     "+1000": 2,
     "+1100": 2,
     "+1300": 1,
     "-0300": 101,
     "-0400": 2094,
-    "-0500": 1328,
-    "-0600": 597,
+    "-0500": 1344,
+    "-0600": 622,
     "-0700": 781,
-    "-0800": 95
+    "-0800": 96
   },
   "source_lines": {
-    "added": 2023274,
-    "current": 691681
+    "added": 2036986,
+    "current": 703007
   }
 }

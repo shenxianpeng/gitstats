@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:38:59+00:00",
+  "generated_at": "2026-12-28T05:19:17+00:00",
   "name": "TiKV",
   "report_path": "index.html",
   "first_commit": "2016-01-07 05:02:04",
-  "last_commit": "2026-12-18 02:58:16",
-  "age_days": 3998,
-  "active_days": 2623,
-  "total_commits": 8571,
+  "last_commit": "2026-12-28 04:41:55",
+  "age_days": 4008,
+  "active_days": 2628,
+  "total_commits": 8578,
   "total_authors": 479,
   "active_authors_12mo": 69,
-  "commits_last_12mo": 220,
-  "total_files": 1557,
-  "total_lines": 852200,
-  "lines_added": 1616786,
-  "lines_removed": 754323,
+  "commits_last_12mo": 227,
+  "total_files": 1558,
+  "total_lines": 858534,
+  "lines_added": 1625084,
+  "lines_removed": 756286,
   "total_tags": 47,
   "era": "quiet",
   "top_authors": [
@@ -41,11 +41,14 @@
     }
   ],
   "author_commits": {
-    "Juncen Yu": 6,
+    "lance6716": 9,
+    "Ziqian Qin": 51,
+    "Jinpeng Zhang": 8,
+    "Juncen Yu": 7,
+    "Debin": 5,
     "Neil Shen": 505,
     "Sanket Patel": 1,
     "Sanket Kedia": 3,
-    "Ziqian Qin": 49,
     "Jiong": 2,
     "NewbieOrange": 1,
     "lucasliang": 127,
@@ -84,11 +87,9 @@
     "Ling Jin": 15,
     "jebter": 3,
     "Nick Lopez": 1,
-    "lance6716": 8,
     "xufei": 3,
     "JmPotato": 57,
     "Yishuai Li": 1,
-    "Debin": 4,
     "Zier": 1,
     "Songqing Zhang": 3,
     "wuhuizuo": 8,
@@ -96,7 +97,6 @@
     "Chengjie Jin": 1,
     "xzhangxian1008": 3,
     "JoyC-dev": 2,
-    "Jinpeng Zhang": 7,
     "healthwaite": 1,
     "zyguan": 9,
     "takaidohigasi": 1,
@@ -532,7 +532,7 @@
     "2023": 642,
     "2024": 509,
     "2025": 253,
-    "2026": 220
+    "2026": 227
   },
   "ai_assisted": {
     "commits": 4,
@@ -591,30 +591,30 @@
       "2026-09": 12,
       "2026-10": 19,
       "2026-11": 15,
-      "2026-12": 11
+      "2026-12": 18
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 8571,
+    "commits": 8578,
     "by_kind": {
-      "organization": 1005,
-      "one_person": 744,
-      "personal": 5358,
+      "organization": 1008,
+      "one_person": 743,
+      "personal": 5362,
       "hidden": 1411,
       "unknown": 4,
-      "bot": 49
+      "bot": 50
     },
-    "organization_count": 4,
+    "organization_count": 5,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "pingcap.com",
-        "commits": 946,
-        "commits_last_12mo": 15,
+        "commits": 947,
+        "commits_last_12mo": 16,
         "addresses": 38,
         "first_commit": "2016-05-24",
-        "last_commit": "2026-12-18"
+        "last_commit": "2026-12-22"
       },
       {
         "organization": "hoverbear.org",
@@ -631,6 +631,14 @@
         "addresses": 2,
         "first_commit": "2019-08-14",
         "last_commit": "2026-06-25"
+      },
+      {
+        "organization": "pingcap.cn",
+        "commits": 2,
+        "commits_last_12mo": 1,
+        "addresses": 2,
+        "first_commit": "2024-08-27",
+        "last_commit": "2026-12-24"
       },
       {
         "organization": "pku.edu.cn",
@@ -699,25 +707,25 @@
         "bot": 2
       },
       "2026-Q4": {
-        "organization": 2,
+        "organization": 4,
         "one_person": 2,
-        "personal": 36,
+        "personal": 40,
         "hidden": 4,
         "unknown": 0,
-        "bot": 1
+        "bot": 2
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 220,
+    "commits": 226,
     "authors": 69,
     "new_authors": 31,
     "half_of_commits": 11
   },
   "humans": {
-    "commits": 8522,
+    "commits": 8528,
     "commits_by_year": {
       "2016": 1887,
       "2017": 703,
@@ -729,18 +737,18 @@
       "2023": 642,
       "2024": 501,
       "2025": 247,
-      "2026": 212
+      "2026": 218
     },
-    "active_days": 2614
+    "active_days": 2619
   },
   "timezones": {
-    "+0000": 9,
+    "+0000": 10,
     "+0100": 32,
     "+0200": 39,
     "+0300": 5,
     "+0530": 28,
     "+0700": 4,
-    "+0800": 7701,
+    "+0800": 7706,
     "+0900": 26,
     "+1000": 1,
     "+1200": 27,
@@ -750,10 +758,10 @@
     "-0500": 173,
     "-0600": 58,
     "-0700": 295,
-    "-0800": 107
+    "-0800": 108
   },
   "source_lines": {
-    "added": 1600228,
-    "current": 852200
+    "added": 1608521,
+    "current": 858534
   }
 }

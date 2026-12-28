@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:33:28+00:00",
+  "generated_at": "2026-12-28T05:14:34+00:00",
   "name": "Matplotlib",
   "report_path": "index.html",
   "first_commit": "2003-05-12 15:20:38",
-  "last_commit": "2026-12-19 11:19:54",
-  "age_days": 8622,
-  "active_days": 7073,
-  "total_commits": 55826,
-  "total_authors": 1859,
-  "active_authors_12mo": 170,
-  "commits_last_12mo": 2127,
-  "total_files": 4607,
-  "total_lines": 533263,
-  "lines_added": 1909267,
-  "lines_removed": 1335948,
+  "last_commit": "2026-12-25 15:55:55",
+  "age_days": 8629,
+  "active_days": 7078,
+  "total_commits": 55847,
+  "total_authors": 1861,
+  "active_authors_12mo": 169,
+  "commits_last_12mo": 2148,
+  "total_files": 4611,
+  "total_lines": 533677,
+  "lines_added": 1943473,
+  "lines_removed": 1335980,
   "total_tags": 142,
   "era": "steady",
   "top_authors": [
     {
       "name": "Thomas A Caswell",
-      "commits": 6991
+      "commits": 6994
     },
     {
       "name": "Elliott Sales de Andrade",
-      "commits": 6050
+      "commits": 6055
     },
     {
       "name": "Tim Hoffmann",
-      "commits": 4761
+      "commits": 4766
     },
     {
       "name": "Antony Lee",
@@ -41,12 +41,16 @@
     }
   ],
   "author_commits": {
-    "Tim Hoffmann": 4761,
+    "Ricci Adams": 122,
+    "Elliott Sales de Andrade": 6055,
+    "Tim Hoffmann": 4766,
+    "Daniel Liu": 4,
+    "Ajay Chakravarthi": 1,
+    "Andreas Deininger": 4,
+    "Paula Krasikov": 1,
     "Himanchal Kaushale": 4,
-    "Ricci Adams": 120,
-    "Thomas A Caswell": 6991,
+    "Thomas A Caswell": 6994,
     "jorenham": 4,
-    "Elliott Sales de Andrade": 6050,
     "Gabriel Luca": 13,
     "hannah": 667,
     "c-fido": 1,
@@ -55,9 +59,9 @@
     "Axel Larsson": 1,
     "fredrik-1": 24,
     "Vinayak": 1,
+    "Jody Klymak": 2607,
     "Kyle Sunden": 1088,
     "Brandon Jablasone": 1,
-    "Andreas Deininger": 3,
     "ISHAN RAJ SINGH": 1,
     "Ruth Comer": 625,
     "yuzie007": 5,
@@ -66,7 +70,6 @@
     "Yongqiang Tian": 3,
     "Eunsu Ok": 3,
     "Abdul Rafey": 1,
-    "Jody Klymak": 2605,
     "Matthew Feickert": 41,
     "Pieter Eendebak": 15,
     "Gautam Chopra": 11,
@@ -78,7 +81,6 @@
     "maaz7409": 21,
     "Monika Dvorackova": 1,
     "Sahil Mathur": 8,
-    "Daniel Liu": 3,
     "Nillohit Roy": 8,
     "Anu jangir": 2,
     "msaimanish": 2,
@@ -1925,16 +1927,16 @@
     "2023": 3663,
     "2024": 2334,
     "2025": 1843,
-    "2026": 2127
+    "2026": 2148
   },
   "ai_assisted": {
-    "commits": 11,
+    "commits": 13,
     "authored": 0,
     "assistants": {
-      "Claude": 6,
+      "Claude": 7,
       "Cursor": 2,
       "GitHub Copilot": 2,
-      "OpenCode": 1
+      "OpenCode": 2
     },
     "by_month": {
       "2025-01": 0,
@@ -1953,14 +1955,14 @@
       "2026-02": 0,
       "2026-03": 1,
       "2026-04": 0,
-      "2026-05": 2,
+      "2026-05": 3,
       "2026-06": 0,
       "2026-07": 1,
       "2026-08": 0,
       "2026-09": 2,
       "2026-10": 1,
       "2026-11": 2,
-      "2026-12": 0
+      "2026-12": 1
     },
     "commits_by_month": {
       "2025-01": 218,
@@ -1977,26 +1979,26 @@
       "2025-12": 100,
       "2026-01": 175,
       "2026-02": 153,
-      "2026-03": 198,
+      "2026-03": 200,
       "2026-04": 192,
-      "2026-05": 273,
+      "2026-05": 274,
       "2026-06": 248,
       "2026-07": 204,
       "2026-08": 148,
       "2026-09": 183,
       "2026-10": 179,
       "2026-11": 115,
-      "2026-12": 59
+      "2026-12": 77
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 55826,
+    "commits": 55847,
     "by_kind": {
       "organization": 3519,
-      "one_person": 3262,
-      "personal": 42736,
-      "hidden": 6082,
+      "one_person": 3263,
+      "personal": 42748,
+      "hidden": 6090,
       "unknown": 78,
       "bot": 149
     },
@@ -2528,7 +2530,7 @@
       "2026-Q1": {
         "organization": 42,
         "one_person": 21,
-        "personal": 282,
+        "personal": 284,
         "hidden": 171,
         "unknown": 0,
         "bot": 10
@@ -2536,7 +2538,7 @@
       "2026-Q2": {
         "organization": 88,
         "one_person": 67,
-        "personal": 348,
+        "personal": 349,
         "hidden": 196,
         "unknown": 0,
         "bot": 14
@@ -2551,9 +2553,9 @@
       },
       "2026-Q4": {
         "organization": 12,
-        "one_person": 40,
-        "personal": 150,
-        "hidden": 138,
+        "one_person": 41,
+        "personal": 159,
+        "hidden": 146,
         "unknown": 0,
         "bot": 13
       }
@@ -2562,13 +2564,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2077,
-    "authors": 167,
-    "new_authors": 129,
+    "commits": 2098,
+    "authors": 169,
+    "new_authors": 131,
     "half_of_commits": 4
   },
   "humans": {
-    "commits": 55677,
+    "commits": 55698,
     "commits_by_year": {
       "2003": 88,
       "2004": 673,
@@ -2593,20 +2595,20 @@
       "2023": 3641,
       "2024": 2303,
       "2025": 1818,
-      "2026": 2077
+      "2026": 2098
     },
-    "active_days": 7067
+    "active_days": 7073
   },
   "timezones": {
     "+0000": 8750,
-    "+0100": 7870,
-    "+0200": 7431,
+    "+0100": 7876,
+    "+0200": 7432,
     "+0300": 561,
     "+0330": 3,
     "+0400": 13,
     "+0430": 4,
     "+0500": 15,
-    "+0530": 708,
+    "+0530": 709,
     "+0545": 7,
     "+0600": 9,
     "+0700": 5,
@@ -2620,17 +2622,17 @@
     "+1300": 5,
     "-0200": 1,
     "-0300": 112,
-    "-0400": 12188,
-    "-0500": 7347,
+    "-0400": 12189,
+    "-0500": 7355,
     "-0600": 1540,
-    "-0700": 5008,
-    "-0800": 2530,
+    "-0700": 5010,
+    "-0800": 2532,
     "-0900": 1,
     "-1000": 954,
     "-1100": 2
   },
   "source_lines": {
-    "added": 2060113,
-    "current": 533263
+    "added": 2060733,
+    "current": 533677
   }
 }

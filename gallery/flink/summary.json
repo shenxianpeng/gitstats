@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:39:52+00:00",
+  "generated_at": "2026-12-28T05:21:07+00:00",
   "name": "Apache Flink",
   "report_path": "index.html",
   "first_commit": "2010-12-15 16:02:01",
-  "last_commit": "2026-12-21 03:59:57",
-  "age_days": 5850,
-  "active_days": 4938,
-  "total_commits": 39130,
-  "total_authors": 1760,
-  "active_authors_12mo": 182,
-  "commits_last_12mo": 1742,
-  "total_files": 27977,
-  "total_lines": 4103963,
-  "lines_added": 10822089,
-  "lines_removed": 6673365,
+  "last_commit": "2026-12-24 23:31:23",
+  "age_days": 5854,
+  "active_days": 4941,
+  "total_commits": 39143,
+  "total_authors": 1762,
+  "active_authors_12mo": 184,
+  "commits_last_12mo": 1755,
+  "total_files": 27982,
+  "total_lines": 4106165,
+  "lines_added": 10824506,
+  "lines_removed": 6673580,
   "total_tags": 2,
   "era": "steady",
   "top_authors": [
@@ -41,16 +41,21 @@
     }
   ],
   "author_commits": {
+    "Keith Lee": 3,
+    "Arvind Kandpal": 5,
+    "Sergey Nuyanzin": 714,
+    "Rion Williams": 14,
+    "dingguotao": 2,
+    "Martijn Visser": 330,
+    "Moritz Manner": 17,
+    "Aaron He": 1,
     "Yuepeng Pan": 183,
-    "Sergey Nuyanzin": 711,
     "Yiyu Tian": 3,
     "laughingman7743": 2,
-    "Martijn Visser": 327,
     "Dominik D\u0119bowczyk": 2,
     "YueZhang": 6,
     "Arvid Heise": 379,
     "Au-Miner": 8,
-    "Rion Williams": 13,
     "Diljeet(DJ) Singh": 3,
     "Aleksandr Savonin": 23,
     "Gabor Somogyi": 109,
@@ -78,7 +83,6 @@
     "Weiqing Yang": 21,
     "Hanyu Zheng": 18,
     "Timo Walther": 1032,
-    "Moritz Manner": 16,
     "Shekhar Rajak": 7,
     "Bonnie Varghese": 59,
     "Shawn": 2,
@@ -100,7 +104,6 @@
     "Utkarsh Vashishtha": 2,
     "Garvit Sharma": 1,
     "Yahya Kisana": 2,
-    "Arvind Kandpal": 4,
     "Joao Boto": 11,
     "Rakesh Kumar": 1,
     "Robin Varghese": 1,
@@ -170,7 +173,6 @@
     "Matthias Pohl": 438,
     "Kaivalya Apte": 1,
     "Gyula Komlossi": 1,
-    "Keith Lee": 2,
     "Stepan Stepanishchev": 7,
     "yuchengxin": 8,
     "Yiming Jin": 1,
@@ -1819,16 +1821,16 @@
     "2023": 2085,
     "2024": 1658,
     "2025": 1064,
-    "2026": 1742
+    "2026": 1755
   },
   "ai_assisted": {
-    "commits": 396,
+    "commits": 405,
     "authored": 0,
     "assistants": {
-      "Claude": 370,
+      "Claude": 378,
       "ChatGPT": 24,
       "Codex": 21,
-      "GitHub Copilot": 3,
+      "GitHub Copilot": 4,
       "Cursor": 2,
       "Gemini": 2,
       "Grok": 1
@@ -1853,11 +1855,11 @@
       "2026-05": 4,
       "2026-06": 27,
       "2026-07": 51,
-      "2026-08": 16,
-      "2026-09": 48,
+      "2026-08": 17,
+      "2026-09": 50,
       "2026-10": 75,
-      "2026-11": 112,
-      "2026-12": 53
+      "2026-11": 113,
+      "2026-12": 58
     },
     "commits_by_month": {
       "2025-01": 201,
@@ -1879,21 +1881,21 @@
       "2026-05": 125,
       "2026-06": 142,
       "2026-07": 205,
-      "2026-08": 122,
-      "2026-09": 163,
+      "2026-08": 123,
+      "2026-09": 165,
       "2026-10": 197,
-      "2026-11": 231,
-      "2026-12": 111
+      "2026-11": 232,
+      "2026-12": 120
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 39130,
+    "commits": 39143,
     "by_kind": {
-      "organization": 20875,
-      "one_person": 1257,
-      "personal": 15653,
-      "hidden": 1216,
+      "organization": 20876,
+      "one_person": 1258,
+      "personal": 15661,
+      "hidden": 1219,
       "unknown": 113,
       "bot": 16
     },
@@ -1950,11 +1952,11 @@
       },
       {
         "organization": "confluent.io",
-        "commits": 550,
-        "commits_last_12mo": 269,
+        "commits": 551,
+        "commits_last_12mo": 270,
         "addresses": 33,
         "first_commit": "2023-01-11",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-24"
       },
       {
         "organization": "aiven.io",
@@ -2490,14 +2492,14 @@
         "organization": 126,
         "one_person": 9,
         "personal": 271,
-        "hidden": 82,
+        "hidden": 85,
         "unknown": 0,
         "bot": 2
       },
       "2026-Q4": {
-        "organization": 132,
-        "one_person": 18,
-        "personal": 263,
+        "organization": 133,
+        "one_person": 19,
+        "personal": 271,
         "hidden": 125,
         "unknown": 0,
         "bot": 1
@@ -2507,13 +2509,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1739,
-    "authors": 181,
-    "new_authors": 105,
+    "commits": 1752,
+    "authors": 183,
+    "new_authors": 107,
     "half_of_commits": 7
   },
   "humans": {
-    "commits": 39114,
+    "commits": 39127,
     "commits_by_year": {
       "2010": 37,
       "2011": 1880,
@@ -2531,22 +2533,22 @@
       "2023": 2080,
       "2024": 1658,
       "2025": 1064,
-      "2026": 1739
+      "2026": 1752
     },
-    "active_days": 4937
+    "active_days": 4940
   },
   "timezones": {
-    "+0000": 319,
-    "+0100": 10461,
-    "+0200": 13550,
+    "+0000": 320,
+    "+0100": 10465,
+    "+0200": 13553,
     "+0300": 210,
     "+0400": 28,
     "+0430": 1,
-    "+0530": 275,
+    "+0530": 276,
     "+0545": 1,
     "+0600": 1,
     "+0700": 31,
-    "+0800": 12103,
+    "+0800": 12105,
     "+0900": 99,
     "+1000": 3,
     "+1100": 2,
@@ -2556,13 +2558,13 @@
     "-0300": 3,
     "-0400": 334,
     "-0500": 309,
-    "-0600": 144,
+    "-0600": 145,
     "-0700": 841,
-    "-0800": 410,
+    "-0800": 411,
     "-1000": 1
   },
   "source_lines": {
-    "added": 11475198,
-    "current": 4103963
+    "added": 11477615,
+    "current": 4106165
   }
 }

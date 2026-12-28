@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:34:54+00:00",
+  "generated_at": "2026-12-28T05:15:38+00:00",
   "name": "Crush",
   "report_path": "index.html",
   "first_commit": "2025-03-21 17:20:28",
-  "last_commit": "2026-12-19 14:52:33",
-  "age_days": 638,
-  "active_days": 559,
-  "total_commits": 5187,
-  "total_authors": 186,
-  "active_authors_12mo": 115,
-  "commits_last_12mo": 2893,
-  "total_files": 2024,
-  "total_lines": 330387,
-  "lines_added": 1812835,
-  "lines_removed": 1475671,
-  "total_tags": 218,
+  "last_commit": "2026-12-28 02:59:53",
+  "age_days": 647,
+  "active_days": 567,
+  "total_commits": 5374,
+  "total_authors": 188,
+  "active_authors_12mo": 117,
+  "commits_last_12mo": 3080,
+  "total_files": 2132,
+  "total_lines": 357719,
+  "lines_added": 1846906,
+  "lines_removed": 1482405,
+  "total_tags": 220,
   "era": "steady",
   "top_authors": [
     {
@@ -29,29 +29,32 @@
     },
     {
       "name": "Kieran Klukas",
-      "commits": 668
+      "commits": 735
     },
     {
       "name": "Christian Rocha",
-      "commits": 621
+      "commits": 622
     },
     {
       "name": "Charm",
-      "commits": 520
+      "commits": 530
     }
   ],
   "author_commits": {
+    "Kieran Klukas": 735,
+    "Charm": 530,
+    "Christian Rocha": 622,
+    "Christopher Dancy": 2,
+    "Drew Smirnoff": 425,
+    "fei": 1,
+    "Joe Stump": 21,
+    "Przemek Peron": 1,
     "Amolith": 51,
-    "Kieran Klukas": 668,
     "Andrey Nering": 786,
-    "Charm": 520,
-    "Drew Smirnoff": 320,
     "Lars Artmann": 5,
     "Bruno Krugel": 25,
     "samuelmarinsoto": 1,
     "Matt Van Horn": 1,
-    "Joe Stump": 20,
-    "Christian Rocha": 621,
     "Vadim Inshakov": 12,
     "Gurney Buchanan": 1,
     "Subhash": 1,
@@ -67,7 +70,6 @@
     "KunoDLK": 1,
     "M1xA": 8,
     "Joe (Agent) Stump": 9,
-    "Christopher Dancy": 1,
     "namore": 1,
     "Steven Huang": 3,
     "Ricardo-M-L": 3,
@@ -230,15 +232,16 @@
   },
   "commits_by_year": {
     "2025": 2294,
-    "2026": 2893
+    "2026": 3080
   },
   "ai_assisted": {
-    "commits": 95,
+    "commits": 97,
     "authored": 3,
     "assistants": {
-      "Claude": 82,
+      "Claude": 83,
       "GitHub Copilot": 10,
       "ChatGPT": 2,
+      "Gemini": 1,
       "OpenCode": 1
     },
     "by_month": {
@@ -265,7 +268,7 @@
       "2026-09": 2,
       "2026-10": 12,
       "2026-11": 6,
-      "2026-12": 29
+      "2026-12": 31
     },
     "commits_by_month": {
       "2025-01": 0,
@@ -290,18 +293,18 @@
       "2026-08": 121,
       "2026-09": 211,
       "2026-10": 215,
-      "2026-11": 424,
-      "2026-12": 251
+      "2026-11": 425,
+      "2026-12": 437
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5187,
+    "commits": 5374,
     "by_kind": {
       "organization": 0,
-      "one_person": 1896,
+      "one_person": 2071,
       "personal": 1505,
-      "hidden": 1677,
+      "hidden": 1689,
       "unknown": 0,
       "bot": 109
     },
@@ -367,9 +370,9 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 744,
+        "one_person": 919,
         "personal": 31,
-        "hidden": 113,
+        "hidden": 125,
         "unknown": 0,
         "bot": 2
       }
@@ -378,25 +381,25 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2834,
-    "authors": 115,
-    "new_authors": 100,
+    "commits": 3021,
+    "authors": 117,
+    "new_authors": 102,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 5078,
+    "commits": 5265,
     "commits_by_year": {
       "2025": 2244,
-      "2026": 2834
+      "2026": 3021
     },
-    "active_days": 558
+    "active_days": 566
   },
   "timezones": {
-    "+0000": 176,
-    "+0100": 217,
+    "+0000": 178,
+    "+0100": 218,
     "+0200": 803,
     "+0300": 72,
-    "+0400": 321,
+    "+0400": 426,
     "+0500": 12,
     "+0530": 11,
     "+0600": 1,
@@ -409,14 +412,14 @@
     "+1200": 1,
     "-0300": 1502,
     "-0400": 1142,
-    "-0500": 645,
-    "-0600": 54,
+    "-0500": 717,
+    "-0600": 61,
     "-0700": 116,
     "-0800": 11,
     "-1000": 1
   },
   "source_lines": {
-    "added": 577002,
-    "current": 330387
+    "added": 611053,
+    "current": 357719
   }
 }

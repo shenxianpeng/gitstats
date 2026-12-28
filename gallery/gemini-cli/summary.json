@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:34:22+00:00",
+  "generated_at": "2026-12-28T05:15:09+00:00",
   "name": "Gemini CLI",
   "report_path": "index.html",
   "first_commit": "2025-04-16 04:41:08",
-  "last_commit": "2026-12-18 22:17:39",
-  "age_days": 612,
-  "active_days": 518,
-  "total_commits": 6685,
-  "total_authors": 693,
-  "active_authors_12mo": 343,
-  "commits_last_12mo": 2941,
-  "total_files": 3087,
-  "total_lines": 1686892,
-  "lines_added": 2230633,
-  "lines_removed": 493759,
+  "last_commit": "2026-12-24 01:27:36",
+  "age_days": 617,
+  "active_days": 521,
+  "total_commits": 6688,
+  "total_authors": 694,
+  "active_authors_12mo": 340,
+  "commits_last_12mo": 2944,
+  "total_files": 3089,
+  "total_lines": 1688986,
+  "lines_added": 2232840,
+  "lines_removed": 493871,
   "total_tags": 13,
   "era": "steady",
   "top_authors": [
@@ -41,8 +41,10 @@
     }
   ],
   "author_commits": {
+    "Diego Godinez": 32,
+    "jvargassanchez-dot": 29,
+    "Matthew Suozzo": 1,
     "luisfelipe-alt": 36,
-    "Diego Godinez": 31,
     "tadipavan": 18,
     "duvanka-prasad": 15,
     "ssabat94": 3,
@@ -50,7 +52,6 @@
     "David Pierce": 53,
     "Hu Zijun": 1,
     "gemini-cli-robot": 201,
-    "jvargassanchez-dot": 28,
     "Neal Daftary": 1,
     "Arpitha": 1,
     "azarmajd": 1,
@@ -737,7 +738,7 @@
   },
   "commits_by_year": {
     "2025": 3744,
-    "2026": 2941
+    "2026": 2944
   },
   "ai_assisted": {
     "commits": 275,
@@ -797,17 +798,17 @@
       "2026-09": 62,
       "2026-10": 116,
       "2026-11": 79,
-      "2026-12": 37
+      "2026-12": 40
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6685,
+    "commits": 6688,
     "by_kind": {
-      "organization": 2602,
+      "organization": 2604,
       "one_person": 300,
       "personal": 2238,
-      "hidden": 1527,
+      "hidden": 1528,
       "unknown": 0,
       "bot": 18
     },
@@ -816,11 +817,11 @@
     "top": [
       {
         "organization": "google.com",
-        "commits": 2593,
-        "commits_last_12mo": 1319,
-        "addresses": 116,
+        "commits": 2595,
+        "commits_last_12mo": 1321,
+        "addresses": 117,
         "first_commit": "2025-04-16",
-        "last_commit": "2026-12-18"
+        "last_commit": "2026-12-22"
       },
       {
         "organization": "github.com",
@@ -881,10 +882,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 203,
+        "organization": 205,
         "one_person": 1,
         "personal": 1,
-        "hidden": 27,
+        "hidden": 28,
         "unknown": 0,
         "bot": 0
       }
@@ -893,18 +894,18 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2937,
-    "authors": 338,
-    "new_authors": 283,
+    "commits": 2940,
+    "authors": 339,
+    "new_authors": 284,
     "half_of_commits": 16
   },
   "humans": {
-    "commits": 6667,
+    "commits": 6670,
     "commits_by_year": {
       "2025": 3730,
-      "2026": 2937
+      "2026": 2940
     },
-    "active_days": 518
+    "active_days": 521
   },
   "timezones": {
     "+0000": 785,
@@ -923,14 +924,14 @@
     "+1100": 8,
     "-0300": 14,
     "-0400": 1052,
-    "-0500": 751,
-    "-0600": 54,
+    "-0500": 752,
+    "-0600": 55,
     "-0700": 2299,
-    "-0800": 881,
+    "-0800": 882,
     "-1000": 4
   },
   "source_lines": {
-    "added": 2125757,
-    "current": 1686892
+    "added": 2127963,
+    "current": 1688986
   }
 }

@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:35:12+00:00",
+  "generated_at": "2026-12-28T05:15:56+00:00",
   "name": "OpenCode",
   "report_path": "index.html",
   "first_commit": "2025-03-21 17:20:28",
-  "last_commit": "2026-12-21 04:22:21",
-  "age_days": 640,
-  "active_days": 627,
-  "total_commits": 31560,
-  "total_authors": 1072,
-  "active_authors_12mo": 729,
-  "commits_last_12mo": 25031,
-  "total_files": 18120,
-  "total_lines": 4064224,
-  "lines_added": 8848512,
-  "lines_removed": 4639499,
-  "total_tags": 933,
+  "last_commit": "2026-12-28 04:58:14",
+  "age_days": 647,
+  "active_days": 634,
+  "total_commits": 32564,
+  "total_authors": 1078,
+  "active_authors_12mo": 703,
+  "commits_last_12mo": 26035,
+  "total_files": 18339,
+  "total_lines": 4181942,
+  "lines_added": 9067564,
+  "lines_removed": 4739582,
+  "total_tags": 937,
   "era": "steady",
   "top_authors": [
     {
       "name": "Luke Parker",
-      "commits": 6370
+      "commits": 6934
     },
     {
       "name": "Aiden Cline",
-      "commits": 3583
+      "commits": 3737
     },
     {
       "name": "Kit Langton",
@@ -33,37 +33,43 @@
     },
     {
       "name": "Dax",
-      "commits": 3239
+      "commits": 3245
     },
     {
       "name": "Adam",
-      "commits": 2235
+      "commits": 2236
     }
   ],
   "author_commits": {
-    "Luke Parker": 6370,
-    "Aiden Cline": 3583,
-    "Dan Smolsky": 132,
-    "Maharshi Patel": 5,
-    "Jack": 193,
-    "Dax": 3239,
-    "Simon Klee": 314,
-    "Filip Hejmowski": 306,
-    "Gianmarco": 97,
-    "Adam Hearn": 35,
+    "Aiden Cline": 3737,
+    "Luke Parker": 6934,
+    "Dan Smolsky": 142,
+    "Filip Hejmowski": 359,
+    "Adam": 2236,
+    "zishuQ": 1,
+    "Maharshi Patel": 6,
+    "usrnk1": 334,
+    "Simon Klee": 349,
+    "bujishx": 1,
+    "Rishav": 1,
+    "victor": 230,
+    "Jack": 197,
+    "Dax": 3245,
+    "James Long": 612,
+    "Brendan Allan": 561,
+    "Adam Hearn": 36,
+    "Sebastian": 169,
+    "Walter": 25,
+    "bornmw": 1,
+    "Gianmarco": 103,
+    "Alexey": 1,
+    "MS/1 Design": 1,
     "Frank": 933,
     "CasualDeveloper": 6,
-    "James Long": 611,
-    "Adam": 2235,
-    "Brendan Allan": 558,
-    "usrnk1": 332,
-    "victor": 220,
-    "Walter": 22,
     "Kit Langton": 3435,
     "gongfpp": 1,
     "andrewmadson-pplx": 1,
     "vprdev": 24,
-    "Sebastian": 168,
     "J\u00e9r\u00f4me Benoit": 37,
     "OpeOginni": 96,
     "Eduardo Marrero Gonz\u00e1lez": 1,
@@ -1116,7 +1122,7 @@
   },
   "commits_by_year": {
     "2025": 6529,
-    "2026": 25031
+    "2026": 26035
   },
   "ai_assisted": {
     "commits": 142,
@@ -1178,19 +1184,19 @@
       "2026-09": 1504,
       "2026-10": 2413,
       "2026-11": 4697,
-      "2026-12": 4628
+      "2026-12": 5632
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 31560,
+    "commits": 32564,
     "by_kind": {
-      "organization": 1781,
-      "one_person": 4172,
-      "personal": 7685,
-      "hidden": 13926,
+      "organization": 1785,
+      "one_person": 4214,
+      "personal": 7710,
+      "hidden": 14716,
       "unknown": 2,
-      "bot": 3994
+      "bot": 4137
     },
     "organization_count": 4,
     "last_12mo_from": "2026-01",
@@ -1205,11 +1211,11 @@
       },
       {
         "organization": "anoma.ly",
-        "commits": 719,
-        "commits_last_12mo": 714,
+        "commits": 723,
+        "commits_last_12mo": 718,
         "addresses": 4,
         "first_commit": "2025-12-29",
-        "last_commit": "2026-12-20"
+        "last_commit": "2026-12-24"
       },
       {
         "organization": "cloudflare.com",
@@ -1286,59 +1292,59 @@
         "bot": 1116
       },
       "2026-Q4": {
-        "organization": 124,
-        "one_person": 614,
-        "personal": 2077,
-        "hidden": 8323,
+        "organization": 128,
+        "one_person": 656,
+        "personal": 2102,
+        "hidden": 9113,
         "unknown": 1,
-        "bot": 599
+        "bot": 742
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 22054,
-    "authors": 672,
-    "new_authors": 593,
+    "commits": 22915,
+    "authors": 678,
+    "new_authors": 599,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 27566,
+    "commits": 28427,
     "commits_by_year": {
       "2025": 5787,
-      "2026": 21779
+      "2026": 22640
     },
-    "active_days": 626
+    "active_days": 633
   },
   "timezones": {
-    "+0000": 4253,
-    "+0100": 1462,
+    "+0000": 4262,
+    "+0100": 1677,
     "+0200": 1043,
-    "+0300": 77,
+    "+0300": 78,
     "+0330": 2,
     "+0400": 8,
     "+0500": 3,
-    "+0530": 817,
+    "+0530": 818,
     "+0600": 4,
     "+0700": 46,
-    "+0800": 1174,
+    "+0800": 1187,
     "+0900": 75,
     "+1000": 3154,
     "+1030": 2,
-    "+1100": 1282,
+    "+1100": 1862,
     "+1200": 1,
     "+1300": 2,
     "-0300": 89,
-    "-0400": 5849,
-    "-0500": 4966,
-    "-0600": 5416,
+    "-0400": 5855,
+    "-0500": 4980,
+    "-0600": 5577,
     "-0700": 1024,
-    "-0800": 807,
+    "-0800": 811,
     "-1000": 4
   },
   "source_lines": {
-    "added": 9843529,
-    "current": 4064224
+    "added": 10059263,
+    "current": 4181942
   }
 }

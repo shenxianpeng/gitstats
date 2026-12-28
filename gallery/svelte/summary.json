@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:40:49+00:00",
+  "generated_at": "2026-12-28T05:20:46+00:00",
   "name": "Svelte",
   "report_path": "index.html",
   "first_commit": "2016-11-16 00:33:17",
-  "last_commit": "2026-12-20 22:04:32",
-  "age_days": 3687,
-  "active_days": 2160,
-  "total_commits": 11774,
-  "total_authors": 1018,
-  "active_authors_12mo": 198,
-  "commits_last_12mo": 979,
-  "total_files": 10794,
-  "total_lines": 335446,
-  "lines_added": 1097429,
-  "lines_removed": 757195,
+  "last_commit": "2026-12-27 17:10:50",
+  "age_days": 3694,
+  "active_days": 2164,
+  "total_commits": 11811,
+  "total_authors": 1031,
+  "active_authors_12mo": 210,
+  "commits_last_12mo": 1016,
+  "total_files": 10887,
+  "total_lines": 337250,
+  "lines_added": 1100060,
+  "lines_removed": 758031,
   "total_tags": 1028,
   "era": "steady",
   "top_authors": [
     {
       "name": "Rich Harris",
-      "commits": 5351
+      "commits": 5353
     },
     {
       "name": "Conduitry",
@@ -41,12 +41,30 @@
     }
   ],
   "author_commits": {
+    "Yuichiro Yamashita": 87,
+    "Siyan Zhao": 1,
+    "Alind Sharma": 2,
+    "Sameer Faridi": 1,
+    "shuhuNB515": 1,
+    "Naitik Shah": 1,
+    "Tanmay Patil": 1,
+    "stordkled": 1,
+    "soreavis": 4,
+    "Sankalp Thakur": 2,
+    "Henrico Piubello": 1,
+    "Arnav Sharma": 4,
+    "Mathias Picker": 26,
+    "Serghei": 4,
+    "Aayush Dani": 1,
+    "Rich Harris": 5353,
+    "Lenin Mookiah": 1,
+    "Asjad Abbas": 1,
+    "Nic Polumeyv": 42,
+    "Robotcell": 1,
+    "therootkrnl": 1,
     "Ross": 3,
-    "Rich Harris": 5351,
     "Husni Ramdani": 3,
-    "Nic Polumeyv": 41,
     "Belal Embaby": 1,
-    "Yuichiro Yamashita": 86,
     "Twiink": 1,
     "David Kube\u0161": 1,
     "Matheus Medeiros Gentil": 1,
@@ -60,7 +78,6 @@
     "Asuka": 1,
     "GENG YUE": 1,
     "Tee Ming": 20,
-    "Alind Sharma": 1,
     "Aniruddh Vijayvargia": 1,
     "Fatih \u00c7ak\u0131r": 3,
     "Rhys": 1,
@@ -72,13 +89,10 @@
     "Siddhant Prasad": 1,
     "Simon H": 773,
     "Benjamin Kincses": 3,
-    "Mathias Picker": 25,
-    "Serghei": 3,
     "YouKnowChatta": 1,
     "Jay Pokale": 1,
     "MonchiLin": 1,
     "Jinyong Li": 1,
-    "soreavis": 2,
     "Raunak Burrows": 3,
     "CJstate": 1,
     "W": 1,
@@ -171,7 +185,6 @@
     "subotac": 2,
     "Yuuki Oohara": 1,
     "\ub0a8\uc815\uc6b1": 1,
-    "Sankalp Thakur": 1,
     "Floze": 1,
     "Manuel": 6,
     "prashantg-pixi": 1,
@@ -1071,13 +1084,13 @@
     "2023": 860,
     "2024": 2054,
     "2025": 955,
-    "2026": 979
+    "2026": 1016
   },
   "ai_assisted": {
-    "commits": 40,
+    "commits": 44,
     "authored": 1,
     "assistants": {
-      "Claude": 31,
+      "Claude": 35,
       "GitHub Copilot": 5,
       "Amp": 2,
       "Codex": 2
@@ -1106,7 +1119,7 @@
       "2026-09": 1,
       "2026-10": 0,
       "2026-11": 3,
-      "2026-12": 14
+      "2026-12": 18
     },
     "commits_by_month": {
       "2025-01": 114,
@@ -1132,30 +1145,30 @@
       "2026-09": 32,
       "2026-10": 40,
       "2026-11": 97,
-      "2026-12": 218
+      "2026-12": 255
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 11774,
+    "commits": 11811,
     "by_kind": {
-      "organization": 1044,
+      "organization": 1046,
       "one_person": 1340,
-      "personal": 6055,
-      "hidden": 2539,
+      "personal": 6065,
+      "hidden": 2553,
       "unknown": 16,
-      "bot": 780
+      "bot": 791
     },
     "organization_count": 1,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "vercel.com",
-        "commits": 1044,
-        "commits_last_12mo": 244,
+        "commits": 1046,
+        "commits_last_12mo": 246,
         "addresses": 2,
         "first_commit": "2023-03-28",
-        "last_commit": "2026-12-20"
+        "last_commit": "2026-12-23"
       }
     ],
     "quarters": {
@@ -1216,25 +1229,25 @@
         "bot": 22
       },
       "2026-Q4": {
-        "organization": 94,
+        "organization": 96,
         "one_person": 19,
-        "personal": 89,
-        "hidden": 70,
+        "personal": 99,
+        "hidden": 84,
         "unknown": 0,
-        "bot": 83
+        "bot": 94
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 811,
-    "authors": 197,
-    "new_authors": 169,
+    "commits": 837,
+    "authors": 210,
+    "new_authors": 182,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 10994,
+    "commits": 11020,
     "commits_by_year": {
       "2016": 408,
       "2017": 1558,
@@ -1246,42 +1259,42 @@
       "2023": 814,
       "2024": 1732,
       "2025": 736,
-      "2026": 811
+      "2026": 837
     },
-    "active_days": 2131
+    "active_days": 2135
   },
   "timezones": {
-    "+0000": 393,
-    "+0100": 1217,
-    "+0200": 1200,
-    "+0300": 170,
+    "+0000": 394,
+    "+0100": 1220,
+    "+0200": 1201,
+    "+0300": 172,
     "+0330": 8,
-    "+0400": 5,
+    "+0400": 6,
     "+0430": 2,
-    "+0500": 9,
-    "+0530": 217,
+    "+0500": 10,
+    "+0530": 223,
     "+0545": 64,
     "+0600": 5,
     "+0700": 56,
-    "+0800": 484,
-    "+0900": 170,
+    "+0800": 486,
+    "+0900": 172,
     "+1000": 26,
     "+1030": 1,
-    "+1100": 14,
+    "+1100": 15,
     "+1200": 6,
     "+1300": 3,
     "-0200": 4,
     "-0230": 1,
-    "-0300": 82,
+    "-0300": 83,
     "-0400": 4344,
-    "-0500": 2478,
+    "-0500": 2491,
     "-0600": 108,
-    "-0700": 546,
-    "-0800": 147,
+    "-0700": 547,
+    "-0800": 149,
     "-1000": 14
   },
   "source_lines": {
-    "added": 886730,
-    "current": 335446
+    "added": 889333,
+    "current": 337250
   }
 }

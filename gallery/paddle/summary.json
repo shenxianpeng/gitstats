@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:43:49+00:00",
+  "generated_at": "2026-12-28T05:23:26+00:00",
   "name": "PaddlePaddle",
   "report_path": "index.html",
   "first_commit": "2016-08-29 14:32:53",
-  "last_commit": "2026-12-18 12:57:03",
-  "age_days": 3763,
-  "active_days": 3343,
-  "total_commits": 58288,
+  "last_commit": "2026-12-28 03:02:51",
+  "age_days": 3773,
+  "active_days": 3349,
+  "total_commits": 58302,
   "total_authors": 1237,
-  "active_authors_12mo": 144,
-  "commits_last_12mo": 1487,
-  "total_files": 15662,
-  "total_lines": 3635912,
-  "lines_added": 7877286,
-  "lines_removed": 4240747,
+  "active_authors_12mo": 138,
+  "commits_last_12mo": 1501,
+  "total_files": 15672,
+  "total_lines": 3646083,
+  "lines_added": 7888512,
+  "lines_removed": 4241802,
   "total_tags": 12,
   "era": "quiet",
   "top_authors": [
@@ -41,24 +41,25 @@
     }
   ],
   "author_commits": {
+    "SUN Dong": 142,
+    "LiYuRio": 148,
+    "Chen Zhiyang": 136,
+    "AlAuAu": 21,
+    "Xiangrui Yu": 20,
+    "Ray961123": 11,
+    "ZhenxingLi": 89,
+    "Yohanna": 12,
+    "xiaoguoguo626807": 323,
     "tianlef": 10,
     "Gu Shiwei": 185,
-    "LiYuRio": 146,
     "sneaxiy": 863,
-    "AlAuAu": 17,
     "Kafka-Hatsune": 3,
     "LxG_01": 7,
-    "Ray961123": 10,
     "Wang Shigure": 10,
-    "xiaoguoguo626807": 322,
     "xingmingyyj": 80,
     "wanghuancoder": 634,
-    "Chen Zhiyang": 134,
-    "ZhenxingLi": 88,
     "liuhao2638": 18,
     "omoYang": 37,
-    "Xiangrui Yu": 19,
-    "SUN Dong": 141,
     "liym27": 211,
     "Difer": 56,
     "zhengshengning": 112,
@@ -105,7 +106,6 @@
     "zhanghonggeng": 64,
     "Yuqiang Ge": 97,
     "duqimeng": 1,
-    "Yohanna": 11,
     "ZhouDuan": 4,
     "WILSON WEI": 2,
     "zhwesky2010": 347,
@@ -1290,7 +1290,7 @@
     "2023": 6440,
     "2024": 6646,
     "2025": 4381,
-    "2026": 1487
+    "2026": 1501
   },
   "ai_assisted": {
     "commits": 159,
@@ -1351,17 +1351,17 @@
       "2026-09": 47,
       "2026-10": 47,
       "2026-11": 41,
-      "2026-12": 36
+      "2026-12": 50
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 58288,
+    "commits": 58302,
     "by_kind": {
-      "organization": 23096,
+      "organization": 23098,
       "one_person": 532,
-      "personal": 18176,
-      "hidden": 16347,
+      "personal": 18178,
+      "hidden": 16357,
       "unknown": 135,
       "bot": 2
     },
@@ -1370,11 +1370,11 @@
     "top": [
       {
         "organization": "baidu.com",
-        "commits": 21197,
-        "commits_last_12mo": 214,
+        "commits": 21199,
+        "commits_last_12mo": 216,
         "addresses": 186,
         "first_commit": "2016-08-31",
-        "last_commit": "2026-12-17"
+        "last_commit": "2026-12-28"
       },
       {
         "organization": "intel.com",
@@ -1515,10 +1515,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 37,
+        "organization": 39,
         "one_person": 0,
-        "personal": 17,
-        "hidden": 69,
+        "personal": 19,
+        "hidden": 79,
         "unknown": 0,
         "bot": 1
       }
@@ -1527,13 +1527,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1487,
+    "commits": 1501,
     "authors": 136,
     "new_authors": 46,
     "half_of_commits": 9
   },
   "humans": {
-    "commits": 58286,
+    "commits": 58300,
     "commits_by_year": {
       "2016": 1423,
       "2017": 9090,
@@ -1545,9 +1545,9 @@
       "2023": 6440,
       "2024": 6646,
       "2025": 4381,
-      "2026": 1486
+      "2026": 1500
     },
-    "active_days": 3343
+    "active_days": 3349
   },
   "timezones": {
     "+0000": 2308,
@@ -1559,7 +1559,7 @@
     "+0530": 21,
     "+0600": 1,
     "+0700": 1,
-    "+0800": 50470,
+    "+0800": 50484,
     "+0900": 6,
     "+1400": 9,
     "-0400": 100,
@@ -1569,7 +1569,7 @@
     "-0800": 937
   },
   "source_lines": {
-    "added": 8090365,
-    "current": 3635912
+    "added": 8101591,
+    "current": 3646083
   }
 }

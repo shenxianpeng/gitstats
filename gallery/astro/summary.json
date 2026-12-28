@@ -1,24 +1,28 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:41:13+00:00",
+  "generated_at": "2026-12-28T05:21:58+00:00",
   "name": "Astro",
   "report_path": "index.html",
   "first_commit": "2021-03-15 17:22:05",
-  "last_commit": "2026-12-19 08:47:15",
-  "age_days": 2105,
-  "active_days": 1667,
-  "total_commits": 15660,
-  "total_authors": 1009,
-  "active_authors_12mo": 198,
-  "commits_last_12mo": 2416,
-  "total_files": 7764,
-  "total_lines": 369523,
-  "lines_added": 1927383,
-  "lines_removed": 1473119,
-  "total_tags": 3599,
+  "last_commit": "2026-12-24 10:31:44",
+  "age_days": 2110,
+  "active_days": 1669,
+  "total_commits": 15663,
+  "total_authors": 1010,
+  "active_authors_12mo": 199,
+  "commits_last_12mo": 2419,
+  "total_files": 7730,
+  "total_lines": 369801,
+  "lines_added": 1928010,
+  "lines_removed": 1473468,
+  "total_tags": 3612,
   "era": "steady",
   "top_authors": [
+    {
+      "name": "Houston (Bot)",
+      "commits": 12458
+    },
     {
       "name": "Fred K. Bot",
       "commits": 282
@@ -34,13 +38,11 @@
     {
       "name": "Jonathan Neal",
       "commits": 76
-    },
-    {
-      "name": "tony-sull",
-      "commits": 69
     }
   ],
   "author_commits": {
+    "Hrishikesh Kokate": 3,
+    "Houston (Bot)": 12458,
     "Andrey Amstedy": 1,
     "SHAKIB MOLLA": 1,
     "Mdht": 2,
@@ -51,7 +53,6 @@
     "Manuel Gasparini": 1,
     "Dan Lapid": 3,
     "Chuck Reynolds": 1,
-    "Hrishikesh Kokate": 2,
     "astro-author": 1,
     "Russal Arya": 1,
     "Jean-C\u00e9dric Huet": 1,
@@ -1057,7 +1058,7 @@
     "2023": 3622,
     "2024": 2797,
     "2025": 1373,
-    "2026": 2416
+    "2026": 2419
   },
   "ai_assisted": {
     "commits": 39,
@@ -1117,17 +1118,17 @@
       "2026-09": 182,
       "2026-10": 224,
       "2026-11": 140,
-      "2026-12": 139
+      "2026-12": 142
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 15660,
+    "commits": 15663,
     "by_kind": {
       "organization": 1437,
       "one_person": 2307,
-      "personal": 3337,
-      "hidden": 7346,
+      "personal": 3338,
+      "hidden": 7348,
       "unknown": 0,
       "bot": 1233
     },
@@ -1243,8 +1244,8 @@
       "2026-Q4": {
         "organization": 72,
         "one_person": 52,
-        "personal": 27,
-        "hidden": 101,
+        "personal": 28,
+        "hidden": 103,
         "unknown": 0,
         "bot": 251
       }
@@ -1253,22 +1254,22 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 274,
-    "authors": 198,
+    "commits": 2414,
+    "authors": 199,
     "new_authors": 183,
-    "half_of_commits": 61
+    "half_of_commits": 1
   },
   "humans": {
-    "commits": 14427,
+    "commits": 14430,
     "commits_by_year": {
       "2021": 1837,
       "2022": 3220,
       "2023": 3558,
       "2024": 2566,
       "2025": 1269,
-      "2026": 1977
+      "2026": 1980
     },
-    "active_days": 1650
+    "active_days": 1652
   },
   "timezones": {
     "+0000": 3685,
@@ -1278,7 +1279,7 @@
     "+0330": 4,
     "+0400": 7,
     "+0500": 17,
-    "+0530": 171,
+    "+0530": 172,
     "+0545": 1,
     "+0600": 21,
     "+0630": 4,
@@ -1295,11 +1296,11 @@
     "-0500": 1350,
     "-0600": 400,
     "-0700": 1930,
-    "-0800": 715,
+    "-0800": 717,
     "-1000": 1
   },
   "source_lines": {
-    "added": 1320790,
-    "current": 369523
+    "added": 1321380,
+    "current": 369801
   }
 }

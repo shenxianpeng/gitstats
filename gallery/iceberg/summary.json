@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:39:56+00:00",
+  "generated_at": "2026-12-28T05:20:21+00:00",
   "name": "Apache Iceberg",
   "report_path": "index.html",
   "first_commit": "2017-12-13 21:52:43",
-  "last_commit": "2026-12-21 04:08:04",
-  "age_days": 3295,
-  "active_days": 2345,
-  "total_commits": 9947,
-  "total_authors": 878,
-  "active_authors_12mo": 297,
-  "commits_last_12mo": 2063,
-  "total_files": 6873,
-  "total_lines": 1584835,
-  "lines_added": 6887609,
-  "lines_removed": 5302702,
+  "last_commit": "2026-12-27 18:41:36",
+  "age_days": 3301,
+  "active_days": 2349,
+  "total_commits": 9972,
+  "total_authors": 880,
+  "active_authors_12mo": 299,
+  "commits_last_12mo": 2088,
+  "total_files": 6883,
+  "total_lines": 1589479,
+  "lines_added": 6892826,
+  "lines_removed": 5303261,
   "total_tags": 20,
   "era": "peak",
   "top_authors": [
@@ -41,6 +41,16 @@
     }
   ],
   "author_commits": {
+    "Yuya Ebihara": 184,
+    "Vladislav Sidorovich": 4,
+    "ChangHyeon Im": 1,
+    "Seunggabi Kim": 1,
+    "Amogh Jahagirdar": 176,
+    "kumarpritam863": 10,
+    "Huaxin Gao": 94,
+    "Rahul Shivu Mahadev": 15,
+    "Hongyue Zhang": 107,
+    "Yusuf YILDIZ": 6,
     "Mansehaj Singh": 1,
     "Edgar Rodriguez": 25,
     "Manu Zhang": 210,
@@ -59,7 +69,6 @@
     "Maximilian Michels": 114,
     "chenjian2664": 7,
     "Cappu7ino": 1,
-    "kumarpritam863": 9,
     "Artemii Dubovoi": 1,
     "Hyukjin Kwon": 9,
     "Ryan Blue": 778,
@@ -67,7 +76,6 @@
     "Gera Shegalov": 5,
     "Anoop Johnson": 59,
     "Krish": 2,
-    "Rahul Shivu Mahadev": 14,
     "Gaurab Dey": 1,
     "gaborkaszab": 92,
     "Sreesh Maheshwar": 21,
@@ -79,19 +87,15 @@
     "yyanyy": 26,
     "Fei Wang": 3,
     "Viacheslav Inozemtsev": 1,
-    "Yuya Ebihara": 179,
     "Wei Luo": 3,
     "Tom Tanaka": 69,
-    "Hongyue Zhang": 105,
     "Prashant Singh": 127,
     "Anurag Mantripragada": 28,
-    "Yusuf YILDIZ": 5,
     "ranflarion": 1,
     "Alex Stephen": 7,
     "Nicholas Barton": 2,
     "Damanpreet Singh": 4,
     "Eric Yang": 3,
-    "Huaxin Gao": 93,
     "Bryan Keller": 74,
     "Pratham Manja": 2,
     "FNU Aditya Ranjan": 2,
@@ -101,12 +105,10 @@
     "Badal Prasad Singh": 4,
     "Sarthak Singh": 2,
     "Yong Zheng": 4,
-    "Vladislav Sidorovich": 3,
     "Fokko Driesprong": 466,
     "Daksh Dave": 6,
     "owenmonn": 1,
     "kurtoskalac": 1,
-    "Amogh Jahagirdar": 175,
     "mengna-lin": 4,
     "Gang Wu": 8,
     "fmorillo7694": 4,
@@ -930,15 +932,15 @@
     "2023": 1472,
     "2024": 1231,
     "2025": 1512,
-    "2026": 2063
+    "2026": 2088
   },
   "ai_assisted": {
-    "commits": 194,
+    "commits": 200,
     "authored": 0,
     "assistants": {
-      "Claude": 117,
+      "Claude": 121,
       "Codex": 40,
-      "Cursor": 27,
+      "Cursor": 29,
       "GitHub Copilot": 22,
       "ChatGPT": 7,
       "Grok": 3,
@@ -969,7 +971,7 @@
       "2026-09": 21,
       "2026-10": 22,
       "2026-11": 33,
-      "2026-12": 45
+      "2026-12": 51
     },
     "commits_by_month": {
       "2025-01": 120,
@@ -995,30 +997,30 @@
       "2026-09": 195,
       "2026-10": 178,
       "2026-11": 227,
-      "2026-12": 184
+      "2026-12": 209
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 9947,
+    "commits": 9972,
     "by_kind": {
-      "organization": 3052,
+      "organization": 3054,
       "one_person": 365,
-      "personal": 3743,
-      "hidden": 1588,
+      "personal": 3754,
+      "hidden": 1590,
       "unknown": 0,
-      "bot": 1199
+      "bot": 1209
     },
     "organization_count": 23,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 1757,
-        "commits_last_12mo": 287,
+        "commits": 1758,
+        "commits_last_12mo": 288,
         "addresses": 45,
         "first_commit": "2017-12-13",
-        "last_commit": "2026-12-17"
+        "last_commit": "2026-12-23"
       },
       {
         "organization": "apple.com",
@@ -1110,11 +1112,11 @@
       },
       {
         "organization": "google.com",
-        "commits": 9,
-        "commits_last_12mo": 6,
+        "commits": 10,
+        "commits_last_12mo": 7,
         "addresses": 6,
         "first_commit": "2025-07-01",
-        "last_commit": "2026-11-23"
+        "last_commit": "2026-12-27"
       },
       {
         "organization": "ibm.com",
@@ -1255,25 +1257,25 @@
         "bot": 102
       },
       "2026-Q4": {
-        "organization": 106,
+        "organization": 108,
         "one_person": 16,
-        "personal": 263,
-        "hidden": 92,
+        "personal": 274,
+        "hidden": 94,
         "unknown": 0,
-        "bot": 112
+        "bot": 122
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1687,
-    "authors": 297,
-    "new_authors": 195,
+    "commits": 1702,
+    "authors": 299,
+    "new_authors": 197,
     "half_of_commits": 17
   },
   "humans": {
-    "commits": 8748,
+    "commits": 8763,
     "commits_by_year": {
       "2017": 17,
       "2018": 264,
@@ -1284,32 +1286,32 @@
       "2023": 1223,
       "2024": 962,
       "2025": 1253,
-      "2026": 1687
+      "2026": 1702
     },
-    "active_days": 2275
+    "active_days": 2279
   },
   "timezones": {
-    "+0000": 59,
-    "+0100": 1263,
+    "+0000": 60,
+    "+0100": 1264,
     "+0200": 1634,
     "+0300": 62,
     "+0400": 3,
-    "+0530": 549,
+    "+0530": 550,
     "+0700": 48,
     "+0800": 1231,
-    "+0900": 364,
+    "+0900": 370,
     "+1000": 7,
     "+1100": 15,
     "-0300": 12,
     "-0400": 219,
-    "-0500": 240,
+    "-0500": 241,
     "-0600": 147,
-    "-0700": 2652,
-    "-0800": 1421,
+    "-0700": 2653,
+    "-0800": 1435,
     "-1000": 21
   },
   "source_lines": {
-    "added": 6646156,
-    "current": 1584835
+    "added": 6651359,
+    "current": 1589479
   }
 }

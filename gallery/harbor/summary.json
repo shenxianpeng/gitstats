@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:38:47+00:00",
+  "generated_at": "2026-12-28T05:19:20+00:00",
   "name": "Harbor",
   "report_path": "index.html",
   "first_commit": "2016-02-01 11:59:10",
-  "last_commit": "2026-12-18 05:55:41",
-  "age_days": 3973,
-  "active_days": 2460,
-  "total_commits": 12976,
-  "total_authors": 473,
-  "active_authors_12mo": 93,
-  "commits_last_12mo": 441,
-  "total_files": 3324,
-  "total_lines": 444489,
-  "lines_added": 4989109,
-  "lines_removed": 4502790,
+  "last_commit": "2026-12-24 04:31:46",
+  "age_days": 3979,
+  "active_days": 2463,
+  "total_commits": 12981,
+  "total_authors": 475,
+  "active_authors_12mo": 95,
+  "commits_last_12mo": 446,
+  "total_files": 3325,
+  "total_lines": 444952,
+  "lines_added": 4989618,
+  "lines_removed": 4502836,
   "total_tags": 41,
   "era": "steady",
   "top_authors": [
@@ -41,7 +41,10 @@
     }
   ],
   "author_commits": {
-    "stonezdj(Daojun Zhang)": 569,
+    "jUDASmILE": 15,
+    "stonezdj(Daojun Zhang)": 571,
+    "jxj": 1,
+    "Karim Masmoudi": 1,
     "Yannick M\u00fcller": 10,
     "Bahaa Mattar": 1,
     "fiona-xie": 8,
@@ -56,7 +59,6 @@
     "Orlix": 24,
     "Vadim Bauer": 39,
     "Wang Yan": 1095,
-    "jUDASmILE": 14,
     "Chlins Zhang": 237,
     "Youngju KIM": 1,
     "Qingyuan Wang": 1,
@@ -526,7 +528,7 @@
     "2023": 434,
     "2024": 323,
     "2025": 269,
-    "2026": 441
+    "2026": 446
   },
   "ai_assisted": {
     "commits": 19,
@@ -586,17 +588,17 @@
       "2026-09": 46,
       "2026-10": 81,
       "2026-11": 26,
-      "2026-12": 9
+      "2026-12": 14
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 12976,
+    "commits": 12981,
     "by_kind": {
-      "organization": 9002,
+      "organization": 9003,
       "one_person": 309,
-      "personal": 2312,
-      "hidden": 1079,
+      "personal": 2314,
+      "hidden": 1081,
       "unknown": 8,
       "bot": 266
     },
@@ -645,11 +647,11 @@
       },
       {
         "organization": "daocloud.io",
-        "commits": 18,
-        "commits_last_12mo": 0,
-        "addresses": 10,
+        "commits": 19,
+        "commits_last_12mo": 1,
+        "addresses": 11,
         "first_commit": "2019-01-31",
-        "last_commit": "2024-04-15"
+        "last_commit": "2026-12-21"
       },
       {
         "organization": "suse.com",
@@ -742,10 +744,10 @@
         "bot": 35
       },
       "2026-Q4": {
-        "organization": 2,
+        "organization": 3,
         "one_person": 28,
-        "personal": 40,
-        "hidden": 13,
+        "personal": 42,
+        "hidden": 15,
         "unknown": 0,
         "bot": 33
       }
@@ -754,13 +756,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 362,
-    "authors": 93,
-    "new_authors": 75,
+    "commits": 367,
+    "authors": 95,
+    "new_authors": 77,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 12710,
+    "commits": 12715,
     "commits_by_year": {
       "2016": 2176,
       "2017": 1824,
@@ -772,13 +774,13 @@
       "2023": 407,
       "2024": 237,
       "2025": 204,
-      "2026": 362
+      "2026": 367
     },
-    "active_days": 2409
+    "active_days": 2412
   },
   "timezones": {
     "+0000": 338,
-    "+0100": 190,
+    "+0100": 191,
     "+0200": 238,
     "+0300": 56,
     "+0400": 1,
@@ -786,7 +788,7 @@
     "+0530": 129,
     "+0600": 11,
     "+0700": 4,
-    "+0800": 11306,
+    "+0800": 11310,
     "+0900": 22,
     "+1100": 11,
     "+1200": 1,
@@ -800,7 +802,7 @@
     "-0800": 72
   },
   "source_lines": {
-    "added": 1503412,
-    "current": 444489
+    "added": 1503919,
+    "current": 444952
   }
 }

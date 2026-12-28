@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:34:41+00:00",
+  "generated_at": "2026-12-28T05:15:01+00:00",
   "name": "Ruff",
   "report_path": "index.html",
   "first_commit": "2022-08-09 17:19:19",
-  "last_commit": "2026-12-20 22:41:32",
-  "age_days": 1595,
-  "active_days": 1527,
-  "total_commits": 19165,
-  "total_authors": 991,
-  "active_authors_12mo": 337,
-  "commits_last_12mo": 5740,
-  "total_files": 9841,
-  "total_lines": 1729054,
-  "lines_added": 4882385,
-  "lines_removed": 2535158,
+  "last_commit": "2026-12-27 17:51:55",
+  "age_days": 1602,
+  "active_days": 1533,
+  "total_commits": 19265,
+  "total_authors": 996,
+  "active_authors_12mo": 341,
+  "commits_last_12mo": 5840,
+  "total_files": 9565,
+  "total_lines": 1787448,
+  "lines_added": 4946159,
+  "lines_removed": 2628955,
   "total_tags": 438,
   "era": "peak",
   "top_authors": [
     {
-      "name": "Charlie Marsh",
-      "commits": 7586
+      "name": "Alex Waygood",
+      "commits": 7597
     },
     {
       "name": "Micha Reiser",
-      "commits": 1823
+      "commits": 1880
     },
     {
       "name": "David Peter",
@@ -41,17 +41,26 @@
     }
   ],
   "author_commits": {
-    "Charlie Marsh": 7586,
-    "Micha Reiser": 1823,
+    "Micha Reiser": 1880,
+    "Aaron Ang": 3,
+    "Jon\u00e1\u0161 Vacek": 3,
+    "William Woodruff": 35,
+    "Alex Waygood": 7597,
+    "justin": 24,
+    "Anish Giri": 21,
+    "Matvii Nesterenko": 1,
+    "Miroslav Shubernetskiy": 1,
+    "tclaps": 2,
+    "L\u00e9r\u00e8": 128,
+    "Matteo Maggiolini": 1,
+    "paulakrasik": 1,
+    "Miguel Rasero Peral": 1,
     "Edgar Ram\u00edrez Mondrag\u00f3n": 1,
     "Brent Westbrook": 559,
     "Douglas Creager": 215,
-    "L\u00e9r\u00e8": 127,
-    "tclaps": 1,
     "Ee Durbin": 20,
     "David Peter": 852,
     "Ambuj A.": 2,
-    "Aaron Ang": 2,
     "Ibraheem Ahmed": 161,
     "Alen": 1,
     "Shehryar Hassan": 4,
@@ -73,7 +82,6 @@
     "Janosh Riebesell": 1,
     "Chris Buckminster": 6,
     "Tamir Duberstein": 6,
-    "William Woodruff": 34,
     "Victorien": 7,
     "Micha\u0142 Fox": 1,
     "DrSkyle": 2,
@@ -119,7 +127,6 @@
     "Jan Vollmer": 1,
     "Anshaj Kumar": 1,
     "vk": 1,
-    "Anish Giri": 20,
     "Francesco Pezzella": 1,
     "konsti": 237,
     "Henry Su": 1,
@@ -192,7 +199,6 @@
     "Niyuta": 3,
     "Riley Bruins": 3,
     "benedikt-bartscher": 1,
-    "justin": 23,
     "Dex Devlon": 7,
     "LHMQ878": 1,
     "jesco": 3,
@@ -399,7 +405,6 @@
     "Henry Schreiner": 9,
     "Ben Beasley": 2,
     "Wei Lee": 72,
-    "Jonas Vacek": 2,
     "Takayuki Maeda": 29,
     "wangxiaolei": 2,
     "decorator-factory": 1,
@@ -1038,13 +1043,13 @@
     "2023": 4573,
     "2024": 2969,
     "2025": 4478,
-    "2026": 5740
+    "2026": 5840
   },
   "ai_assisted": {
-    "commits": 73,
+    "commits": 74,
     "authored": 0,
     "assistants": {
-      "Claude": 72,
+      "Claude": 73,
       "Codex": 1,
       "GitHub Copilot": 1
     },
@@ -1072,7 +1077,7 @@
       "2026-09": 1,
       "2026-10": 1,
       "2026-11": 3,
-      "2026-12": 0
+      "2026-12": 1
     },
     "commits_by_month": {
       "2025-01": 400,
@@ -1098,30 +1103,30 @@
       "2026-09": 464,
       "2026-10": 409,
       "2026-11": 720,
-      "2026-12": 573
+      "2026-12": 673
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 19165,
+    "commits": 19265,
     "by_kind": {
-      "organization": 1100,
-      "one_person": 3633,
-      "personal": 9505,
-      "hidden": 2959,
+      "organization": 1101,
+      "one_person": 3693,
+      "personal": 9520,
+      "hidden": 2963,
       "unknown": 0,
-      "bot": 1968
+      "bot": 1988
     },
     "organization_count": 3,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "astral.sh",
-        "commits": 1088,
-        "commits_last_12mo": 508,
+        "commits": 1089,
+        "commits_last_12mo": 509,
         "addresses": 7,
         "first_commit": "2023-06-12",
-        "last_commit": "2026-12-19"
+        "last_commit": "2026-12-22"
       },
       {
         "organization": "openai.com",
@@ -1198,43 +1203,43 @@
         "bot": 205
       },
       "2026-Q4": {
-        "organization": 165,
-        "one_person": 401,
-        "personal": 719,
-        "hidden": 261,
+        "organization": 166,
+        "one_person": 461,
+        "personal": 734,
+        "hidden": 265,
         "unknown": 0,
-        "bot": 156
+        "bot": 176
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 4982,
-    "authors": 334,
-    "new_authors": 256,
+    "commits": 5062,
+    "authors": 340,
+    "new_authors": 261,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 17197,
+    "commits": 17277,
     "commits_by_year": {
       "2022": 1405,
       "2023": 4456,
       "2024": 2464,
       "2025": 3890,
-      "2026": 4982
+      "2026": 5062
     },
-    "active_days": 1523
+    "active_days": 1529
   },
   "timezones": {
-    "+0000": 1385,
-    "+0100": 3228,
-    "+0200": 2633,
+    "+0000": 1458,
+    "+0100": 3244,
+    "+0200": 2635,
     "+0300": 198,
     "+0330": 15,
-    "+0400": 13,
+    "+0400": 14,
     "+0500": 23,
-    "+0530": 850,
+    "+0530": 851,
     "+0545": 3,
     "+0600": 24,
     "+0700": 192,
@@ -1248,14 +1253,14 @@
     "+1300": 3,
     "-0300": 108,
     "-0400": 4176,
-    "-0500": 3487,
-    "-0600": 328,
+    "-0500": 3492,
+    "-0600": 329,
     "-0700": 1179,
-    "-0800": 556,
+    "-0800": 557,
     "-0900": 1
   },
   "source_lines": {
-    "added": 3123245,
-    "current": 1729054
+    "added": 3192266,
+    "current": 1787448
   }
 }

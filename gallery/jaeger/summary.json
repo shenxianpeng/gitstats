@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:38:18+00:00",
+  "generated_at": "2026-12-28T05:18:40+00:00",
   "name": "Jaeger",
   "report_path": "index.html",
   "first_commit": "2016-04-18 22:22:11",
-  "last_commit": "2026-12-20 21:00:37",
-  "age_days": 3898,
-  "active_days": 2083,
-  "total_commits": 5220,
-  "total_authors": 570,
-  "active_authors_12mo": 162,
-  "commits_last_12mo": 1230,
-  "total_files": 2155,
-  "total_lines": 275452,
-  "lines_added": 757113,
-  "lines_removed": 413326,
+  "last_commit": "2026-12-27 14:34:30",
+  "age_days": 3905,
+  "active_days": 2089,
+  "total_commits": 5259,
+  "total_authors": 573,
+  "active_authors_12mo": 164,
+  "commits_last_12mo": 1269,
+  "total_files": 2181,
+  "total_lines": 280498,
+  "lines_added": 763760,
+  "lines_removed": 414970,
   "total_tags": 122,
   "era": "peak",
   "top_authors": [
     {
       "name": "yurishkuro's AI bot",
-      "commits": 1332
+      "commits": 1366
     },
     {
       "name": "Mend Renovate",
@@ -41,8 +41,13 @@
     }
   ],
   "author_commits": {
+    "Hrushikesh Ramilla": 1,
+    "Sahil Lenka": 1,
+    "yurishkuro's AI bot": 1366,
+    "Nishant JS": 1,
+    "Anshu Raj Bisoyi": 2,
+    "Anish S  H": 3,
     "M Adyan Rohutomo": 1,
-    "yurishkuro's AI bot": 1332,
     "PRAJAK": 2,
     "Anuj kumar": 4,
     "Vaibhav Sharma": 1,
@@ -50,7 +55,6 @@
     "Divyansh Rawat": 10,
     "Haris": 3,
     "Parnika Choudhary": 1,
-    "Anish S  H": 2,
     "Harshvardhan Dwivedi": 1,
     "Zenith Reddy Pathakota": 1,
     "Utkarsh Sharma": 2,
@@ -84,7 +88,6 @@
     "Saad Shakeel": 2,
     "Parth Kumar Singh": 1,
     "Aranya Dutta": 1,
-    "Anshu Raj Bisoyi": 1,
     "Hemang Varshney": 2,
     "Kavin Thakur": 1,
     "Manan": 3,
@@ -623,13 +626,13 @@
     "2023": 495,
     "2024": 788,
     "2025": 813,
-    "2026": 1230
+    "2026": 1269
   },
   "ai_assisted": {
-    "commits": 522,
+    "commits": 556,
     "authored": 66,
     "assistants": {
-      "Claude": 422,
+      "Claude": 456,
       "GitHub Copilot": 99,
       "Cursor": 14,
       "Codex": 1
@@ -658,7 +661,7 @@
       "2026-09": 64,
       "2026-10": 56,
       "2026-11": 102,
-      "2026-12": 64
+      "2026-12": 98
     },
     "commits_by_month": {
       "2025-01": 113,
@@ -684,19 +687,19 @@
       "2026-09": 144,
       "2026-10": 95,
       "2026-11": 159,
-      "2026-12": 117
+      "2026-12": 156
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5220,
+    "commits": 5259,
     "by_kind": {
       "organization": 314,
       "one_person": 343,
-      "personal": 1021,
-      "hidden": 1963,
+      "personal": 1025,
+      "hidden": 1964,
       "unknown": 0,
-      "bot": 1579
+      "bot": 1613
     },
     "organization_count": 10,
     "last_12mo_from": "2026-01",
@@ -842,23 +845,23 @@
       "2026-Q4": {
         "organization": 0,
         "one_person": 41,
-        "personal": 80,
-        "hidden": 59,
+        "personal": 84,
+        "hidden": 60,
         "unknown": 0,
-        "bot": 191
+        "bot": 225
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1213,
-    "authors": 161,
-    "new_authors": 142,
+    "commits": 1252,
+    "authors": 164,
+    "new_authors": 145,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 3641,
+    "commits": 3646,
     "commits_by_year": {
       "2016": 39,
       "2017": 338,
@@ -870,9 +873,9 @@
       "2023": 297,
       "2024": 494,
       "2025": 534,
-      "2026": 678
+      "2026": 683
     },
-    "active_days": 1848
+    "active_days": 1851
   },
   "timezones": {
     "+0000": 308,
@@ -882,7 +885,7 @@
     "+0330": 2,
     "+0400": 2,
     "+0500": 16,
-    "+0530": 697,
+    "+0530": 702,
     "+0545": 6,
     "+0600": 1,
     "+0700": 44,
@@ -893,13 +896,13 @@
     "+1300": 4,
     "-0300": 132,
     "-0400": 1417,
-    "-0500": 833,
+    "-0500": 867,
     "-0600": 25,
     "-0700": 95,
     "-0800": 68
   },
   "source_lines": {
-    "added": 598584,
-    "current": 275452
+    "added": 605273,
+    "current": 280498
   }
 }

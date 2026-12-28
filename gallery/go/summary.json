@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:45:08+00:00",
+  "generated_at": "2026-12-28T05:25:26+00:00",
   "name": "Go",
   "report_path": "index.html",
   "first_commit": "1972-07-19 00:05:45",
-  "last_commit": "2026-12-19 00:57:44",
-  "age_days": 19877,
-  "active_days": 6478,
-  "total_commits": 69626,
-  "total_authors": 2817,
-  "active_authors_12mo": 367,
-  "commits_last_12mo": 4293,
-  "total_files": 16818,
-  "total_lines": 3276925,
-  "lines_added": 10316451,
-  "lines_removed": 6148003,
+  "last_commit": "2026-12-22 19:21:57",
+  "age_days": 19880,
+  "active_days": 6481,
+  "total_commits": 69651,
+  "total_authors": 2821,
+  "active_authors_12mo": 366,
+  "commits_last_12mo": 4318,
+  "total_files": 16824,
+  "total_lines": 3277212,
+  "lines_added": 10318374,
+  "lines_removed": 6149161,
   "total_tags": 141,
   "era": "steady",
   "top_authors": [
@@ -37,46 +37,53 @@
     },
     {
       "name": "Brad Fitzpatrick",
-      "commits": 2422
+      "commits": 2424
     }
   ],
   "author_commits": {
-    "Damien Neil": 584,
-    "Roland Shoemaker": 360,
+    "Brad Fitzpatrick": 2424,
+    "Matthew Suozzo": 15,
+    "Cherry Mui": 1851,
+    "Julian Zhu": 67,
+    "Michael Matloob": 798,
+    "Hana Kim": 173,
+    "Nick Ripley": 47,
+    "Jake Huneau": 9,
+    "Maddalena Landi": 1,
+    "David Chase": 805,
+    "Robotcell": 1,
+    "Alan Donovan": 356,
+    "samyfodil": 1,
+    "Cuong Manh Le": 809,
+    "Nicholas S. Husin": 142,
+    "Austin Clements": 2181,
+    "jinx97878": 1,
+    "Mark Freeman": 215,
+    "Damien Neil": 585,
+    "Roland Shoemaker": 361,
     "jipeng6036-del": 1,
     "PommesMitChips": 1,
-    "Matthew Suozzo": 14,
     "nnnkkk7": 24,
-    "Michael Matloob": 797,
     "Robert Griesemer": 4673,
-    "Nicholas S. Husin": 141,
     "Carlos Amedee": 104,
-    "Alan Donovan": 354,
     "DelaySystem": 1,
-    "Cuong Manh Le": 808,
     "David du Colombier": 240,
-    "Austin Clements": 2180,
-    "Julian Zhu": 66,
     "Daniel McCarney": 127,
     "Ian Lance Taylor": 2884,
     "Joe Tsai": 422,
     "Xueqi Luo": 9,
     "Michael Haddon": 16,
     "suimins": 1,
-    "Jake Huneau": 7,
     "Liz Fong-Jones": 19,
     "Guido Iaquinti": 17,
     "qmuntal": 453,
     "Elliott Olson": 3,
-    "David Chase": 803,
     "Michael Pratt": 607,
-    "Mark Freeman": 214,
     "guangyuli2026": 2,
     "Keith Randall": 1875,
     "Dmitri Shuralyov": 389,
     "Peter Weinberger": 16,
     "Meng Zhuo": 172,
-    "Nick Ripley": 46,
     "yh2237": 7,
     "Tobias Klauser": 720,
     "Madeline Kalil": 2,
@@ -84,7 +91,6 @@
     "Pawel Krolikowski": 1,
     "Bernardo Kunz": 3,
     "neols": 1,
-    "Cherry Mui": 1849,
     "Zxilly": 29,
     "Daniel Mart\u00ed": 444,
     "thepudds": 75,
@@ -132,7 +138,6 @@
     "ArsenySamoylov": 20,
     "tannevaled": 5,
     "Alexander Musman": 76,
-    "Hana Kim": 172,
     "Rhys Hiltner": 103,
     "Michael Stapelberg": 15,
     "Alex Brainman": 789,
@@ -197,7 +202,6 @@
     "Anderson": 1,
     "vshulcz": 2,
     "Stian Halseth": 1,
-    "Brad Fitzpatrick": 2422,
     "Mert": 1,
     "Asish Kumar": 1,
     "TheRodzz": 2,
@@ -2881,7 +2885,7 @@
     "2023": 3724,
     "2024": 3126,
     "2025": 3140,
-    "2026": 4293
+    "2026": 4318
   },
   "ai_assisted": {
     "commits": 23,
@@ -2937,20 +2941,20 @@
       "2026-05": 381,
       "2026-06": 248,
       "2026-07": 286,
-      "2026-08": 343,
+      "2026-08": 344,
       "2026-09": 508,
       "2026-10": 464,
       "2026-11": 776,
-      "2026-12": 255
+      "2026-12": 279
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 69626,
+    "commits": 69651,
     "by_kind": {
-      "organization": 47871,
-      "one_person": 6591,
-      "personal": 15050,
+      "organization": 47888,
+      "one_person": 6592,
+      "personal": 15057,
       "hidden": 107,
       "unknown": 7,
       "bot": 0
@@ -2960,19 +2964,19 @@
     "top": [
       {
         "organization": "golang.org",
-        "commits": 29956,
-        "commits_last_12mo": 1236,
+        "commits": 29961,
+        "commits_last_12mo": 1241,
         "addresses": 62,
         "first_commit": "2008-03-03",
-        "last_commit": "2026-12-16"
+        "last_commit": "2026-12-19"
       },
       {
         "organization": "google.com",
-        "commits": 15049,
-        "commits_last_12mo": 1244,
+        "commits": 15059,
+        "commits_last_12mo": 1254,
         "addresses": 238,
         "first_commit": "2008-10-08",
-        "last_commit": "2026-12-19"
+        "last_commit": "2026-12-21"
       },
       {
         "organization": "ibm.com",
@@ -3016,11 +3020,11 @@
       },
       {
         "organization": "datadoghq.com",
-        "commits": 122,
-        "commits_last_12mo": 32,
+        "commits": 123,
+        "commits_last_12mo": 33,
         "addresses": 7,
         "first_commit": "2021-02-26",
-        "last_commit": "2026-12-09"
+        "last_commit": "2026-12-18"
       },
       {
         "organization": "mit.edu",
@@ -3048,8 +3052,8 @@
       },
       {
         "organization": "iscas.ac.cn",
-        "commits": 62,
-        "commits_last_12mo": 35,
+        "commits": 63,
+        "commits_last_12mo": 36,
         "addresses": 3,
         "first_commit": "2024-10-17",
         "last_commit": "2026-12-08"
@@ -3441,7 +3445,7 @@
         "bot": 0
       },
       "2026-Q3": {
-        "organization": 663,
+        "organization": 664,
         "one_person": 90,
         "personal": 380,
         "hidden": 4,
@@ -3449,9 +3453,9 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 1084,
-        "one_person": 114,
-        "personal": 290,
+        "organization": 1100,
+        "one_person": 115,
+        "personal": 297,
         "hidden": 7,
         "unknown": 0,
         "bot": 0
@@ -3461,13 +3465,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 4293,
-    "authors": 362,
-    "new_authors": 214,
+    "commits": 4318,
+    "authors": 366,
+    "new_authors": 218,
     "half_of_commits": 13
   },
   "humans": {
-    "commits": 69626,
+    "commits": 69651,
     "commits_by_year": {
       "1972": 1,
       "1974": 1,
@@ -3490,12 +3494,12 @@
       "2023": 3724,
       "2024": 3126,
       "2025": 3140,
-      "2026": 4293
+      "2026": 4318
     },
-    "active_days": 6478
+    "active_days": 6481
   },
   "timezones": {
-    "+0000": 6333,
+    "+0000": 6346,
     "+0100": 3049,
     "+0200": 3210,
     "+0300": 816,
@@ -3506,8 +3510,8 @@
     "+0530": 192,
     "+0545": 1,
     "+0600": 6,
-    "+0700": 865,
-    "+0800": 2349,
+    "+0700": 866,
+    "+0800": 2351,
     "+0900": 1160,
     "+0930": 20,
     "+1000": 2549,
@@ -3518,15 +3522,15 @@
     "-0200": 64,
     "-0300": 152,
     "-0400": 12805,
-    "-0500": 7822,
+    "-0500": 7830,
     "-0600": 370,
     "-0700": 15818,
-    "-0800": 8450,
+    "-0800": 8451,
     "-0900": 8,
     "-1000": 7
   },
   "source_lines": {
-    "added": 8826917,
-    "current": 3276925
+    "added": 8828287,
+    "current": 3277212
   }
 }

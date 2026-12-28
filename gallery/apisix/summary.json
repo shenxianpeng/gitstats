@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:42:33+00:00",
+  "generated_at": "2026-12-28T05:22:33+00:00",
   "name": "Apache APISIX",
   "report_path": "index.html",
   "first_commit": "2019-04-10 02:02:06",
-  "last_commit": "2026-12-17 16:43:15",
-  "age_days": 2809,
-  "active_days": 1745,
-  "total_commits": 5389,
-  "total_authors": 529,
-  "active_authors_12mo": 67,
-  "commits_last_12mo": 747,
-  "total_files": 2411,
-  "total_lines": 696253,
-  "lines_added": 912393,
-  "lines_removed": 208269,
+  "last_commit": "2026-12-28 03:49:56",
+  "age_days": 2820,
+  "active_days": 1751,
+  "total_commits": 5410,
+  "total_authors": 532,
+  "active_authors_12mo": 69,
+  "commits_last_12mo": 768,
+  "total_files": 2420,
+  "total_lines": 703490,
+  "lines_added": 919997,
+  "lines_removed": 208636,
   "total_tags": 15,
   "era": "steady",
   "top_authors": [
@@ -25,29 +25,32 @@
     },
     {
       "name": "YuanSheng Wang",
-      "commits": 636
+      "commits": 640
     },
     {
       "name": "Shreemaan Abhishek",
-      "commits": 309
+      "commits": 318
     },
     {
       "name": "Ming Wen",
-      "commits": 250
+      "commits": 251
     },
     {
       "name": "Nic",
-      "commits": 189
+      "commits": 191
     }
   ],
   "author_commits": {
-    "Shreemaan Abhishek": 309,
-    "Nic": 189,
-    "YuanSheng Wang": 636,
+    "Ming Wen": 251,
+    "Shreemaan Abhishek": 318,
+    "Naman Lashkari": 1,
+    "SuriyaRuk": 1,
+    "YuanSheng Wang": 640,
+    "Traky Deng": 130,
+    "AlinsRan": 149,
+    "Nic": 191,
+    "Alind Sharma": 1,
     "Ethan": 1,
-    "AlinsRan": 148,
-    "Traky Deng": 129,
-    "Ming Wen": 250,
     "Zeping Bai": 77,
     "ZiY1Ming": 2,
     "Omkar Shendge": 1,
@@ -579,7 +582,7 @@
     "2023": 495,
     "2024": 231,
     "2025": 288,
-    "2026": 747
+    "2026": 768
   },
   "ai_assisted": {
     "commits": 1,
@@ -637,17 +640,17 @@
       "2026-09": 44,
       "2026-10": 45,
       "2026-11": 84,
-      "2026-12": 52
+      "2026-12": 73
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5389,
+    "commits": 5410,
     "by_kind": {
-      "organization": 534,
+      "organization": 537,
       "one_person": 78,
-      "personal": 3904,
-      "hidden": 755,
+      "personal": 3920,
+      "hidden": 757,
       "unknown": 0,
       "bot": 118
     },
@@ -656,19 +659,19 @@
     "top": [
       {
         "organization": "apache.org",
-        "commits": 341,
-        "commits_last_12mo": 133,
+        "commits": 342,
+        "commits_last_12mo": 134,
         "addresses": 13,
         "first_commit": "2019-10-31",
-        "last_commit": "2026-12-14"
+        "last_commit": "2026-12-23"
       },
       {
         "organization": "api7.ai",
-        "commits": 189,
-        "commits_last_12mo": 165,
+        "commits": 191,
+        "commits_last_12mo": 167,
         "addresses": 3,
         "first_commit": "2021-05-06",
-        "last_commit": "2026-12-17"
+        "last_commit": "2026-12-23"
       },
       {
         "organization": "tencent.com",
@@ -737,10 +740,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 66,
+        "organization": 69,
         "one_person": 0,
-        "personal": 96,
-        "hidden": 9,
+        "personal": 112,
+        "hidden": 11,
         "unknown": 0,
         "bot": 10
       }
@@ -749,13 +752,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 724,
-    "authors": 63,
-    "new_authors": 43,
+    "commits": 745,
+    "authors": 66,
+    "new_authors": 46,
     "half_of_commits": 2
   },
   "humans": {
-    "commits": 5271,
+    "commits": 5292,
     "commits_by_year": {
       "2019": 753,
       "2020": 858,
@@ -764,9 +767,9 @@
       "2023": 466,
       "2024": 223,
       "2025": 279,
-      "2026": 724
+      "2026": 745
     },
-    "active_days": 1725
+    "active_days": 1731
   },
   "timezones": {
     "+0000": 3,
@@ -774,10 +777,10 @@
     "+0200": 61,
     "+0300": 15,
     "+0500": 4,
-    "+0530": 305,
-    "+0545": 162,
-    "+0700": 1,
-    "+0800": 4549,
+    "+0530": 307,
+    "+0545": 171,
+    "+0700": 2,
+    "+0800": 4558,
     "+0900": 26,
     "+1000": 62,
     "+1100": 1,
@@ -788,7 +791,7 @@
     "-0800": 14
   },
   "source_lines": {
-    "added": 886604,
-    "current": 696253
+    "added": 894208,
+    "current": 703490
   }
 }

@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:41:04+00:00",
+  "generated_at": "2026-12-28T05:21:43+00:00",
   "name": "Nuxt",
   "report_path": "index.html",
   "first_commit": "2016-10-26 11:18:47",
-  "last_commit": "2026-12-20 22:46:31",
-  "age_days": 3708,
-  "active_days": 2678,
-  "total_commits": 16572,
-  "total_authors": 1330,
-  "active_authors_12mo": 200,
-  "commits_last_12mo": 2160,
-  "total_files": 3304,
-  "total_lines": 271919,
-  "lines_added": 1183872,
-  "lines_removed": 862820,
-  "total_tags": 270,
+  "last_commit": "2026-12-27 11:02:07",
+  "age_days": 3714,
+  "active_days": 2684,
+  "total_commits": 16700,
+  "total_authors": 1339,
+  "active_authors_12mo": 201,
+  "commits_last_12mo": 2288,
+  "total_files": 3497,
+  "total_lines": 299070,
+  "lines_added": 1228733,
+  "lines_removed": 878614,
+  "total_tags": 271,
   "era": "peak",
   "top_authors": [
     {
       "name": "Daniel Roe",
-      "commits": 4255
+      "commits": 4337
     },
     {
       "name": "Pooya Parsa",
@@ -29,7 +29,7 @@
     },
     {
       "name": "S\u00e9bastien Chopin",
-      "commits": 1596
+      "commits": 1597
     },
     {
       "name": "Xin Du (Clark)",
@@ -41,24 +41,40 @@
     }
   ],
   "author_commits": {
-    "Daniel Roe": 4255,
+    "Julien Huang": 239,
+    "S\u00e9bastien Chopin": 1597,
+    "Bochkarev Ivan": 34,
+    "Max": 78,
+    "Julien Blatecky": 1,
+    "Daniel Roe": 4337,
+    "Blanca Gardemia Tejeda Ortega": 1,
+    "Joaqu\u00edn S\u00e1nchez": 14,
+    "Chris Harris": 1,
+    "liqu3ur": 2,
+    "Benjamin Canac": 10,
+    "Damian G\u0142owala": 111,
+    "Rajiv-swain": 1,
+    "Zephyr761": 1,
+    "Dogan Teke": 7,
+    "Matej \u010cern\u00fd": 55,
+    "Pawe\u0142 Wankiewicz": 4,
+    "Khaled Waleed": 4,
+    "Marc Hjorth": 1,
+    "Muhammad Umer Aamir": 1,
+    "Matheus Medeiros Gentil": 1,
+    "Robin": 31,
+    "Baptiste Leproux": 5,
+    "DieLenol": 2,
     "Hugo": 9,
-    "Damian G\u0142owala": 109,
-    "DieLenol": 1,
     "Hazymoon": 2,
-    "Max": 77,
     "Devanaboyina Charan Chaitanya": 1,
-    "Joaqu\u00edn S\u00e1nchez": 13,
     "Tobias Diez": 16,
     "Hook": 1,
     "Malachi": 1,
     "Vasilis Totskas": 1,
-    "Benjamin Canac": 7,
     "Tortleya": 4,
     "Eli Sterken": 3,
-    "Dogan Teke": 5,
     "Jonas Thelemann": 10,
-    "S\u00e9bastien Chopin": 1596,
     "KristofersSondors": 1,
     "Roya": 1,
     "lutejka": 2,
@@ -71,16 +87,13 @@
     "Max Mostovoy": 1,
     "Bryan Lundberg": 1,
     "Adam Kasper": 2,
-    "Pawel Wankiewicz": 3,
     "Nguy\u1ec5n Th\u00e0nh \u0110\u1ea1t": 1,
     "Ekure Edem": 2,
     "Mohamed Melouk": 1,
     "SerKo": 1,
-    "Julien Huang": 236,
     "Issayah": 3,
     "Eduardo San Martin Morote": 18,
     "Marcel Pfeifer": 1,
-    "Bochkarev Ivan": 22,
     "abeer0": 62,
     "Jacob Slunga": 1,
     "btea": 3,
@@ -97,7 +110,6 @@
     "Volkan Akyel": 1,
     "Maksim Zhukau": 1,
     "Gareth": 4,
-    "Baptiste Leproux": 4,
     "Yunus Ozen": 1,
     "Vladislav": 1,
     "Kazbek Askarov": 2,
@@ -119,20 +131,17 @@
     "Anthony Fu": 278,
     "Mansurkhoja Temirkhojaev": 1,
     "Andrei Elkin": 10,
-    "Matej \u010cern\u00fd": 54,
     "Daniel West": 4,
     "Marc Gschwend": 1,
     "Hamed": 1,
     "Aubakirov Asker": 3,
     "Yoshihiro Yamaguchi": 8,
-    "Khaled Waleed": 2,
     "Ryan Boog": 1,
     "syvixor": 1,
     "Fabian Hiller": 1,
     "Bal\u00e1zs N\u00e9meth": 1,
     "Norbiros": 4,
     "Vincent de Vreede": 1,
-    "Robin": 27,
     "Austin Serb": 1,
     "Samuel Burkhard": 2,
     "Kenneth Sills": 1,
@@ -1383,15 +1392,16 @@
     "2023": 2123,
     "2024": 1825,
     "2025": 1398,
-    "2026": 2160
+    "2026": 2288
   },
   "ai_assisted": {
-    "commits": 33,
+    "commits": 41,
     "authored": 0,
     "assistants": {
-      "Claude": 27,
+      "Claude": 34,
       "CodeRabbit": 3,
-      "GitHub Copilot": 3
+      "GitHub Copilot": 3,
+      "Cursor": 1
     },
     "by_month": {
       "2025-01": 0,
@@ -1417,7 +1427,7 @@
       "2026-09": 2,
       "2026-10": 7,
       "2026-11": 11,
-      "2026-12": 1
+      "2026-12": 9
     },
     "commits_by_month": {
       "2025-01": 155,
@@ -1443,19 +1453,19 @@
       "2026-09": 215,
       "2026-10": 220,
       "2026-11": 393,
-      "2026-12": 235
+      "2026-12": 363
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 16572,
+    "commits": 16700,
     "by_kind": {
       "organization": 220,
-      "one_person": 7357,
-      "personal": 4923,
-      "hidden": 984,
+      "one_person": 7447,
+      "personal": 4949,
+      "hidden": 995,
       "unknown": 0,
-      "bot": 3088
+      "bot": 3089
     },
     "organization_count": 3,
     "last_12mo_from": "2026-01",
@@ -1544,24 +1554,24 @@
       },
       "2026-Q4": {
         "organization": 0,
-        "one_person": 633,
-        "personal": 131,
-        "hidden": 48,
+        "one_person": 723,
+        "personal": 157,
+        "hidden": 59,
         "unknown": 0,
-        "bot": 36
+        "bot": 37
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1938,
-    "authors": 192,
-    "new_authors": 136,
+    "commits": 2065,
+    "authors": 201,
+    "new_authors": 145,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 13484,
+    "commits": 13611,
     "commits_by_year": {
       "2016": 353,
       "2017": 1647,
@@ -1573,12 +1583,12 @@
       "2023": 1558,
       "2024": 1218,
       "2025": 1062,
-      "2026": 1938
+      "2026": 2065
     },
-    "active_days": 2505
+    "active_days": 2511
   },
   "timezones": {
-    "+0000": 3380,
+    "+0000": 3508,
     "+0100": 5773,
     "+0200": 3315,
     "+0300": 301,
@@ -1606,7 +1616,7 @@
     "-0800": 133
   },
   "source_lines": {
-    "added": 791954,
-    "current": 271919
+    "added": 832338,
+    "current": 299070
   }
 }

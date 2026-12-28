@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:38:23+00:00",
+  "generated_at": "2026-12-28T05:18:15+00:00",
   "name": "CoreDNS",
   "report_path": "index.html",
   "first_commit": "2016-03-18 20:57:35",
-  "last_commit": "2026-12-19 08:41:39",
-  "age_days": 3928,
-  "active_days": 1713,
-  "total_commits": 5331,
-  "total_authors": 542,
-  "active_authors_12mo": 109,
-  "commits_last_12mo": 793,
-  "total_files": 1104,
-  "total_lines": 157438,
-  "lines_added": 15114659,
-  "lines_removed": 14956004,
+  "last_commit": "2026-12-28 04:36:46",
+  "age_days": 3937,
+  "active_days": 1715,
+  "total_commits": 5344,
+  "total_authors": 546,
+  "active_authors_12mo": 112,
+  "commits_last_12mo": 806,
+  "total_files": 1103,
+  "total_lines": 158287,
+  "lines_added": 15116488,
+  "lines_removed": 14956984,
   "total_tags": 85,
   "era": "peak",
   "top_authors": [
@@ -41,14 +41,19 @@
     }
   ],
   "author_commits": {
-    "Paco Cartones": 9,
+    "Chinmay Jha": 1,
+    "Aniket": 1,
+    "Kalent": 1,
+    "Dmitriy Babichev": 1,
+    "Paco Cartones": 10,
+    "Ilya Kulakov": 16,
+    "Manuel R\u00fcger": 19,
     "houyuwushang": 47,
     "Anamya Agarwal": 1,
     "Srinivas Chippagiri": 1,
     "zhangguanzhang": 2,
     "Nithin Aashik PS": 1,
     "Hanabi": 1,
-    "Manuel R\u00fcger": 18,
     "BlueT - Matthew Lien - \u7df4\u5586\u660e": 1,
     "Md. Amdadul Bari Imad": 3,
     "ump45nose": 19,
@@ -58,7 +63,6 @@
     "Dean Chen": 1,
     "Sina": 2,
     "Ivan (\uc774\ubc18) Porta": 1,
-    "Ilya Kulakov": 15,
     "Simon Vasconcelos Lee": 1,
     "Mich\u00e9e lengronne": 2,
     "Aradhya Jain": 7,
@@ -595,13 +599,13 @@
     "2023": 299,
     "2024": 234,
     "2025": 493,
-    "2026": 793
+    "2026": 806
   },
   "ai_assisted": {
-    "commits": 14,
+    "commits": 15,
     "authored": 0,
     "assistants": {
-      "Claude": 11,
+      "Claude": 12,
       "GitHub Copilot": 2,
       "OpenCode": 1
     },
@@ -629,7 +633,7 @@
       "2026-09": 0,
       "2026-10": 1,
       "2026-11": 4,
-      "2026-12": 2
+      "2026-12": 3
     },
     "commits_by_month": {
       "2025-01": 1,
@@ -655,19 +659,19 @@
       "2026-09": 82,
       "2026-10": 75,
       "2026-11": 57,
-      "2026-12": 59
+      "2026-12": 72
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 5331,
+    "commits": 5344,
     "by_kind": {
       "organization": 594,
-      "one_person": 1714,
-      "personal": 778,
-      "hidden": 377,
+      "one_person": 1715,
+      "personal": 780,
+      "hidden": 381,
       "unknown": 0,
-      "bot": 1868
+      "bot": 1874
     },
     "organization_count": 12,
     "last_12mo_from": "2026-01",
@@ -828,24 +832,24 @@
       },
       "2026-Q4": {
         "organization": 5,
-        "one_person": 27,
-        "personal": 39,
-        "hidden": 53,
+        "one_person": 28,
+        "personal": 41,
+        "hidden": 57,
         "unknown": 0,
-        "bot": 67
+        "bot": 73
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 436,
-    "authors": 108,
-    "new_authors": 93,
+    "commits": 443,
+    "authors": 112,
+    "new_authors": 97,
     "half_of_commits": 5
   },
   "humans": {
-    "commits": 3463,
+    "commits": 3470,
     "commits_by_year": {
       "2016": 480,
       "2017": 509,
@@ -857,23 +861,23 @@
       "2023": 91,
       "2024": 68,
       "2025": 184,
-      "2026": 436
+      "2026": 443
     },
-    "active_days": 1494
+    "active_days": 1496
   },
   "timezones": {
     "+0000": 748,
-    "+0100": 891,
+    "+0100": 894,
     "+0200": 522,
     "+0300": 301,
     "+0330": 9,
     "+0400": 16,
     "+0430": 3,
     "+0500": 4,
-    "+0530": 59,
+    "+0530": 60,
     "+0600": 4,
     "+0700": 20,
-    "+0800": 303,
+    "+0800": 304,
     "+0900": 28,
     "+0930": 1,
     "+1000": 5,
@@ -885,11 +889,11 @@
     "-0400": 513,
     "-0500": 289,
     "-0600": 29,
-    "-0700": 1098,
-    "-0800": 450
+    "-0700": 1099,
+    "-0800": 457
   },
   "source_lines": {
-    "added": 268203,
-    "current": 157438
+    "added": 269992,
+    "current": 158287
   }
 }

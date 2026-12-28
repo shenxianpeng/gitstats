@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:36:10+00:00",
+  "generated_at": "2026-12-28T05:17:02+00:00",
   "name": "Ollama",
   "report_path": "index.html",
   "first_commit": "2023-06-22 16:45:31",
-  "last_commit": "2026-12-19 07:55:59",
-  "age_days": 1276,
-  "active_days": 1074,
-  "total_commits": 6182,
-  "total_authors": 636,
-  "active_authors_12mo": 90,
-  "commits_last_12mo": 1272,
-  "total_files": 2058,
-  "total_lines": 611824,
-  "lines_added": 2435436,
-  "lines_removed": 1269088,
-  "total_tags": 700,
+  "last_commit": "2026-12-28 01:49:56",
+  "age_days": 1285,
+  "active_days": 1082,
+  "total_commits": 6267,
+  "total_authors": 640,
+  "active_authors_12mo": 93,
+  "commits_last_12mo": 1357,
+  "total_files": 2193,
+  "total_lines": 647184,
+  "lines_added": 2487914,
+  "lines_removed": 1408594,
+  "total_tags": 703,
   "era": "steady",
   "top_authors": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "Jeffrey Morgan",
-      "commits": 934
+      "commits": 1000
     },
     {
       "name": "Bruce MacDonald",
@@ -41,11 +41,17 @@
     }
   ],
   "author_commits": {
+    "Jeffrey Morgan": 1000,
+    "xin gu": 1,
+    "Sidhardh S": 1,
+    "anne lim": 38,
+    "Nirav": 1,
+    "Gaurav Jain": 36,
+    "Parth Sareen": 260,
+    "Christ Beaubrun": 1,
     "Patrick Devine": 242,
-    "Gaurav Jain": 29,
     "Bruce MacDonald": 366,
     "Daniel Hiltgen": 1121,
-    "anne lim": 36,
     "Eva H": 129,
     "Devon Rifkin": 113,
     "Anna Rahn": 29,
@@ -58,9 +64,7 @@
     "Prafful Gupta": 3,
     "Sarah Wu": 2,
     "Solomon Wakhungu": 1,
-    "Parth Sareen": 254,
     "Mert Kaya": 2,
-    "Jeffrey Morgan": 934,
     "Anne": 8,
     "DrSkyle": 1,
     "saman-amd": 3,
@@ -682,7 +686,7 @@
     "2023": 1681,
     "2024": 2083,
     "2025": 1146,
-    "2026": 1272
+    "2026": 1357
   },
   "ai_assisted": {
     "commits": 29,
@@ -739,19 +743,19 @@
       "2026-07": 91,
       "2026-08": 105,
       "2026-09": 109,
-      "2026-10": 154,
+      "2026-10": 164,
       "2026-11": 65,
-      "2026-12": 153
+      "2026-12": 228
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6182,
+    "commits": 6267,
     "by_kind": {
-      "organization": 1033,
+      "organization": 1046,
       "one_person": 653,
-      "personal": 3057,
-      "hidden": 1412,
+      "personal": 3128,
+      "hidden": 1413,
       "unknown": 26,
       "bot": 1
     },
@@ -760,11 +764,11 @@
     "top": [
       {
         "organization": "ollama.com",
-        "commits": 832,
-        "commits_last_12mo": 300,
+        "commits": 845,
+        "commits_last_12mo": 313,
         "addresses": 7,
         "first_commit": "2023-11-08",
-        "last_commit": "2026-12-19"
+        "last_commit": "2026-12-25"
       },
       {
         "organization": "infrahq.com",
@@ -857,10 +861,10 @@
         "bot": 0
       },
       "2026-Q4": {
-        "organization": 93,
+        "organization": 106,
         "one_person": 12,
-        "personal": 58,
-        "hidden": 187,
+        "personal": 129,
+        "hidden": 188,
         "unknown": 21,
         "bot": 1
       }
@@ -869,20 +873,20 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1271,
-    "authors": 89,
-    "new_authors": 71,
+    "commits": 1356,
+    "authors": 93,
+    "new_authors": 75,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 6181,
+    "commits": 6266,
     "commits_by_year": {
       "2023": 1681,
       "2024": 2083,
       "2025": 1146,
-      "2026": 1271
+      "2026": 1356
     },
-    "active_days": 1074
+    "active_days": 1082
   },
   "timezones": {
     "+0000": 48,
@@ -892,12 +896,12 @@
     "+0330": 3,
     "+0400": 4,
     "+0500": 2,
-    "+0530": 62,
+    "+0530": 63,
     "+0545": 2,
     "+0600": 2,
     "+0630": 1,
     "+0700": 26,
-    "+0800": 132,
+    "+0800": 133,
     "+0900": 24,
     "+1000": 16,
     "+1100": 9,
@@ -906,14 +910,14 @@
     "-0300": 35,
     "-0330": 1,
     "-0400": 650,
-    "-0500": 323,
-    "-0600": 35,
-    "-0700": 3154,
-    "-0800": 1326,
+    "-0500": 364,
+    "-0600": 36,
+    "-0700": 3164,
+    "-0800": 1357,
     "-1000": 3
   },
   "source_lines": {
-    "added": 1677774,
-    "current": 611824
+    "added": 1727617,
+    "current": 647184
   }
 }

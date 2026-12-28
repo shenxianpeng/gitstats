@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:38:41+00:00",
+  "generated_at": "2026-12-28T05:19:08+00:00",
   "name": "Argo CD",
   "report_path": "index.html",
   "first_commit": "2018-02-15 00:53:07",
-  "last_commit": "2026-12-20 15:28:31",
-  "age_days": 3231,
-  "active_days": 2499,
-  "total_commits": 12349,
-  "total_authors": 2124,
-  "active_authors_12mo": 453,
-  "commits_last_12mo": 2553,
-  "total_files": 6563,
-  "total_lines": 1987713,
-  "lines_added": 9514121,
-  "lines_removed": 7215182,
+  "last_commit": "2026-12-27 07:54:29",
+  "age_days": 3238,
+  "active_days": 2505,
+  "total_commits": 12395,
+  "total_authors": 2133,
+  "active_authors_12mo": 460,
+  "commits_last_12mo": 2599,
+  "total_files": 6580,
+  "total_lines": 1991400,
+  "lines_added": 9520120,
+  "lines_removed": 7217262,
   "total_tags": 21,
   "era": "peak",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Michael Crenshaw",
-      "commits": 790
+      "commits": 792
     },
     {
       "name": "Jesse Suen",
@@ -41,15 +41,31 @@
     }
   ],
   "author_commits": {
+    "Mohit Raj Deo": 1,
+    "Blake Pettersson": 193,
+    "Yotam Korah": 1,
+    "faleriver": 2,
+    "lake": 3,
+    "kazuki nitta": 1,
+    "Michael Crenshaw": 792,
+    "Baris Tanriverdi": 6,
+    "Manirathnam": 1,
+    "OTA-EITA": 3,
+    "Josh Soref": 65,
+    "omerdeb": 1,
+    "Riya": 1,
+    "Regina Voloshin": 92,
+    "iman lotfimahyari": 2,
+    "Ashish Vaghela": 2,
+    "Aditya Gupta": 5,
+    "Pranjal__21": 1,
+    "Sahana J C": 3,
     "Minseok Kang": 7,
     "Shivam Agrawal": 18,
-    "Blake Pettersson": 189,
     "Dan Garfield": 28,
     "Josef Kol\u00e1\u0159": 3,
-    "Michael Crenshaw": 790,
     "Afzal Ansari": 14,
     "Jaewoo Choi": 76,
-    "Ashish Vaghela": 1,
     "jwinters01": 20,
     "Jan Ku\u010dera": 18,
     "Atul Rajput": 1,
@@ -61,7 +77,6 @@
     "Sebastian S.": 1,
     "Leonardo Luz Almeida": 115,
     "Alexander Matyushentsev": 1498,
-    "Sahana J C": 2,
     "Papapetrou Patroklos": 103,
     "Rick Brouwer": 18,
     "Oliver Gond\u017ea": 27,
@@ -75,7 +90,6 @@
     "ahrilee": 1,
     "Mark Szabo": 1,
     "Bea": 1,
-    "iman lotfimahyari": 1,
     "Edmund Rhudy": 3,
     "Peter Jiang": 65,
     "Harshit Nagila": 2,
@@ -85,8 +99,6 @@
     "GAMMA_Demon": 1,
     "jhansi": 4,
     "Zach Aller": 9,
-    "Regina Voloshin": 91,
-    "Baris Tanriverdi": 4,
     "dudinea": 56,
     "Sahil Bhoyar": 1,
     "\u0141ukasz Szczepaniak": 6,
@@ -117,7 +129,6 @@
     "Aditya Kumar": 1,
     "\u9648\u5fd7\u8c26": 4,
     "Vignesh": 1,
-    "Aditya Gupta": 4,
     "Pawe\u0142 Kalinowski": 1,
     "Daniel Anorue Jr.": 1,
     "Honglian You": 4,
@@ -437,7 +448,6 @@
     "Huynh Duc Tran": 1,
     "Kit Dallege": 1,
     "Sinhyeok Seo": 1,
-    "Josh Soref": 64,
     "Mike Cutsail": 5,
     "Anudeep Reddy": 1,
     "jaehanbyun": 9,
@@ -843,7 +853,6 @@
     "KangManJoo": 3,
     "Olivier Wenger": 1,
     "Phong Do": 1,
-    "l2h": 2,
     "Crumbs": 1,
     "Tony Au-Yeung": 1,
     "Symeon Meichanetzoglou": 1,
@@ -2175,13 +2184,13 @@
     "2023": 1237,
     "2024": 1639,
     "2025": 1759,
-    "2026": 2553
+    "2026": 2599
   },
   "ai_assisted": {
-    "commits": 213,
+    "commits": 221,
     "authored": 0,
     "assistants": {
-      "Claude": 163,
+      "Claude": 171,
       "Cursor": 30,
       "GitHub Copilot": 22
     },
@@ -2209,7 +2218,7 @@
       "2026-09": 17,
       "2026-10": 36,
       "2026-11": 65,
-      "2026-12": 57
+      "2026-12": 65
     },
     "commits_by_month": {
       "2025-01": 140,
@@ -2235,19 +2244,19 @@
       "2026-09": 252,
       "2026-10": 267,
       "2026-11": 247,
-      "2026-12": 226
+      "2026-12": 272
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 12349,
+    "commits": 12395,
     "by_kind": {
-      "organization": 2202,
-      "one_person": 1289,
-      "personal": 3001,
-      "hidden": 3312,
+      "organization": 2203,
+      "one_person": 1291,
+      "personal": 3015,
+      "hidden": 3322,
       "unknown": 0,
-      "bot": 2545
+      "bot": 2564
     },
     "organization_count": 20,
     "last_12mo_from": "2026-01",
@@ -2262,11 +2271,11 @@
       },
       {
         "organization": "codefresh.io",
-        "commits": 265,
-        "commits_last_12mo": 42,
+        "commits": 266,
+        "commits_last_12mo": 43,
         "addresses": 9,
         "first_commit": "2021-08-04",
-        "last_commit": "2026-12-10"
+        "last_commit": "2026-12-21"
       },
       {
         "organization": "redhat.com",
@@ -2471,25 +2480,25 @@
         "bot": 269
       },
       "2026-Q4": {
-        "organization": 39,
-        "one_person": 28,
-        "personal": 181,
-        "hidden": 252,
+        "organization": 40,
+        "one_person": 30,
+        "personal": 195,
+        "hidden": 262,
         "unknown": 0,
-        "bot": 240
+        "bot": 259
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 1571,
-    "authors": 450,
-    "new_authors": 347,
+    "commits": 1598,
+    "authors": 460,
+    "new_authors": 356,
     "half_of_commits": 17
   },
   "humans": {
-    "commits": 9804,
+    "commits": 9831,
     "commits_by_year": {
       "2018": 871,
       "2019": 1073,
@@ -2499,37 +2508,37 @@
       "2023": 1001,
       "2024": 1078,
       "2025": 1147,
-      "2026": 1571
+      "2026": 1598
     },
-    "active_days": 2433
+    "active_days": 2439
   },
   "timezones": {
-    "+0000": 551,
-    "+0100": 900,
-    "+0200": 1675,
-    "+0300": 830,
+    "+0000": 552,
+    "+0100": 905,
+    "+0200": 1692,
+    "+0300": 833,
     "+0330": 8,
     "+0400": 9,
     "+0500": 22,
-    "+0530": 788,
+    "+0530": 795,
     "+0545": 3,
     "+0700": 27,
-    "+0800": 351,
-    "+0900": 438,
+    "+0800": 353,
+    "+0900": 446,
     "+1000": 54,
     "+1100": 21,
     "+1200": 2,
     "+1300": 4,
     "-0300": 48,
     "-0400": 1928,
-    "-0500": 985,
+    "-0500": 988,
     "-0600": 142,
     "-0700": 2417,
     "-0800": 1042,
     "-1000": 104
   },
   "source_lines": {
-    "added": 8862054,
-    "current": 1987713
+    "added": 8867625,
+    "current": 1991400
   }
 }

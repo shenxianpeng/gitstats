@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:33:11+00:00",
+  "generated_at": "2026-12-28T05:14:23+00:00",
   "name": "Pydantic",
   "report_path": "index.html",
   "first_commit": "2017-05-03 21:23:41",
-  "last_commit": "2026-12-18 14:59:32",
-  "age_days": 3516,
-  "active_days": 1454,
-  "total_commits": 6030,
-  "total_authors": 832,
-  "active_authors_12mo": 146,
-  "commits_last_12mo": 703,
+  "last_commit": "2026-12-27 14:27:19",
+  "age_days": 3525,
+  "active_days": 1459,
+  "total_commits": 6048,
+  "total_authors": 835,
+  "active_authors_12mo": 149,
+  "commits_last_12mo": 721,
   "total_files": 3594,
-  "total_lines": 319475,
-  "lines_added": 548345,
-  "lines_removed": 221401,
+  "total_lines": 319659,
+  "lines_added": 548741,
+  "lines_removed": 221613,
   "total_tags": 143,
   "era": "steady",
   "top_authors": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Victorien",
-      "commits": 827
+      "commits": 840
     },
     {
       "name": "Sydney Runkle",
@@ -41,7 +41,10 @@
     }
   ],
   "author_commits": {
-    "Victorien": 827,
+    "lw": 1,
+    "Victorien": 840,
+    "Mishi-Jha": 3,
+    "Rittik Raushan": 1,
     "Alphan \u00d6zcan": 1,
     "Yanis": 2,
     "Sergey": 2,
@@ -884,7 +887,7 @@
     "2023": 1775,
     "2024": 1029,
     "2025": 644,
-    "2026": 703
+    "2026": 721
   },
   "ai_assisted": {
     "commits": 4,
@@ -943,17 +946,17 @@
       "2026-09": 64,
       "2026-10": 114,
       "2026-11": 103,
-      "2026-12": 40
+      "2026-12": 58
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 6030,
+    "commits": 6048,
     "by_kind": {
       "organization": 266,
       "one_person": 1401,
-      "personal": 1206,
-      "hidden": 2527,
+      "personal": 1209,
+      "hidden": 2542,
       "unknown": 0,
       "bot": 630
     },
@@ -1037,8 +1040,8 @@
       "2026-Q4": {
         "organization": 7,
         "one_person": 5,
-        "personal": 45,
-        "hidden": 165,
+        "personal": 48,
+        "hidden": 180,
         "unknown": 0,
         "bot": 35
       }
@@ -1047,13 +1050,13 @@
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 585,
-    "authors": 144,
-    "new_authors": 130,
+    "commits": 603,
+    "authors": 147,
+    "new_authors": 133,
     "half_of_commits": 1
   },
   "humans": {
-    "commits": 5400,
+    "commits": 5418,
     "commits_by_year": {
       "2017": 116,
       "2018": 131,
@@ -1064,24 +1067,24 @@
       "2023": 1663,
       "2024": 927,
       "2025": 577,
-      "2026": 585
+      "2026": 603
     },
-    "active_days": 1396
+    "active_days": 1401
   },
   "timezones": {
     "+0000": 737,
-    "+0100": 1815,
+    "+0100": 1828,
     "+0200": 1285,
     "+0300": 163,
     "+0330": 111,
     "+0400": 23,
     "+0430": 1,
     "+0500": 6,
-    "+0530": 63,
+    "+0530": 67,
     "+0545": 4,
     "+0600": 2,
     "+0700": 18,
-    "+0800": 95,
+    "+0800": 96,
     "+0900": 44,
     "+0930": 2,
     "+1000": 22,
@@ -1096,7 +1099,7 @@
     "-0800": 42
   },
   "source_lines": {
-    "added": 590024,
-    "current": 319475
+    "added": 590420,
+    "current": 319659
   }
 }

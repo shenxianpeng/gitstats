@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "generated_by": "gitstats 2.13.0.post1.dev3",
-  "generated_at": "2026-12-21T04:40:23+00:00",
+  "generated_at": "2026-12-28T05:20:32+00:00",
   "name": "Apache Pulsar",
   "report_path": "index.html",
   "first_commit": "2016-09-07 04:17:28",
-  "last_commit": "2026-12-21 03:21:37",
-  "age_days": 3757,
-  "active_days": 3001,
-  "total_commits": 16102,
-  "total_authors": 800,
-  "active_authors_12mo": 158,
-  "commits_last_12mo": 2213,
-  "total_files": 6725,
-  "total_lines": 1481561,
-  "lines_added": 6505770,
-  "lines_removed": 5015404,
+  "last_commit": "2026-12-28 04:57:07",
+  "age_days": 3765,
+  "active_days": 3008,
+  "total_commits": 16418,
+  "total_authors": 805,
+  "active_authors_12mo": 163,
+  "commits_last_12mo": 2529,
+  "total_files": 6842,
+  "total_lines": 1527419,
+  "lines_added": 6556751,
+  "lines_removed": 5020527,
   "total_tags": 6,
-  "era": "steady",
+  "era": "surge",
   "top_authors": [
     {
       "name": "Matteo Merli",
@@ -25,36 +25,45 @@
     },
     {
       "name": "Lari Hotari",
-      "commits": 1523
+      "commits": 1561
+    },
+    {
+      "name": "Penghui Li",
+      "commits": 730
     },
     {
       "name": "Rajan Dhabalia",
       "commits": 672
     },
     {
-      "name": "Penghui Li",
-      "commits": 626
-    },
-    {
-      "name": "Sijie Guo",
-      "commits": 494
+      "name": "fengyubiao",
+      "commits": 527
     }
   ],
   "author_commits": {
-    "Penghui Li": 626,
-    "StevenLuMT": 29,
-    "void-ptr974": 111,
+    "Lari Hotari": 1561,
+    "void-ptr974": 125,
+    "StevenLuMT": 57,
+    "fengyubiao": 527,
+    "Penghui Li": 730,
+    "ABHILASH": 1,
+    "\u4f55\u6668": 14,
+    "CCCLL": 1,
+    "Oneby Wang": 74,
+    "\u9f99\u9a91\u58ebk": 4,
+    "Jiwei Guo": 278,
+    "SongOf": 19,
+    "kaminski-dev": 20,
+    "mrityunjay saraf": 1,
+    "Amal Saidov": 1,
+    "Ayush Kulshreshtha": 1,
     "Anurag Singh": 2,
-    "fengyubiao": 415,
     "nkurihar": 18,
-    "\u4f55\u6668": 8,
-    "kaminski-dev": 19,
     "sahilagrawal15": 1,
     "lxx-pxy": 1,
     "hudatudai": 1,
     "hechengbo": 12,
     "Cong Zhao": 164,
-    "Lari Hotari": 1523,
     "\u9053\u541b- Tao Jiuming": 66,
     "Himanshu Jha": 3,
     "Rui Fu": 56,
@@ -64,7 +73,6 @@
     "Wali Ahed Hussain": 1,
     "Xudong Ma": 3,
     "SeungTaek Lim": 51,
-    "Oneby Wang": 72,
     "Rahul": 6,
     "Sharang Gupta": 14,
     "sinan liu": 84,
@@ -72,7 +80,6 @@
     "Aurora Twinkle": 26,
     "Tim": 4,
     "Pavan Solanki": 1,
-    "\u9f99\u9a91\u58ebk": 2,
     "zzb": 7,
     "Nimesh Sharma": 2,
     "Drifter": 1,
@@ -136,10 +143,8 @@
     "Omar Yasin": 7,
     "Stochastic": 6,
     "zsewasdsdsd": 1,
-    "SongOf": 18,
     "Florentin DUBOIS": 2,
     "Chimdumebi Nebolisa": 2,
-    "Jiwei Guo": 277,
     "grishaf": 2,
     "zhouyifan279": 3,
     "Hao Zhang": 24,
@@ -853,15 +858,15 @@
     "2023": 1165,
     "2024": 931,
     "2025": 719,
-    "2026": 2213
+    "2026": 2529
   },
   "ai_assisted": {
-    "commits": 153,
+    "commits": 197,
     "authored": 0,
     "assistants": {
-      "Claude": 136,
-      "ChatGPT": 8,
-      "Codex": 8,
+      "Claude": 166,
+      "ChatGPT": 22,
+      "Codex": 22,
       "GitHub Copilot": 8,
       "Cursor": 1
     },
@@ -889,7 +894,7 @@
       "2026-09": 3,
       "2026-10": 5,
       "2026-11": 11,
-      "2026-12": 108
+      "2026-12": 152
     },
     "commits_by_month": {
       "2025-01": 57,
@@ -915,38 +920,38 @@
       "2026-09": 256,
       "2026-10": 413,
       "2026-11": 434,
-      "2026-12": 314
+      "2026-12": 630
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 16102,
+    "commits": 16418,
     "by_kind": {
-      "organization": 6124,
-      "one_person": 256,
-      "personal": 5809,
-      "hidden": 3841,
+      "organization": 6361,
+      "one_person": 264,
+      "personal": 5828,
+      "hidden": 3891,
       "unknown": 0,
-      "bot": 72
+      "bot": 74
     },
     "organization_count": 9,
     "last_12mo_from": "2026-01",
     "top": [
       {
         "organization": "apache.org",
-        "commits": 4819,
-        "commits_last_12mo": 842,
+        "commits": 4944,
+        "commits_last_12mo": 967,
         "addresses": 33,
         "first_commit": "2016-09-22",
-        "last_commit": "2026-12-21"
+        "last_commit": "2026-12-27"
       },
       {
         "organization": "streamnative.io",
-        "commits": 704,
-        "commits_last_12mo": 65,
+        "commits": 816,
+        "commits_last_12mo": 177,
         "addresses": 24,
         "first_commit": "2020-02-10",
-        "last_commit": "2026-12-20"
+        "last_commit": "2026-12-27"
       },
       {
         "organization": "yahoo-corp.jp",
@@ -1063,25 +1068,25 @@
         "bot": 4
       },
       "2026-Q4": {
-        "organization": 538,
-        "one_person": 20,
-        "personal": 307,
-        "hidden": 252,
+        "organization": 775,
+        "one_person": 28,
+        "personal": 326,
+        "hidden": 302,
         "unknown": 0,
-        "bot": 44
+        "bot": 46
       }
     }
   },
   "people_last_12mo": {
     "from": "2026-01",
     "to": "2026-12",
-    "commits": 2158,
-    "authors": 158,
-    "new_authors": 83,
+    "commits": 2472,
+    "authors": 163,
+    "new_authors": 88,
     "half_of_commits": 3
   },
   "humans": {
-    "commits": 16030,
+    "commits": 16344,
     "commits_by_year": {
       "2016": 118,
       "2017": 636,
@@ -1093,21 +1098,21 @@
       "2023": 1163,
       "2024": 924,
       "2025": 712,
-      "2026": 2158
+      "2026": 2472
     },
-    "active_days": 2999
+    "active_days": 3006
   },
   "timezones": {
     "+0000": 79,
-    "+0100": 446,
-    "+0200": 1182,
+    "+0100": 447,
+    "+0200": 1220,
     "+0300": 1002,
     "+0400": 2,
     "+0430": 1,
-    "+0530": 132,
+    "+0530": 135,
     "+0600": 1,
-    "+0700": 2,
-    "+0800": 7294,
+    "+0700": 3,
+    "+0800": 7461,
     "+0900": 483,
     "+1000": 6,
     "-0300": 45,
@@ -1115,10 +1120,10 @@
     "-0500": 269,
     "-0600": 215,
     "-0700": 3091,
-    "-0800": 1743
+    "-0800": 1849
   },
   "source_lines": {
-    "added": 6476754,
-    "current": 1481561
+    "added": 6527715,
+    "current": 1527419
   }
 }
