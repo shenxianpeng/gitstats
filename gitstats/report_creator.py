@@ -4940,7 +4940,8 @@ def share_meta_html(title: str, description: str, site_url: str, page: str, imag
         ("property", "og:title", title),
         ("property", "og:description", description),
     ]
-    address = site_url + ("" if page == INDEX_PAGE else page) if site_url else ""
+    name = "" if page == INDEX_PAGE else page  # the overview is at the address itself
+    address = site_url + name if site_url else ""
     picture = site_url + image if site_url and image else ""
     if address:
         tags.append(("property", "og:url", address))
