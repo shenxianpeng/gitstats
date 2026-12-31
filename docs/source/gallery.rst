@@ -25,7 +25,8 @@ commits is a third of them, and says little.
 
 The ids are those of ``gallery/repos.yml``; an ecosystem's page appears once
 one of its repositories has a report. ``/gitstats/gallery/sitemap.xml`` lists
-the gallery's pages for search engines.
+the gallery's pages for search engines: the ecosystems, every page of every
+report, the comparisons and the organizations.
 
 A commit counts as AI-assisted when it names an assistant as its author, as a
 co-author, or in the line the assistant signs with. The counts are lower

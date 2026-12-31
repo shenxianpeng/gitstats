@@ -1181,7 +1181,9 @@ class AggregateReportCreator:
     ) -> None:
         self._print_header(
             f,
-            title,
+            # a search lists the page by its title, and the portfolio's name
+            # alone does not say what it is
+            f"{title}: Git statistics of {plural(len(summaries), 'repository', 'repositories')}",
             self._share_tags(
                 title, portfolio_description(summaries), "index.html", "share-card.png"
             ),

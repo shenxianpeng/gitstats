@@ -526,6 +526,24 @@ REPORT_BRAND = '<a href="index.html" class="nav-brand">GitStats</a>'
 # The page a report has after the others when AI summaries were written
 AI_PAGE = ("ai-insights.html", "AI Insights")
 
+# What each page shows, in the words it is searched by. A page's <title> is
+# the project's name, this, then the brand: a search result and a row of
+# browser tabs show the start of a title, and "GitStats - Django" says neither
+# what the page is about nor, among other tabs, which project it is.
+PAGE_SUBJECTS = {
+    INDEX_PAGE: "Git statistics: commits, contributors, lines of code",
+    BADGES_PAGE: "badges for a README",
+    AUTHORS_PAGE: "contributors: commits and lines of code by author",
+    OWNERSHIP_PAGE: "code ownership and bus factor",
+    HOTSPOTS_PAGE: "code hotspots: large files that change often",
+    FILES_PAGE: "files: count over time and lines by extension",
+    LINES_PAGE: "lines of code over time",
+    ACTIVITY_PAGE: "commit activity by year, month, weekday and hour",
+    HISTORY_PAGE: "history, year by year: commits, contributors, releases",
+    TAGS_PAGE: "releases: tags by date, with commits and authors",
+    AI_PAGE[0]: "Git statistics, analyzed by AI",
+}
+
 # The header of a column of share bars: the bars are drawn for the eye only
 # (aria-hidden), and a header cell still needs a name
 BAR_HEADER = '<th class="unsortable"><span class="visually-hidden">Bar</span></th>'
@@ -4035,7 +4053,7 @@ class HTMLReportCreator(ReportCreator):
         """
         Write the HTML document header and opening body tag into the provided writable file.
 
-        This writes the DOCTYPE, head section (title from self.title), the tags a link to ``page`` is previewed by where it is shared, a link to the configured stylesheet, a generator meta tag, an inclusion of sortable.js, an embedded client-side theme toggle script (init, toggle, and icon update handlers using localStorage), and the opening <body> tag.
+        This writes the DOCTYPE, head section (the page's own title, see report_page_title), the tags a link to ``page`` is previewed by where it is shared, a link to the configured stylesheet, a generator meta tag, an inclusion of sortable.js, an embedded client-side theme toggle script (init, toggle, and icon update handlers using localStorage), and the opening <body> tag.
 
         Parameters:
                 file: A writable file-like object opened for text output where the HTML header will be written.
@@ -4070,7 +4088,7 @@ class HTMLReportCreator(ReportCreator):
 <body>
 {}
 """.format(
-                html.escape(page_title(title)),
+                html.escape(page_title(report_page_title(self.title, page))),
                 share,
                 THEME_INIT_SCRIPT,
                 load_config()["style"],
@@ -4899,15 +4917,22 @@ footer span:last-child{{font-family:{_CARD_MONO}}}
 def page_title(title: str) -> str:
     """The <title> of a page whose own title is ``title``: what a browser tab
     and a search result show. Each page has its own, with "GitStats" in it
-    once."""
-    return title if "GitStats" in title else f"GitStats - {title}"
+    once, after what the page is about."""
+    return title if "GitStats" in title else f"{title} | GitStats"
+
+
+def report_page_title(project: str, page: str) -> str:
+    """The title of one page of a report, for its <title>: the project, then
+    what the page shows (see PAGE_SUBJECTS)."""
+    return f"{project} {PAGE_SUBJECTS.get(page, 'Git statistics')}"
 
 
 def share_meta_html(title: str, description: str, site_url: str, page: str, image: str) -> str:
     """The tags a page is previewed by where a link to it is shared (Open
-    Graph, and X's own). ``image`` is the card's file name next to the page,
-    or "" for none; places that show a link want absolute addresses, so
-    without ``site_url`` there is neither an address nor an image."""
+    Graph, and X's own), and the address a search engine lists it under.
+    ``image`` is the card's file name next to the page, or "" for none; places
+    that show a link want absolute addresses, so without ``site_url`` there is
+    neither an address nor an image."""
     tags = [
         ("name", "description", description),
         ("property", "og:type", "website"),
@@ -4915,9 +4940,10 @@ def share_meta_html(title: str, description: str, site_url: str, page: str, imag
         ("property", "og:title", title),
         ("property", "og:description", description),
     ]
+    address = site_url + ("" if page == INDEX_PAGE else page) if site_url else ""
     picture = site_url + image if site_url and image else ""
-    if site_url:
-        tags.append(("property", "og:url", site_url + ("" if page == INDEX_PAGE else page)))
+    if address:
+        tags.append(("property", "og:url", address))
     if picture:
         tags += [
             ("property", "og:image", picture),
@@ -4929,11 +4955,16 @@ def share_meta_html(title: str, description: str, site_url: str, page: str, imag
     tags += [("name", "twitter:title", title), ("name", "twitter:description", description)]
     if picture:
         tags.append(("name", "twitter:image", picture))
-    return "\n\t".join(
+    meta = "\n\t".join(
         f'<meta {attribute}="{key}" content="{html.escape(value, quote=True)}">'
         for attribute, key, value in tags
         if value
     )
+    if not address:
+        return meta
+    # a folder's page answers at two addresses, the folder's and index.html's,
+    # and a search engine that is not told which is the page's own picks one
+    return f'{meta}\n\t<link rel="canonical" href="{html.escape(address, quote=True)}">'
 
 
 def share_card_page(title: str, body: str, footer: str = "made with gitstats") -> str:

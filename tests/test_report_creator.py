@@ -559,8 +559,7 @@ def test_print_header_escapes_project_name():
 
     assert "</title><script>" not in output
     assert (
-        "<title>GitStats - R&amp;D&lt;/title&gt;&lt;script&gt;alert(1)&lt;/script&gt;</title>"
-        in output
+        "<title>R&amp;D&lt;/title&gt;&lt;script&gt;alert(1)&lt;/script&gt; Git statistics" in output
     )
 
 
@@ -3923,6 +3922,23 @@ def test_share_tags_with_an_address_and_a_card():
     assert "og:image" not in index
 
 
+def test_a_page_with_an_address_says_which_one_is_its_own():
+    """…/report/ and …/report/index.html show one page: a search engine is
+    told which address to list it under, the one a shared link gives."""
+    site = "https://example.com/report/"
+    authors = share_meta_html("t", "d", site, "authors.html", "")
+    assert '<link rel="canonical" href="https://example.com/report/authors.html">' in authors
+    index = share_meta_html("t", "d", site, "index.html", "")
+    assert '<link rel="canonical" href="https://example.com/report/">' in index
+    # escaped as an attribute
+    odd = share_meta_html("t", "d", "https://example.com/a&b/", "authors.html", "")
+    assert '<link rel="canonical" href="https://example.com/a&amp;b/authors.html">' in odd
+
+
+def test_a_page_without_an_address_names_none():
+    assert "canonical" not in share_meta_html("t", "d", "", "authors.html", "share-card.png")
+
+
 def test_share_description(mock_data_collector):
     assert report_share_description(mock_data_collector) == (
         "test-project: 50 commits by 3 authors, 2022 to 2023. A report made with gitstats."
@@ -4038,11 +4054,13 @@ def test_report_pages_carry_their_share_tags(mock_data_collector, temp_dir, monk
     authors = _read_page(temp_dir, "authors.html")
     assert '<meta property="og:title" content="test-project: Authors">' in authors
     assert '<meta property="og:url" content="https://example.com/r/authors.html">' in authors
+    assert '<link rel="canonical" href="https://example.com/r/authors.html">' in authors
     assert '<meta property="og:image" content="https://example.com/r/share-card.png">' in authors
     assert "test-project: 50 commits by 3 authors" in authors
     index = _read_page(temp_dir, "index.html")
     assert '<meta property="og:title" content="test-project">' in index
     assert '<meta property="og:url" content="https://example.com/r/">' in index
+    assert '<link rel="canonical" href="https://example.com/r/">' in index
     # the card the image is rendered from is written next to the pages
     assert "<h1>test-project</h1>" in _read_page(temp_dir, "share-card.html")
 
@@ -4325,19 +4343,36 @@ def test_files_without_an_extension_are_not_an_extension(mock_data_collector, te
 # ── each page: its title, its frame ──────────────────────────────────────
 
 
-def test_page_title():
-    assert page_title("flask: Authors") == "GitStats - flask: Authors"
+def test_page_title_names_the_page_before_the_brand():
+    # a search result and a row of browser tabs show the start of a title
+    assert page_title("How flask compares") == "How flask compares | GitStats"
     # "GitStats" is in the title once
     assert page_title("GitStats Portfolio") == "GitStats Portfolio"
     assert page_title("amazon.com in GitStats Gallery") == "amazon.com in GitStats Gallery"
 
 
-def test_each_page_has_its_own_title(mock_data_collector, temp_dir):
+def test_each_page_is_titled_by_what_it_shows(mock_data_collector, temp_dir):
+    """What a search lists a page by: the project, then what the page shows
+    in the words it is looked up by, then the brand."""
     HTMLReportCreator().create(mock_data_collector, temp_dir)
-    for page, label in NAV_PAGES:
-        title = re.search(r"<title>([^<]*)</title>", _read_page(temp_dir, page)).group(1)
-        expected = "test-project" if page == "index.html" else f"test-project: {label}"
-        assert title == f"GitStats - {expected}", page
+    titles = {
+        page: re.search(r"<title>([^<]*)</title>", _read_page(temp_dir, page)).group(1)
+        for page, _ in NAV_PAGES
+    }
+    assert titles == {
+        "index.html": "test-project Git statistics: commits, contributors, lines of code | GitStats",
+        "badges.html": "test-project badges for a README | GitStats",
+        "authors.html": "test-project contributors: commits and lines of code by author | GitStats",
+        "ownership.html": "test-project code ownership and bus factor | GitStats",
+        "hotspots.html": "test-project code hotspots: large files that change often | GitStats",
+        "files.html": "test-project files: count over time and lines by extension | GitStats",
+        "lines.html": "test-project lines of code over time | GitStats",
+        "activity.html": "test-project commit activity by year, month, weekday and hour | GitStats",
+        "history.html": (
+            "test-project history, year by year: commits, contributors, releases | GitStats"
+        ),
+        "tags.html": "test-project releases: tags by date, with commits and authors | GitStats",
+    }
 
 
 def test_the_ai_insights_page_has_its_own_title():
@@ -4345,7 +4380,15 @@ def test_the_ai_insights_page_has_its_own_title():
     creator.title = "flask"
     f = StringIO()
     creator.print_header(f, "ai-insights.html")
-    assert "<title>GitStats - flask: AI Insights</title>" in f.getvalue()
+    assert "<title>flask Git statistics, analyzed by AI | GitStats</title>" in f.getvalue()
+
+
+def test_a_page_without_a_subject_of_its_own_is_still_titled_by_the_project():
+    creator = HTMLReportCreator()
+    creator.title = "flask"
+    f = StringIO()
+    creator.print_header(f, "elsewhere.html")
+    assert "<title>flask Git statistics | GitStats</title>" in f.getvalue()
 
 
 def test_tag_names_sort_as_text(mock_data_collector, temp_dir):

@@ -11,7 +11,11 @@ Writes, under ``<gallery_root>/ecosystems/``:
 - ``<group>-card.html`` and ``index-card.html``: their share cards, left to
   render as images (``-card.png``) when the pages point to them;
 
-and ``<gallery_root>/sitemap.xml`` when the gallery's address is known.
+and ``<gallery_root>/sitemap.xml`` when the gallery's address is known: every
+page of the gallery, each report's own pages among them. A search engine
+reads a sitemap it is pointed to, by a ``Sitemap:`` line in the robots.txt at
+the root of the domain or in its webmaster tools; that robots.txt belongs to
+the site the gallery is published under, not to this repository.
 
 The fields the JSON files keep from one version to the next are listed in
 docs/source/gallery.rst. Called by generate_gallery_portfolio.py, which has
@@ -32,8 +36,10 @@ from gitstats.aggregate import MIN_RANKED_COMMITS, last_quarters, quarter_id
 from gitstats.compare import complete_ai
 from gitstats.report_creator import (
     AI_ASSISTED_COUNTED,
+    AI_PAGE,
     FOOTER,
     NAV_END,
+    NAV_PAGES,
     NAV_START,
     SKIP_LINK,
     THEME_INIT_SCRIPT,
@@ -259,14 +265,11 @@ def group_json(
 # ── the pages ────────────────────────────────────────────────────────────
 
 
-def _header(title: str, share: str, canonical: str) -> str:
-    link = (
-        f'<link rel="canonical" href="{html.escape(canonical, quote=True)}">' if canonical else ""
-    )
+def _header(title: str, share: str) -> str:
     return (
         '<!DOCTYPE html>\n<html lang="en">\n<head>\n\t<meta charset="UTF-8">\n'
         '\t<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
-        f"\t<title>{html.escape(title)}</title>\n\t{share}\n\t{link}\n\t{THEME_INIT_SCRIPT}\n"
+        f"\t<title>{html.escape(title)}</title>\n\t{share}\n\t{THEME_INIT_SCRIPT}\n"
         '\t<link rel="stylesheet" href="../gitstats.css" type="text/css">\n'
         '\t<script type="text/javascript" src="../sortable.js"></script>\n'
         f"\t{THEME_SCRIPT}\n</head>\n<body>\n{SKIP_LINK}\n"
@@ -371,7 +374,6 @@ def group_page(
             share_meta_html(
                 title, sentence, folder_url, page, f"{group.id}-card.png" if card else ""
             ),
-            folder_url + page if folder_url else "",
         ),
         _nav(),
         f"<h1>{html.escape(group.name)}: ranked by AI-assisted commits</h1>",
@@ -462,7 +464,6 @@ def index_page(
                 share_meta_html(
                     title, description, folder_url, INDEX, "index-card.png" if card else ""
                 ),
-                folder_url,
             ),
             _nav(),
             "<h1>Ecosystems, ranked by AI-assisted commits</h1>",
@@ -628,7 +629,15 @@ def write_ecosystems(
     if site_url:
         urls = ["", "ai.html", "organizations.html", f"{FOLDER}/"]
         urls += [f"{FOLDER}/{group.id}.html" for group in pages]
-        urls += [f"{repo.id}/" for repo in repos if repo.id in by_id]
+        # a report's address is its overview's; then each page of its menu
+        # that the report has: a search engine lists the pages it is told of
+        for report in (repo.id for repo in repos if repo.id in by_id):
+            urls.append(f"{report}/")
+            urls += [
+                f"{report}/{page}"
+                for page, _ in NAV_PAGES + (AI_PAGE,)
+                if page != INDEX and os.path.isfile(os.path.join(gallery_root, report, page))
+            ]
         # each repository's comparison, as the portfolio wrote it
         urls += [
             f"{repo.id}/compare.html"

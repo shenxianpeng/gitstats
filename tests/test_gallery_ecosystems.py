@@ -257,6 +257,7 @@ def test_write_ecosystems(tmp_path):
     assert (
         '<link rel="canonical" href="https://example.com/gallery/ecosystems/python.html">' in page
     )
+    assert page.count('rel="canonical"') == 1
     assert '<link rel="stylesheet" href="../gitstats.css"' in page
     # the reports' frame: a skip link, the nav, the content, the footer
     assert (
@@ -320,6 +321,7 @@ def test_write_ecosystems(tmp_path):
     index_page = _read(folder / "index.html")
     assert "Open source ecosystems ranked by AI-assisted commits – 2026 Q3" in index_page
     assert '<link rel="canonical" href="https://example.com/gallery/ecosystems/">' in index_page
+    assert index_page.count('rel="canonical"') == 1
     assert 'class="active" aria-current="page">Ecosystems</a>' in index_page
     assert "index-card.png" in index_page
     assert "count the projects with 30 commits or more in the quarter" in index_page
@@ -378,6 +380,41 @@ def test_index_without_any_share(tmp_path):
 def test_write_stays_in_the_gallery(tmp_path, name):
     with pytest.raises(ValueError, match="outside the gallery"):
         eco._write(str(tmp_path / "gallery"), name, "x")
+
+
+def test_sitemap_lists_every_page_of_a_report(tmp_path):
+    """A search engine lists the pages it is told of: each page of a report's
+    menu that the report has, after its overview. The overview is the
+    folder's address, and a card's page is a picture, not a page."""
+    groups, repos, summaries = _gallery(tmp_path)
+    written = {
+        "pandas": (
+            "tags.html",
+            "index.html",
+            "authors.html",
+            "share-card.html",
+            "ai-insights.html",
+        ),
+        "flask": ("ownership.html", "compare-card.html"),
+    }
+    for folder, names in written.items():
+        (tmp_path / folder).mkdir()
+        for name in names:
+            (tmp_path / folder / name).write_text("x", encoding="utf-8")
+    site = "https://example.com/gallery/"
+    eco.write_ecosystems(str(tmp_path), groups, repos, summaries, site, now=NOW)
+    tree = ET.fromstring(_read(tmp_path / "sitemap.xml"))
+    locs = [url[0].text.removeprefix(site) for url in tree]
+    assert [loc for loc in locs if loc.split("/")[0] in ("pandas", "flask", "tiny", "dubbo")] == [
+        "pandas/",
+        "pandas/authors.html",
+        "pandas/tags.html",
+        "pandas/ai-insights.html",
+        "flask/",
+        "flask/ownership.html",
+        "tiny/",
+        "dubbo/",
+    ]
 
 
 def test_sitemap_lists_the_organizations_pages(tmp_path):

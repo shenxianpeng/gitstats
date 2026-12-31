@@ -265,10 +265,12 @@ class TestAggregateReportCreator:
             title = re.search(r"<title>([^<]*)</title>", page).group(1)
             assert title.count("GitStats") == 1, title
         assert frames == 7  # the overview, the AI page and five comparisons
+        # the overview's title says what a portfolio is, for a search that
+        # does not know its name
         with open(os.path.join(temp_dir, "index.html"), encoding="utf-8") as f:
-            assert "<title>GitStats Portfolio</title>" in f.read()
+            assert "<title>GitStats Portfolio: Git statistics of 5 repositories</title>" in f.read()
         with open(os.path.join(temp_dir, "r0", "compare.html"), encoding="utf-8") as f:
-            assert "<title>GitStats - How r0 compares</title>" in f.read()
+            assert "<title>How r0 compares | GitStats</title>" in f.read()
 
     def test_shares_report_theme_and_nav(self, temp_dir):
         html = self._render(temp_dir, [_summary("alpha", 10, {"Alice": 10})])
@@ -694,12 +696,14 @@ class TestShareCards:
         pages = self._render(temp_dir, summaries, "https://example.com/g/", True, monkeypatch)
         index, ai = pages["index.html"], pages["ai.html"]
         assert '<meta property="og:url" content="https://example.com/g/">' in index
+        assert '<link rel="canonical" href="https://example.com/g/">' in index
         assert '<meta property="og:image" content="https://example.com/g/share-card.png">' in index
         assert (
             '<meta property="og:description" content="Reports made with gitstats for 3 '
             'repositories, 600 commits: alpha, beta, &lt;b&gt;gamma&lt;/b&gt;.">'
         ) in index
         assert '<meta property="og:url" content="https://example.com/g/ai.html">' in ai
+        assert '<link rel="canonical" href="https://example.com/g/ai.html">' in ai
         assert '<meta property="og:image" content="https://example.com/g/ai-share-card.png">' in ai
         quarter = last_quarters(datetime.datetime.now())[-1][0]
         assert f"{quarter}: &lt;b&gt;gamma&lt;/b&gt;, 60.0%." in ai
@@ -1793,6 +1797,8 @@ class TestComparisonPages:
         assert 'href="../gitstats.css"' in page
         assert '<a href="index.html">The full report of repo0' in page
         assert 'content="https://example.org/g/repo0/compare.html"' in page
+        # the address a search engine lists the page under
+        assert '<link rel="canonical" href="https://example.org/g/repo0/compare.html">' in page
         card = read("repo0/compare-card.html")
         assert "Python open source projects compared" in card
         assert "1st / 5" in card
