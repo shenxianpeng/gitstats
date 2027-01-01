@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_by": "gitstats 2.13.0.post1.dev5",
-  "generated_at": "2026-12-29T19:18:16+00:00",
+  "generated_by": "gitstats 2.13.0.post1.dev6",
+  "generated_at": "2027-01-01T06:43:05+00:00",
   "name": "gitstats",
   "report_path": "index.html",
   "first_commit": "2007-07-30 14:54:43",
-  "last_commit": "2026-12-29 19:16:26",
-  "age_days": 7093,
-  "active_days": 259,
-  "total_commits": 642,
+  "last_commit": "2027-01-01 06:41:51",
+  "age_days": 7095,
+  "active_days": 260,
+  "total_commits": 643,
   "total_authors": 38,
   "active_authors_12mo": 6,
-  "commits_last_12mo": 190,
+  "commits_last_12mo": 187,
   "total_files": 92,
   "total_lines": 43497,
-  "lines_added": 60374,
-  "lines_removed": 14718,
+  "lines_added": 60387,
+  "lines_removed": 14730,
   "total_tags": 57,
-  "era": "peak",
+  "era": "quiet",
   "top_authors": [
     {
       "name": "Xianpeng Shen",
@@ -92,7 +92,8 @@
     "2015": 2,
     "2024": 68,
     "2025": 90,
-    "2026": 190
+    "2026": 190,
+    "2027": 1
   },
   "ai_assisted": {
     "commits": 14,
@@ -103,7 +104,6 @@
       "Claude": 1
     },
     "by_month": {
-      "2025-01": 0,
       "2025-02": 0,
       "2025-03": 0,
       "2025-04": 0,
@@ -126,10 +126,10 @@
       "2026-09": 0,
       "2026-10": 0,
       "2026-11": 1,
-      "2026-12": 0
+      "2026-12": 0,
+      "2027-01": 0
     },
     "commits_by_month": {
-      "2025-01": 23,
       "2025-02": 3,
       "2025-03": 7,
       "2025-04": 13,
@@ -152,22 +152,23 @@
       "2026-09": 31,
       "2026-10": 53,
       "2026-11": 20,
-      "2026-12": 4
+      "2026-12": 4,
+      "2027-01": 1
     }
   },
   "organizations": {
     "description": "Commits by the domain of the author's email address. Mail providers anyone can sign up for count as personal, code hosts' private noreply addresses as hidden, CI accounts and accounts named [bot] as bots, and a domain only one person commits from as one_person. A domain says where an address is, not who paid for the work.",
-    "commits": 642,
+    "commits": 643,
     "by_kind": {
       "organization": 249,
       "one_person": 29,
       "personal": 305,
       "hidden": 21,
       "unknown": 0,
-      "bot": 38
+      "bot": 39
     },
     "organization_count": 2,
-    "last_12mo_from": "2026-01",
+    "last_12mo_from": "2026-02",
     "top": [
       {
         "organization": "sf.net",
@@ -187,14 +188,6 @@
       }
     ],
     "quarters": {
-      "2025-Q1": {
-        "organization": 0,
-        "one_person": 0,
-        "personal": 27,
-        "hidden": 0,
-        "unknown": 0,
-        "bot": 6
-      },
       "2025-Q2": {
         "organization": 0,
         "one_person": 0,
@@ -250,15 +243,23 @@
         "hidden": 1,
         "unknown": 0,
         "bot": 7
+      },
+      "2027-Q1": {
+        "organization": 0,
+        "one_person": 0,
+        "personal": 0,
+        "hidden": 0,
+        "unknown": 0,
+        "bot": 1
       }
     }
   },
   "people_last_12mo": {
-    "from": "2026-01",
-    "to": "2026-12",
-    "commits": 173,
-    "authors": 6,
-    "new_authors": 5,
+    "from": "2026-02",
+    "to": "2027-01",
+    "commits": 171,
+    "authors": 5,
+    "new_authors": 4,
     "half_of_commits": 1
   },
   "humans": {
@@ -282,7 +283,7 @@
   "timezones": {
     "+0000": 20,
     "+0100": 16,
-    "+0200": 228,
+    "+0200": 229,
     "+0300": 322,
     "+0400": 2,
     "+0530": 11,
